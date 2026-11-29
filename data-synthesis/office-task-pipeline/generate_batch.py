@@ -9,9 +9,10 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 
-from pipeline import (DATA_ROOT, DEEPSEEK_KEY_ENV, PIPELINE_ROOT, check_endpoint, is_deepseek,
-                      load_teacher_config, provider_settings, seed_files, teacher_model_config, template_name)
+from pipeline import (DATA_ROOT, PIPELINE_ROOT, SYNTH_IMAGE, check_endpoint, container_base_url, credential_env,
+                      load_teacher_config, provider_package, provider_settings, seed_files, teacher_model_config, template_name)
 
 sys.path.insert(0, str(DATA_ROOT / "seed-screen"))
 from agents import Templates
@@ -56,6 +57,49 @@ def match_package(harness, catalogue, row):
     if not isinstance(rationale, str) or not rationale.strip():
         raise ValueError("matcher returned no rationale")
     return {"id": row["id"], "template_id": selected, "rationale": rationale}
+
+
+def match_in_container(model, base_url, workers, work):
+    catalogue = Templates().overview()
+    if len(catalogue) != 57:
+        raise SystemExit("expected 57 metatemplates")
+    key = credential_env(base_url)
+    model_body = teacher_model_config(model).get("body", {}) if key else None
+    with TemporaryDirectory(prefix="office-matcher-") as state, OpenCodeHarness(
+                         Path(state), model, base_url, provider_settings=provider_settings(base_url),
+                         model_body=model_body, credential_env=key, provider_package=provider_package(base_url),
+                         role_prompts={"template-matcher": MATCH_PROMPT}) as harness:
+        def match(row):
+            try:
+                return match_package(harness, catalogue, row)
+            except (ValueError, OSError, RuntimeError) as error:
+                return {"id": row["id"], "error": str(error)}
+
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            def successful_matches():
+                for item in pool.map(match, read_rows(work / "pending.jsonl")):
+                    if "error" in item:
+                        print(json.dumps(item), file=sys.stderr, flush=True)
+                    else:
+                        yield item
+
+            for _ in append_rows(work / "template_matches.jsonl", successful_matches()):
+                pass
+
+
+def run_matcher(args, pending, matches_path):
+    key = credential_env(args.base_url)
+    matches_path.touch(exist_ok=True)
+    with TemporaryDirectory(prefix=".matcher-", dir=args.out) as folder:
+        work = Path(folder)
+        list(append_rows(work / "pending.jsonl", pending))
+        command = ["docker", "run", "--rm", "-v", f"{DATA_ROOT}:/data-synthesis:ro", "-v", f"{work}:/match",
+                   "-v", f"{matches_path}:/match/template_matches.jsonl",
+                   *(["-e", key] if key else []), SYNTH_IMAGE, "python", "-B",
+                   "/data-synthesis/office-task-pipeline/generate_batch.py", "match-in-container",
+                   args.model, container_base_url(args.base_url), str(args.workers)]
+        print(f"Matching {len(pending)} source packages in Docker", flush=True)
+        subprocess.run(command, check=True)
 
 
 def generate(out, args, row, template):
@@ -104,33 +148,10 @@ def main():
     matches_path = args.out / "template_matches.jsonl"
     matches = {row["id"]: row for row in read_rows(matches_path)} if matches_path.exists() else {}
     pending = [row for row in rows if not row.get("template_id") and row["id"] not in matches]
+    if pending:
+        run_matcher(args, pending, matches_path)
+        matches = {row["id"]: row for row in read_rows(matches_path)}
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
-        if pending:
-            catalogue = Templates().overview()
-            if len(catalogue) != 57:
-                raise SystemExit("expected 57 metatemplates")
-            hosted = is_deepseek(args.base_url)
-            model_body = teacher_model_config(args.model).get("body", {}) if hosted else None
-            with OpenCodeHarness(args.out, args.model, args.base_url,
-                                 provider_settings=provider_settings(args.base_url), model_body=model_body,
-                                 credential_env=DEEPSEEK_KEY_ENV if hosted else None,
-                                 role_prompts={"template-matcher": MATCH_PROMPT}) as harness:
-                def match(row):
-                    try:
-                        return match_package(harness, catalogue, row)
-                    except (ValueError, RuntimeError, TimeoutError) as error:
-                        return {"id": row["id"], "error": str(error)}
-
-                def successful_matches():
-                    for item in pool.map(match, pending):
-                        if "error" in item:
-                            print(json.dumps(item), file=sys.stderr, flush=True)
-                        else:
-                            yield item
-
-                for item in append_rows(matches_path, successful_matches()):
-                    matches[item["id"]] = item
-
         jobs = []
         decisions = Counter()
         for row in rows:
@@ -157,4 +178,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:2] == ["match-in-container"]:
+        _, _, model, base_url, workers = sys.argv
+        match_in_container(model, base_url, int(workers), Path("/match"))
+    else:
+        main()

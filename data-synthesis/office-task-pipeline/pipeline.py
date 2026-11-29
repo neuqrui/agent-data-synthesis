@@ -63,7 +63,14 @@ OPENCODE_BIN = Path.home() / ".opencode" / "bin" / "opencode"
 SYNTH_IMAGE = os.environ.get("OFFICE_SYNTH_IMAGE", "office-synth:1")
 RUNTIME_IMAGE = os.environ.get("OFFICE_RUNTIME_IMAGE", "office-runtime:1")
 DEEPSEEK_URL = "https://api.deepseek.com"
-DEEPSEEK_KEY_ENV = "DEEPSEEK_API_KEY"
+OPENROUTER_URL = "https://openrouter.ai/api/v1"
+HOSTED_KEYS = {
+    DEEPSEEK_URL: "DEEPSEEK_API_KEY",
+    DEEPSEEK_URL + "/v1": "DEEPSEEK_API_KEY",
+    OPENROUTER_URL: "OPENROUTER_API_KEY",
+    "https://api.moonshot.ai/v1": "MOONSHOT_API_KEY",
+    "https://api.moonshot.cn/v1": "MOONSHOT_API_KEY",
+}
 LLM_PROVIDER = "office"
 OPENCODE_FLAGS = {
     "OPENCODE_DISABLE_AUTOUPDATE": "1",
@@ -380,7 +387,7 @@ def host_address_for_containers() -> str:
 
 def container_base_url(base_url: str) -> str:
     """Rewrite a host-local vLLM address so a container can reach it."""
-    if is_deepseek(base_url):
+    if credential_env(base_url):
         return base_url
     host = host_address_for_containers()
     return (
@@ -412,24 +419,31 @@ def teacher_model_config(model: str, stage: str | None = None) -> dict:
     return config
 
 
-def is_deepseek(base_url: str) -> bool:
-    return base_url.rstrip("/") in (DEEPSEEK_URL, DEEPSEEK_URL + "/v1")
+def credential_env(base_url: str) -> str | None:
+    return HOSTED_KEYS.get(base_url.rstrip("/"))
+
+
+def provider_package(base_url: str) -> str:
+    provider = "openrouter" if base_url.rstrip("/") == OPENROUTER_URL else "openai-compatible"
+    return f"@opencode/ai/providers/{provider}"
 
 
 def check_endpoint(base_url: str) -> None:
-    if is_deepseek(base_url):
-        if not os.environ.get(DEEPSEEK_KEY_ENV, "").strip():
-            raise SystemExit(f"Set {DEEPSEEK_KEY_ENV} to use the official DeepSeek API.")
+    key = credential_env(base_url)
+    if key:
+        if not os.environ.get(key, "").strip():
+            raise SystemExit(f"Set {key} to use {base_url}.")
         return
     url = urlsplit(base_url)
     if (url.scheme != "http" or url.hostname not in {"127.0.0.1", "localhost"}
             or url.username is not None or url.query or url.fragment):
-        raise SystemExit("Use https://api.deepseek.com or an unauthenticated HTTP endpoint on localhost.")
+        raise SystemExit("Use a configured OpenRouter, Moonshot or DeepSeek endpoint, or HTTP localhost.")
 
 
 def provider_settings(base_url: str) -> dict:
     options = {"baseURL": base_url.rstrip("/")}
-    options["apiKey"] = f"{{env:{DEEPSEEK_KEY_ENV}}}" if is_deepseek(base_url) else "local"
+    key = credential_env(base_url)
+    options["apiKey"] = f"{{env:{key}}}" if key else "local"
     return options
 
 
@@ -444,7 +458,7 @@ def write_opencode_config(
         "providers": {
             LLM_PROVIDER: {
                 "name": "Office",
-                "package": "@opencode/ai/providers/openai-compatible",
+                "package": provider_package(base_url),
                 "settings": provider_settings(base_url),
                 "models": {model: teacher_model_config(model, stage_dir.name)},
             }
@@ -473,8 +487,9 @@ def opencode_env(stage_dir: Path, base_url: str) -> dict:
     ]
     env["PATH"] = ":".join(extra + [env.get("PATH", "")])
     env.update(OPENCODE_FLAGS)
-    if is_deepseek(base_url):
-        env[DEEPSEEK_KEY_ENV] = os.environ[DEEPSEEK_KEY_ENV]
+    key = credential_env(base_url)
+    if key:
+        env[key] = os.environ[key]
     for name in ("CONFIG", "DATA", "CACHE", "STATE"):
         env[f"XDG_{name}_HOME"] = str(stage_dir / ".opencode-home" / name.lower())
     # OpenCode's shell follows $PWD, which Python does not update when cwd changes.
@@ -519,6 +534,7 @@ def run_opencode(
     system_prompt: str | None = None,
 ) -> None:
     check_endpoint(base_url)
+    key = credential_env(base_url)
     log_dir.mkdir(parents=True, exist_ok=True)
     stem = stage_dir.name
     if continue_session:
@@ -563,7 +579,7 @@ def run_opencode(
             "-e",
             "PWD=/work",
             *(arg for key, value in OPENCODE_FLAGS.items() for arg in ("-e", f"{key}={value}")),
-            *(["-e", DEEPSEEK_KEY_ENV] if is_deepseek(base_url) else []),
+            *(["-e", key] if key else []),
             *mounts,
             "-v",
             f"{stage_dir / 'opencode.json'}:/work/opencode.json:ro",

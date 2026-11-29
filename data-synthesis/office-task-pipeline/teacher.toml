@@ -1,10 +1,65 @@
-base_url = "https://api.deepseek.com"
-model = "deepseek-v4-pro"
+base_url = "https://openrouter.ai/api/v1"
+model = "moonshotai/kimi-k2.6"
 runtime = "docker"
 
 [limit]
 context = 65536
 output = 16384
+
+[models."moonshotai/kimi-k2.6".limit]
+context = 262144
+input = 229376
+output = 16384
+
+[models."moonshotai/kimi-k2.6".body.reasoning]
+enabled = false
+
+[stage_model_overrides.stage1."moonshotai/kimi-k2.6".limit]
+output = 32768
+
+[stage_model_overrides.stage1."moonshotai/kimi-k2.6".body.reasoning]
+enabled = true
+
+[stage_model_overrides.stage2."moonshotai/kimi-k2.6".limit]
+input = 196608
+output = 65535
+
+[stage_model_overrides.stage2."moonshotai/kimi-k2.6".body.reasoning]
+enabled = true
+
+[models."kimi-k2.6".limit]
+context = 262144
+input = 229376
+output = 16384
+
+[models."kimi-k2.6".compatibility]
+maxTokensField = "max_tokens"
+
+[models."kimi-k2.6".body.thinking]
+type = "disabled"
+
+[stage_model_overrides.stage1."kimi-k2.6".limit]
+output = 32768
+
+[stage_model_overrides.stage1."kimi-k2.6".body.thinking]
+type = "enabled"
+keep = "all"
+
+[stage_model_overrides.stage1."kimi-k2.6".compatibility]
+reasoningField = "reasoning_content"
+requireReasoning = true
+
+[stage_model_overrides.stage2."kimi-k2.6".limit]
+input = 196608
+output = 65535
+
+[stage_model_overrides.stage2."kimi-k2.6".body.thinking]
+type = "enabled"
+keep = "all"
+
+[stage_model_overrides.stage2."kimi-k2.6".compatibility]
+reasoningField = "reasoning_content"
+requireReasoning = true
 
 [models."deepseek-v4-pro".limit]
 context = 262144

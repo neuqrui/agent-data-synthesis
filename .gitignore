@@ -6,6 +6,7 @@ __pycache__/
 .build/
 data-synthesis/vendor/
 datasets/
+.seed-cache/
 seed-release/
 generated/
 runs/

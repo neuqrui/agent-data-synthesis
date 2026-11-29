@@ -49,7 +49,8 @@ class AgentSession:
 
 class OpenCodeHarness:
     def __init__(self, out, model, endpoint, executable=None, context=65536, role_prompts=None,
-                 provider_settings=None, model_body=None, credential_env=None):
+                 provider_settings=None, model_body=None, credential_env=None,
+                 provider_package="@opencode/ai/providers/openai-compatible"):
         self.state = out / "opencode"
         self.directory = self.state / "work"
         self.binary = executable or shutil.which("opencode") or str(Path.home() / ".opencode/bin/opencode")
@@ -60,6 +61,7 @@ class OpenCodeHarness:
         self.provider_settings = provider_settings or {"baseURL": endpoint, "apiKey": "local"}
         self.model_body = {"chat_template_kwargs": {"enable_thinking": False}} if model_body is None else model_body
         self.credential_env = credential_env
+        self.provider_package = provider_package
         self.opener = build_opener(ProxyHandler({}), NoRedirect())
         self.password = secrets.token_urlsafe(32)
         self.auth = "Basic " + b64encode(f"opencode:{self.password}".encode()).decode()
@@ -70,7 +72,7 @@ class OpenCodeHarness:
         return {
             "model": ref,
             "providers": {
-                PROVIDER: {"name": "Office template matching and screening", "package": "@opencode/ai/providers/openai-compatible",
+                PROVIDER: {"name": "Office template matching and screening", "package": self.provider_package,
                            "settings": self.provider_settings,
                            "models": {self.model: {"capabilities": {"tools": False, "input": ["text"], "output": ["text"]},
                                                    "limit": {"context": self.context, "output": 1800},

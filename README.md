@@ -1,90 +1,40 @@
 # Agent Data Synthesis
 
-从公开办公材料生成可评测的办公任务。流程参考 [K2-Horizon §5.9.1–5.9.2](https://arxiv.org/abs/2611.21003) 的文件操作任务构造。源文件先筛选和组包，生成时才从 57 个元模板中匹配。Designer 读取附件并写设计空间，`cast.py` 用稳定的组包 ID 抽取变体。Writer 根据抽样简报写题面、评分规则、交付要求及参考附件，并生成可供下游评分的 Harbor 目录。
+从办公材料合成可评测任务。流程参考 [K2-Horizon §5.9.1–5.9.2](https://arxiv.org/html/2611.21003v1#S5.SS9)：先匹配 57 个元模板，再让 Designer 设计变体、`cast.py` 抽样、Writer 写题，最后导出 Harbor 任务。三个模型阶段都在 OpenCode Docker 中运行。
 
-## 快速开始
+## 下载后一键运行
 
-需要 Docker、Python 3.11+ 和 [DeepSeek API key](https://platform.deepseek.com/)。Designer 和 Writer 通过 Docker 内的 OpenCode 2.3.2 调用 `deepseek-v4-pro`。单条试跑使用仓库内两份合成 CSV，无需下载全量数据。
+需要 Git、Docker 和 Python 3.11+。全量下载使用 `curl`、`zstd` 和 GNU tar。运行时会提示输入 [OpenRouter API key](https://openrouter.ai/keys)，并在下载私有数据时使用本机 Hugging Face 登录凭据或提示输入获准访问的 [HF read token](https://huggingface.co/settings/tokens)。
 
 ```bash
 git clone https://github.com/neuqrui/agent-data-synthesis.git
 cd agent-data-synthesis
-bash scripts/setup-upstream.sh
-bash data-synthesis/docker/build.sh
-
-read -rsp 'DeepSeek API key: ' DEEPSEEK_API_KEY; echo
-export DEEPSEEK_API_KEY
-
-python3 -B data-synthesis/office-task-pipeline/pipeline.py generate \
-  --seed-packages examples/demo/source_packages.jsonl \
-  --seed-id 23666325b09e603d7150 \
-  --template-id b1_performance_analysis_presentation.md \
-  --out generated/demo --stage stage1
-
-python3 -B data-synthesis/office-task-pipeline/pipeline.py generate \
-  --out generated/demo --stage stage2
+bash data-synthesis/run.sh
 ```
 
-省略 `--stage` 即可一次运行两阶段。`--model deepseek-flash` 可用于低成本试跑，该模式关闭思考，单轮输出上限为 16,384 token。实际推理会把附件摘录和工具结果提交至所配置的 DeepSeek 服务。生成运行可能产生 API 费用。
+脚本会拉取固定版本的上游模板，准备两个 OpenCode / Office 镜像，从 [Hugging Face Dataset](https://huggingface.co/datasets/neuqrui/agent-data-synthesis-seeds) 下载并校验材料，然后批量生成。只想试跑一次可执行 `bash data-synthesis/run.sh --demo`，它使用仓库里的两份自造 CSV。加 `--limit 10` 可限制全量材料里本次处理的组包数，加 `--workers 4` 可调整并行数。用同一输出目录重跑会继续使用已有模板匹配和已完成阶段。
 
-K2-Horizon §5.9.2 的 Designer 和 Writer 都用 Kimi K2.6。公开的 Forge 配置给出了阶段超时，论文与该配置都未给出两阶段的单轮输出上限、`temperature` 和 `top_p`。以下是本项目给 DeepSeek 设置的运行预算。代理主循环的每次模型请求都有输出上限，思考和回复共用这一预算。OpenCode 会在后续工具轮回传 `reasoning_content`。 [K2-Horizon §5.9.2](https://arxiv.org/html/2611.21003v1#S5.SS9.SSS2) · [上游 Forge 配置](https://github.com/ifm-ai/file-manipulation-pipeline/blob/c0bcfb24c0ed093303d5990839db9c820537bd9c/office-files-pipeline/office_files_pipeline/configs/instantiate/forge-mini.toml)
+默认从 OpenRouter 调用 [Kimi K2.6](https://openrouter.ai/moonshotai/kimi-k2.6)。有支持 K2.6 的 Moonshot API key 时，也可设置 `MOONSHOT_API_KEY` 后运行，将从 Moonshot 直接调用同一模型。推理会向所选 API 服务发送附件摘录和工具结果，并可能产生费用。
 
-| 阶段 | 模型 | 上下文 | 输入预算 | 单轮 `max_tokens` | 思考强度 | 超时 |
-| --- | --- | ---: | ---: | ---: | --- | ---: |
-| Designer | `deepseek-v4-pro` | 262,144 | 229,376 | 32,768 | `high` | 60 分钟 |
-| Writer | `deepseek-v4-pro` | 262,144 | 196,608 | 65,536 | `high` | 70 分钟 |
+| 阶段 | 上下文 | 单轮输出上限 | 思考 |
+| --- | ---: | ---: | --- |
+| 匹配模板 | 65,536 | 1,800 | 关闭 |
+| Designer | 262,144 | 32,768 | 开启 |
+| Writer | 262,144 | 65,535 | 开启 |
 
-思考模式的采样由 DeepSeek 管理。阶段预算可在 [teacher.toml](data-synthesis/office-task-pipeline/teacher.toml) 修改。
+Designer 和 Writer 的超时分别为 60 和 70 分钟。输出预算可在 [teacher.toml](data-synthesis/office-task-pipeline/teacher.toml) 调整。
 
-## 每组数据生成什么
+## 每个组包生成什么
 
-一个组包有一份主文件和零到三份辅助文件。每个匹配成功的组包在该批次生成一条任务。
+正式任务写到 `generated/batch/runs/<组包 ID>/`，试跑写到 `generated/demo/runs/<组包 ID>/`。可先点开[自造样题](examples/generated-demo/README.md)看各个文件。
 
-| 阶段 | 文件 | 含义 |
+| 阶段 | 文件 | 内容 |
 | --- | --- | --- |
-| Designer | `stage1/outputs/design_space.json` | 针对这一组附件的可变化设计轴 |
-| 采样和 Designer | `stage1/outputs/design_brief.md` | `cast.py` 抽中的变体及附件使用简报 |
-| Writer | `stage2/outputs/prompt.md` | 解题者收到的题面 |
-| Writer | `stage2/outputs/rubric.md` | 带权重的评分准则及可核对的数据 |
-| Writer | `stage2/outputs/deliverable_shape.md` | 交付格式、结构及内容要求 |
-| Writer | `stage2/outputs/reference_files/` | 题面公开附件，按任务模式复制或加工 |
+| Designer | `stage1/outputs/design_space.json` | 根据附件提取的变体轴 |
+| 采样和 Designer | `stage1/outputs/design_brief.md` | 选中的变体及写作简报 |
+| Writer | `stage2/outputs/prompt.md`、`rubric.md` | 解题题面与加权评分规则 |
+| Writer | `stage2/outputs/deliverable_shape.md`、`reference_files/` | 交付规格和随题附件 |
 | Writer | `stage2/outputs/completed_work/` | 任务模式需要时生成的参考成品 |
-| 导出 | `harbor_task/`、`manifest.json` | 下游任务目录和生成记录 |
+| 导出 | `harbor_task/`、`manifest.json` | 下游任务目录与生成记录 |
 
-仓库提供[自造数据的完整样题](examples/generated-demo/README.md)，可查看设计空间、简报、题面、评分规则和参考分析。这个样题手写用于展示格式，快跑命令可用同一组输入生成自己的任务。
-
-## 全量数据和批处理
-
-全量材料拟作为单独的 Hugging Face Dataset 发布。当前有 2,695 个组包和 4,072 份去重附件。[数据说明及上传、下载命令](docs/dataset-card.md)。有原交接归档时，可以仅把材料解压到仓库根目录。
-
-```bash
-tar --zstd -xf /path/to/office-task-handoff.tar.zst \
-  --strip-components=1 office-task-handoff/datasets
-```
-
-批量入口先用宿主机上的 [OpenCode 2.3.2](https://github.com/anomalyco/opencode/releases/tag/v2.3.2) 匹配模板，之后各任务继续用 Docker 生成。`--match-only` 可预览匹配结果，移除 `--limit` 即对全量运行。每项结果记录在 `template_matches.jsonl` 和 `generation_results.jsonl`。
-
-```bash
-python3 -B data-synthesis/office-task-pipeline/generate_batch.py \
-  --packages datasets/seed-screen/source_packages.jsonl \
-  --out generated/batch --limit 10 --workers 2 --match-only
-
-python3 -B data-synthesis/office-task-pipeline/generate_batch.py \
-  --packages datasets/seed-screen/source_packages.jsonl \
-  --out generated/batch --limit 10 --workers 2
-```
-
-在宿主机运行环境安装 `openpyxl` 后可给最终生成加 `--check`，在 Harbor 导出前做静态检查和独立模型审查。样题的训练验收还需要独立解题及评分验证。
-
-## Docker 镜像
-
-仓库包含两份 Dockerfile 和 [GHCR 发布工作流](.github/workflows/containers.yml)。`office-runtime` 提供办公文件库及解题基础环境。`office-synth` 继承它并加入 OpenCode 和 uv，Designer 与 Writer 各自启动独立容器。GitHub Actions 成功发布且 Packages 开放读取后可直接拉取。
-
-```bash
-export OFFICE_RUNTIME_IMAGE=ghcr.io/neuqrui/agent-data-synthesis:runtime-1
-export OFFICE_SYNTH_IMAGE=ghcr.io/neuqrui/agent-data-synthesis:synth-1
-docker pull "$OFFICE_RUNTIME_IMAGE"
-docker pull "$OFFICE_SYNTH_IMAGE"
-```
-
-元模板和阶段资产由安装脚本从 [IFM 文件操作流水线](https://github.com/ifm-ai/file-manipulation-pipeline/tree/c0bcfb24c0ed093303d5990839db9c820537bd9c) 拉取固定版本，按上游许可使用。
+两个镜像位于 [GHCR](https://github.com/neuqrui/agent-data-synthesis/pkgs/container/agent-data-synthesis)，标签分别为 `runtime-1` 与 `synth-1`。全量材料与再分发状态见[数据说明](docs/dataset-card.md)。模板、提示词与采样器由启动脚本从[上游固定版本](https://github.com/ifm-ai/file-manipulation-pipeline/tree/c0bcfb24c0ed093303d5990839db9c820537bd9c)拉取。
