@@ -4,7 +4,7 @@
 
 ## 下载后一键运行
 
-需要 Git、Docker 和 Python 3.11+。全量下载使用 `curl`、`zstd` 和 GNU tar。运行时会提示输入 [OpenRouter API key](https://openrouter.ai/keys)，并在下载私有数据时使用本机 Hugging Face 登录凭据或提示输入获准访问的 [HF read token](https://huggingface.co/settings/tokens)。
+需要 Git、Docker 和 Python 3.11+。全量下载使用 `curl`、`zstd` 和 GNU tar。运行时会提示输入 [OpenRouter API key](https://openrouter.ai/keys)。Hugging Face 数据集支持匿名下载。
 
 ```bash
 git clone https://github.com/neuqrui/agent-data-synthesis.git

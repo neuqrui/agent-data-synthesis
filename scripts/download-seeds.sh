@@ -10,28 +10,13 @@ if [[ -e "$ROOT/datasets" ]]; then
     exit 1
 fi
 
-if [[ -z "${HF_TOKEN:-}" ]]; then
-    token_path="${HF_TOKEN_PATH:-${HF_HOME:-$HOME/.cache/huggingface}/token}"
-    if [[ -s "$token_path" ]]; then
-        HF_TOKEN=$(<"$token_path")
-    else
-        read -rsp 'Hugging Face read token (with access to neuqrui/agent-data-synthesis-seeds): ' HF_TOKEN
-        echo
-    fi
-fi
-if [[ ! "$HF_TOKEN" =~ ^hf_[A-Za-z0-9]+$ ]]; then
-    echo 'Set HF_TOKEN to a Hugging Face read token with access to the dataset.' >&2
-    exit 1
-fi
-
 cache="$ROOT/.seed-cache"
 mkdir -p "$cache"
 download() {
     local name="$1"
     shift
-    printf 'header = "Authorization: Bearer %s"\n' "$HF_TOKEN" |
-        curl -q --config - --fail --location --retry 3 --silent --show-error \
-             --output "$cache/$name" "$@" "$URL/$name?download=true"
+    curl -q --fail --location --retry 3 --silent --show-error \
+         --output "$cache/$name" "$@" "$URL/$name?download=true"
 }
 
 download SHA256SUMS
