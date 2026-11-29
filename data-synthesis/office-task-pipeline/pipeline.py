@@ -397,14 +397,19 @@ def load_teacher_config() -> dict:
 
 def teacher_model_config(model: str, stage: str | None = None) -> dict:
     teacher = load_teacher_config()
+    model_config = teacher.get("models", {}).get(model, {})
     overrides = teacher.get("stage_model_overrides", {}).get(stage, {}).get(model, {})
-    return {
+    config = {
         "name": model,
         "capabilities": {"tools": True, "input": ["text"], "output": ["text"]},
-        "limit": teacher["limit"],
-        **teacher.get("models", {}).get(model, {}),
+        **model_config,
         **overrides,
     }
+    config["limit"] = {**teacher["limit"], **model_config.get("limit", {}), **overrides.get("limit", {})}
+    for key in ("body", "compatibility"):
+        if key in config:
+            config[key] = {**model_config.get(key, {}), **overrides.get(key, {})}
+    return config
 
 
 def is_deepseek(base_url: str) -> bool:

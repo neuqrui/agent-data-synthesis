@@ -25,7 +25,16 @@ python3 -B data-synthesis/office-task-pipeline/pipeline.py generate \
   --out generated/demo --stage stage2
 ```
 
-省略 `--stage` 即可一次运行两阶段。`--model deepseek-flash` 可用于低成本试跑。模型 ID、地址、上下文和超时设置见 [teacher.toml](data-synthesis/office-task-pipeline/teacher.toml)。默认关闭思考模式来控制工具调用各轮的输出。实际推理会把附件摘录和工具结果提交至所配置的 DeepSeek 服务。生成运行可能产生 API 费用。
+省略 `--stage` 即可一次运行两阶段。`--model deepseek-flash` 可用于低成本试跑，该模式关闭思考，单轮输出上限为 16,384 token。实际推理会把附件摘录和工具结果提交至所配置的 DeepSeek 服务。生成运行可能产生 API 费用。
+
+K2-Horizon §5.9.2 的 Designer 和 Writer 都用 Kimi K2.6。公开的 Forge 配置给出了阶段超时，论文与该配置都未给出两阶段的单轮输出上限、`temperature` 和 `top_p`。以下是本项目给 DeepSeek 设置的运行预算。代理主循环的每次模型请求都有输出上限，思考和回复共用这一预算。OpenCode 会在后续工具轮回传 `reasoning_content`。 [K2-Horizon §5.9.2](https://arxiv.org/html/2611.21003v1#S5.SS9.SSS2) · [上游 Forge 配置](https://github.com/ifm-ai/file-manipulation-pipeline/blob/c0bcfb24c0ed093303d5990839db9c820537bd9c/office-files-pipeline/office_files_pipeline/configs/instantiate/forge-mini.toml)
+
+| 阶段 | 模型 | 上下文 | 输入预算 | 单轮 `max_tokens` | 思考强度 | 超时 |
+| --- | --- | ---: | ---: | ---: | --- | ---: |
+| Designer | `deepseek-v4-pro` | 262,144 | 229,376 | 32,768 | `high` | 60 分钟 |
+| Writer | `deepseek-v4-pro` | 262,144 | 196,608 | 65,536 | `high` | 70 分钟 |
+
+思考模式的采样由 DeepSeek 管理。阶段预算可在 [teacher.toml](data-synthesis/office-task-pipeline/teacher.toml) 修改。
 
 ## 每组数据生成什么
 

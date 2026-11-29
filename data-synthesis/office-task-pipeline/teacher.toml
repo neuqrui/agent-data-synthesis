@@ -14,6 +14,33 @@ output = 16384
 [models."deepseek-v4-pro".body.thinking]
 type = "disabled"
 
+[models."deepseek-v4-pro".compatibility]
+maxTokensField = "max_tokens"
+
+[stage_model_overrides.stage1."deepseek-v4-pro".limit]
+input = 229376
+output = 32768
+
+[stage_model_overrides.stage1."deepseek-v4-pro".body]
+thinking = { type = "enabled" }
+reasoning_effort = "high"
+
+[stage_model_overrides.stage1."deepseek-v4-pro".compatibility]
+reasoningField = "reasoning_content"
+requireReasoning = true
+
+[stage_model_overrides.stage2."deepseek-v4-pro".limit]
+input = 196608
+output = 65536
+
+[stage_model_overrides.stage2."deepseek-v4-pro".body]
+thinking = { type = "enabled" }
+reasoning_effort = "high"
+
+[stage_model_overrides.stage2."deepseek-v4-pro".compatibility]
+reasoningField = "reasoning_content"
+requireReasoning = true
+
 [models."deepseek-flash".limit]
 context = 262144
 input = 229376
