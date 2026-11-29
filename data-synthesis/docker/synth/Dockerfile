@@ -9,8 +9,9 @@ RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates
 RUN set -eux; \
     case "${TARGETARCH:-amd64}" in amd64) arch=x64 ;; arm64) arch=arm64 ;; *) exit 1 ;; esac; \
     curl -fsSL --retry 3 "https://opencode.ai/files/bin/${OPENCODE_VERSION}/opencode-linux-${arch}.tar.gz" -o /tmp/opencode.tar.gz; \
-    tar -xzf /tmp/opencode.tar.gz -C /tmp; \
-    install -m 755 "$(find /tmp -type f -name opencode -print -quit)" /usr/local/bin/opencode; \
+    mkdir /tmp/opencode-release; \
+    tar -xzf /tmp/opencode.tar.gz -C /tmp/opencode-release; \
+    install -m 755 /tmp/opencode-release/opencode /usr/local/bin/opencode; \
     /usr/local/bin/opencode --version
 
 FROM ${RUNTIME_IMAGE}
