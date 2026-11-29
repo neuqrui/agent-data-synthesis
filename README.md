@@ -72,8 +72,8 @@ python3 -B data-synthesis/office-task-pipeline/generate_batch.py \
 仓库包含两份 Dockerfile 和 [GHCR 发布工作流](.github/workflows/containers.yml)。`office-runtime` 提供办公文件库及解题基础环境。`office-synth` 继承它并加入 OpenCode 和 uv，Designer 与 Writer 各自启动独立容器。GitHub Actions 成功发布且 Packages 开放读取后可直接拉取。
 
 ```bash
-export OFFICE_RUNTIME_IMAGE=ghcr.io/neuqrui/agent-data-synthesis/office-runtime:1
-export OFFICE_SYNTH_IMAGE=ghcr.io/neuqrui/agent-data-synthesis/office-synth:1
+export OFFICE_RUNTIME_IMAGE=ghcr.io/neuqrui/agent-data-synthesis:runtime-1
+export OFFICE_SYNTH_IMAGE=ghcr.io/neuqrui/agent-data-synthesis:synth-1
 docker pull "$OFFICE_RUNTIME_IMAGE"
 docker pull "$OFFICE_SYNTH_IMAGE"
 ```
