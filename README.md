@@ -1,6 +1,6 @@
 # Agent Data Synthesis
 
-从公开办公材料生成可评测的办公任务。流程参考 K2-Horizon 的文件操作任务构造。源文件先筛选和组包，生成时才从 57 个元模板中匹配。Designer 读取附件并写设计空间，`cast.py` 用稳定的组包 ID 抽取变体。Writer 根据抽样简报写题面、评分规则、交付要求及参考附件，并生成可供下游评分的 Harbor 目录。
+从公开办公材料生成可评测的办公任务。流程参考 [K2-Horizon §5.9.1–5.9.2](https://arxiv.org/abs/2611.21003) 的文件操作任务构造。源文件先筛选和组包，生成时才从 57 个元模板中匹配。Designer 读取附件并写设计空间，`cast.py` 用稳定的组包 ID 抽取变体。Writer 根据抽样简报写题面、评分规则、交付要求及参考附件，并生成可供下游评分的 Harbor 目录。
 
 ## 快速开始
 
@@ -9,6 +9,7 @@
 ```bash
 git clone https://github.com/neuqrui/agent-data-synthesis.git
 cd agent-data-synthesis
+bash scripts/setup-upstream.sh
 bash data-synthesis/docker/build.sh
 
 read -rsp 'DeepSeek API key: ' DEEPSEEK_API_KEY; echo
@@ -41,7 +42,7 @@ python3 -B data-synthesis/office-task-pipeline/pipeline.py generate \
 | Writer | `stage2/outputs/completed_work/` | 任务模式需要时生成的参考成品 |
 | 导出 | `harbor_task/`、`manifest.json` | 下游任务目录和生成记录 |
 
-仓库提供[实际生成的 GVA 样题](examples/gva/README.md)，可查看题面、评分规则与两阶段的具体产物。该历史样题用本机模型生成并经过人工修订。DeepSeek 的运行示例使用 `examples/demo/` 的自造数据。
+仓库提供[自造数据的完整样题](examples/generated-demo/README.md)，可查看设计空间、简报、题面、评分规则和参考分析。这个样题手写用于展示格式，快跑命令可用同一组输入生成自己的任务。
 
 ## 全量数据和批处理
 
@@ -77,4 +78,4 @@ docker pull "$OFFICE_RUNTIME_IMAGE"
 docker pull "$OFFICE_SYNTH_IMAGE"
 ```
 
-元模板和阶段资产来自 [IFM 文件操作流水线](https://github.com/ifm-ai/file-manipulation-pipeline/tree/c0bcfb24c0ed093303d5990839db9c820537bd9c)，保留了[上游许可](data-synthesis/vendor/file-manipulation-pipeline/LICENSE)。
+元模板和阶段资产由安装脚本从 [IFM 文件操作流水线](https://github.com/ifm-ai/file-manipulation-pipeline/tree/c0bcfb24c0ed093303d5990839db9c820537bd9c) 拉取固定版本，按上游许可使用。

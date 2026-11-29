@@ -1,0 +1,48 @@
+{
+  "_pair_summary": "The fulfillment counts can be joined to independently specified region-month thresholds.",
+  "time_scope": {
+    "values": [
+      "fourth_quarter",
+      "second_half",
+      "calendar_year"
+    ],
+    "behavioral": true,
+    "rationale": "Changes the included months and baselines."
+  },
+  "results_cut": {
+    "values": [
+      "exception_months",
+      "month_bands",
+      "regions"
+    ],
+    "behavioral": true,
+    "rationale": "Changes the main comparison and aggregation dimension."
+  },
+  "metric_policy": {
+    "values": [
+      "both_slas",
+      "on_time_only",
+      "returns_only"
+    ],
+    "behavioral": true,
+    "rationale": "Changes the applicable targets and evidence needed."
+  },
+  "presentation_form": {
+    "values": [
+      "five_slide_action_review",
+      "three_slide_escalation",
+      "four_slide_review"
+    ],
+    "behavioral": true,
+    "rationale": "Changes the slide structure and analytical emphasis."
+  },
+  "follow_up": {
+    "values": [
+      "two_targeted_actions",
+      "one_owner_escalation",
+      "monitoring_plan"
+    ],
+    "behavioral": true,
+    "rationale": "Changes what the leaders must be able to do with the deck."
+  }
+}

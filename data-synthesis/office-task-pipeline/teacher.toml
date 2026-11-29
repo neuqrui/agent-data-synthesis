@@ -1,0 +1,55 @@
+base_url = "https://api.deepseek.com"
+model = "deepseek-v4-pro"
+runtime = "docker"
+
+[limit]
+context = 65536
+output = 16384
+
+[models."deepseek-v4-pro".limit]
+context = 262144
+input = 229376
+output = 16384
+
+[models."deepseek-v4-pro".body.thinking]
+type = "disabled"
+
+[models."deepseek-flash".limit]
+context = 262144
+input = 229376
+output = 16384
+
+[models."deepseek-flash".body.thinking]
+type = "disabled"
+
+[models."Qwen3.8-27B".limit]
+context = 262144
+input = 229376
+output = 16384
+
+[stage_model_overrides.stage2."Qwen3.8-27B".body.chat_template_kwargs]
+enable_thinking = false
+
+[timeout]
+stage1 = 3600
+stage2 = 4200
+
+[[permission]]
+action = "shell"
+resource = "*"
+effect = "allow"
+
+[[permission]]
+action = "edit"
+resource = "*"
+effect = "allow"
+
+[[permission]]
+action = "read"
+resource = "*"
+effect = "allow"
+
+[[permission]]
+action = "webfetch"
+resource = "*"
+effect = "deny"

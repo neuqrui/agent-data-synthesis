@@ -1,0 +1,42 @@
+name: Publish office containers
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data-synthesis/docker/**'
+      - '.github/workflows/containers.yml'
+
+permissions:
+  contents: read
+  packages: write
+
+jobs:
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Authenticate to GHCR
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+      - name: Build, test and publish both images
+        env:
+          SOURCE_URL: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          set -euo pipefail
+          prefix="ghcr.io/${GITHUB_REPOSITORY,,}"
+          runtime="$prefix/office-runtime:1"
+          synth="$prefix/office-synth:1"
+          docker build --label "org.opencontainers.image.source=$SOURCE_URL" -t "$runtime" data-synthesis/docker/runtime
+          docker build --label "org.opencontainers.image.source=$SOURCE_URL" --build-arg "RUNTIME_IMAGE=$runtime" -t "$synth" data-synthesis/docker/synth
+          docker run --rm "$runtime" python -c 'import openpyxl, odf, docx, pptx'
+          docker run --rm "$synth" opencode --version
+          docker push "$runtime"
+          docker push "$synth"
+          for image in "$runtime" "$synth"; do
+            revision="${image%:*}:sha-${GITHUB_SHA}"
+            docker tag "$image" "$revision"
+            docker push "$revision"
+          done

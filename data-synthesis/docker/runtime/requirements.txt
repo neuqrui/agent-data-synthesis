@@ -1,0 +1,9 @@
+openpyxl
+odfpy
+xlsxwriter
+python-docx
+python-pptx
+pymupdf
+pdfplumber
+pandas
+Pillow

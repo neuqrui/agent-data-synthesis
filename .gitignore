@@ -1,0 +1,15 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+.build/
+data-synthesis/vendor/
+datasets/
+seed-release/
+generated/
+runs/
+logs/
+*.tar
+*.tar.gz
+*.tar.zst
