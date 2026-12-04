@@ -1,4 +1,34 @@
-# Office30 + MCP30 Benchmark
+# Benchmarks
+
+同一个入口支持以下 9 套评测。可以重复传 `--suite` 选多套。`local` 是默认的 Office30 和 MCP30，`public` 选择 7 套公开基准，`all` 运行全部。各套保留原来的任务、Agent 和评分口径。
+
+- **Office30、MCP30**（`office30`、`mcp30`）各 30 道自研任务。
+- **AutomationBench**（`automationbench`）600 道任务，按每题的严格通过结果评分。 [上游](https://github.com/zapier/AutomationBench)
+- **OfficeQA Pro**（`officeqa-pro`）133 道题，使用原答案评分器。首次准备需接受 Hugging Face 数据集的访问条款并设置 `HF_TOKEN`。 [数据集](https://huggingface.co/datasets/databricks/officeqa)
+- **JobBench**（`jobbench`）官方 main split 的 65 道任务，使用单独的 rubric judge。 [上游](https://github.com/Job-Bench/job-bench-eval)
+- **SkillsBench**（`skillsbench`）v1.1 的 79 道任务，完整评测每题三次。任务环境使用 Docker。 [上游](https://github.com/benchflow-ai/skillsbench/tree/v1.1)
+- **Tau3-Banking、BFCL-V4、Harvey-LAB**（`tau3-banking`、`bfcl-v4`、`harvey-lab`）沿用 ToolSpace 的题集和评分设置。它们分别需要用户模拟与评审 API、联网搜索 API、以及 Podman 与评审 API。 [ToolSpace 安装和各套件的依赖](https://github.com/dongguanting/ToolSpace/blob/20b35783b959645bc018f89b38f44b88ecb7a37f/benchmark/README.md)
+
+## 准备公开基准
+
+安装上游要求的 Linux 系统依赖和 `uv` 后，从项目根目录运行。安装器会下载固定版本的 ToolSpace、应用 [本地补丁](patches/toolspace-local.patch)，并调用各套件自己的 setup。数据从上游下载到 Git 忽略的 `generated/benchmarks/toolspace/`。可以用 `--toolspace-dir` 改路径。 [固定的 ToolSpace 版本](https://github.com/dongguanting/ToolSpace/tree/20b35783b959645bc018f89b38f44b88ecb7a37f/benchmark)
+
+```bash
+python3 -B benchmarks/run_benchmark.py --setup \
+  --suite automationbench --suite officeqa-pro --suite jobbench --suite skillsbench
+
+python3 -B benchmarks/run_benchmark.py --check-data \
+  --suite automationbench --suite officeqa-pro --suite jobbench --suite skillsbench
+```
+
+JobBench 的 judge 通过 `BOYUE_BASE_URL`、`BOYUE_API_KEY` 和 `JOBBENCH_JUDGE_MODEL` 配置。复现 100 服务器口径时，将这三项指向单独部署的 `Qwen3.8-27B` judge。本地无鉴权的 judge 可用 `BOYUE_API_KEY=EMPTY`。可用 `JOBBENCH_DATA` 指向已准备好的、包含全部 65 道 main 任务的 `dataset/` 目录。模型的评测地址仍由命令行 `--base-url` 单独设置。
+
+### 100 服务器的两处修改
+
+- **OfficeQA Pro** 保留 `OFFICEQA_MAX_TOKENS`，同时传给模型请求和结果配置。统一入口默认设为 **32,768**，沿用历史的 temperature 0、最近两轮交互、0.05 评分容差和 12 个 worker。
+- **AutomationBench** 保留 `AB_INCREMENTAL=1`，启用时把每题结果写到该次评测的 `incremental/`。统一入口默认单轮输出 **32,768**、16 个 worker。选 `--api-style vllm` 时沿用历史 `top_k=20`、`top_p=0.95`，可通过 `MODEL_EXTRA_BODY` 覆盖。
+
+## Office30 和 MCP30 数据
 
 这套 benchmark 冻结了原来用 `qwen3_safe` 评测的 60 道题，Office 和 MCP 各 30 道。每题目录含 Harbor 题面、参考附件、初始环境和程序化评分器。 [Office30 任务](tasks/office30) · [MCP30 任务](tasks/mcp30)
 
@@ -15,15 +45,24 @@
 python3 -B benchmarks/run_benchmark.py --check-data
 
 python3 -B benchmarks/run_benchmark.py \
-  --suite all \
+  --suite local \
   --model qwen-bench \
   --base-url http://127.0.0.1:8000/v1 \
   --output generated/benchmark-qwen
 ```
 
-默认 **单轮最多输出 32,768 token**、temperature 为 **0.7**、开启 thinking、使用 6 个 worker。可以用 `--suite office30` 或 `--suite mcp30` 单独运行其中一组，用 `--limit 1` 做冒烟测试，或用 `--max-tokens` 覆盖单轮输出上限。Office 和 MCP 的默认单题超时分别为 1,800 秒和 1,200 秒。模型的总上下文包含输入和输出。
+合跑自研和公开评测时用 `--suite all`。冒烟测试可以限定套件并加 `--limit 1`。例如用同一个 vLLM 模型跑 AutomationBench 和 OfficeQA Pro：
 
-每组的 `results.jsonl` 和 `trajectories.jsonl` 写在 `--output` 下面的对应组目录。对比多个模型时给每个模型独立的输出目录。使用远程 HTTPS 网关时，可以用 `--api-key-env` 指定保存密钥的环境变量名。
+```bash
+python3 -B benchmarks/run_benchmark.py \
+  --suite automationbench --suite officeqa-pro --limit 1 \
+  --model qwen-bench --base-url http://127.0.0.1:8000/v1 --api-style vllm \
+  --output generated/benchmark-qwen-smoke
+```
+
+Office30 和 MCP30 默认 **单轮最多输出 32,768 token**、temperature **0.7**、开启 thinking、使用 6 个 worker，默认单题超时分别为 1,800 秒和 1,200 秒。`--max-tokens` 可覆盖这两套以及 OfficeQA Pro、AutomationBench 的单轮输出上限。SkillsBench 和 JobBench 的原生入口也使用 32,768，其他公开套件保留各自的生成协议和预算。模型的总上下文包含输入和输出。
+
+结果写入 `--output/<suite>/`。Office30 和 MCP30 生成 `results.jsonl`、`trajectories.jsonl`，公开套件保留各自的 `summary.json` 和详细产物。对比多个模型时给每个模型独立的输出目录。使用远程 HTTPS 网关时，用 `--api-key-env` 指定模型密钥的环境变量名。
 
 ## Qwen 的 safe-parser
 

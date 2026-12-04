@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the frozen Office30 and MCP30 benchmark with the shared OpenCode solver."""
+"""Run the local and public evaluations against one OpenAI-compatible endpoint."""
 
 from __future__ import annotations
 
@@ -15,11 +15,23 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "data-synthesis/workflow"))
 
 import run as workflow
+import toolspace
 from infer import discover_tasks, task_key
 from review import inventory
 
 DEFAULT_MAX_TOKENS = 32768
 DEFAULT_TIMEOUTS = {"office30": 1800, "mcp30": 1200}
+SUITE_GROUPS = {
+    "local": tuple(DEFAULT_TIMEOUTS),
+    "public": tuple(toolspace.SUITES),
+    "all": (*DEFAULT_TIMEOUTS, *toolspace.SUITES),
+}
+
+
+def selected_suites(requested: list[str] | None) -> list[str]:
+    return list(dict.fromkeys(
+        suite for name in requested or ["local"] for suite in SUITE_GROUPS.get(name, (name,))
+    ))
 
 
 def checked_suites() -> dict[str, Path]:
@@ -49,7 +61,9 @@ def checked_suites() -> dict[str, Path]:
 
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--suite", choices=("all", *DEFAULT_TIMEOUTS), default="all")
+    parser.add_argument("--suite", action="append",
+                        choices=(*SUITE_GROUPS, *DEFAULT_TIMEOUTS, *toolspace.SUITES),
+                        help="benchmark or group, repeatable (default: local)")
     parser.add_argument("--model", help="served model ID")
     parser.add_argument("--base-url", help="OpenAI-compatible API base URL")
     parser.add_argument("--api-key-env", help="environment variable holding a hosted API key")
@@ -57,32 +71,37 @@ def parse_args():
     parser.add_argument("--output", type=Path, help="output directory, use a separate path per model")
     parser.add_argument("--max-tokens", type=int, default=DEFAULT_MAX_TOKENS,
                         help="maximum output tokens per model turn (default: %(default)s)")
-    parser.add_argument("--temperature", type=float, default=0.7)
+    parser.add_argument("--temperature", type=float, help="override decoding temperature for Office30, MCP30 or AutomationBench")
     parser.add_argument("--thinking", action=argparse.BooleanOptionalAction, default=True)
-    parser.add_argument("--workers", type=int, default=6)
-    parser.add_argument("--timeout", type=int, help="seconds per task, overrides both suite defaults")
-    parser.add_argument("--limit", type=int, help="run the first N tasks in each chosen suite")
-    parser.add_argument("--check-data", action="store_true", help="verify the 60 local task packages without Docker or API calls")
+    parser.add_argument("--workers", type=int, help="overwrite the benchmark's default concurrency")
+    parser.add_argument("--timeout", type=int, help="seconds per task for Office30 or MCP30")
+    parser.add_argument("--limit", type=int, help="limit selected tasks in each benchmark")
+    parser.add_argument("--toolspace-dir", type=Path, default=ROOT / "generated/benchmarks/toolspace",
+                        help="directory for the pinned ToolSpace checkout")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--setup", action="store_true", help="install the selected benchmark dependencies")
+    mode.add_argument("--check-data", action="store_true", help="validate selected benchmark data without model calls")
     args = parser.parse_args()
-    if not args.check_data and not all((args.model, args.base_url, args.output)):
+    if not (args.setup or args.check_data) and not all((args.model, args.base_url, args.output)):
         parser.error("--model, --base-url and --output are required to run the benchmark")
-    if args.max_tokens <= 0 or args.workers <= 0:
+    if args.max_tokens <= 0 or (args.workers is not None and args.workers <= 0):
         parser.error("--max-tokens and --workers must be positive")
     if args.timeout is not None and args.timeout <= 0:
         parser.error("--timeout must be positive")
-    if args.limit is not None and not 1 <= args.limit <= 30:
-        parser.error("--limit must be between 1 and 30")
-    if not 0 <= args.temperature <= 2:
+    if args.limit is not None and args.limit <= 0:
+        parser.error("--limit must be positive")
+    if args.temperature is not None and not 0 <= args.temperature <= 2:
         parser.error("--temperature must be between 0 and 2")
     return args
 
 
 def inference_command(args, path: Path, output: Path, suite: str) -> list[str]:
+    temperature = 0.7 if args.temperature is None else args.temperature
     command = [
         sys.executable, "-B", str(ROOT / "data-synthesis/office-task-pipeline/infer.py"),
         "--tasks", str(path), "--output", str(output), "--model", args.model, "--base-url", args.base_url,
-        "--max-tokens", str(args.max_tokens), "--temperature", str(args.temperature),
-        "--workers", str(args.workers), "--timeout", str(args.timeout or DEFAULT_TIMEOUTS[suite]),
+        "--max-tokens", str(args.max_tokens), "--temperature", str(temperature),
+        "--workers", str(args.workers or 6), "--timeout", str(args.timeout or DEFAULT_TIMEOUTS[suite]),
         "--enable-thinking" if args.thinking else "--disable-thinking",
         "--no-offline" if urlsplit(args.base_url).scheme == "https" else "--offline", "--verify",
     ]
@@ -91,17 +110,39 @@ def inference_command(args, path: Path, output: Path, suite: str) -> list[str]:
     return command
 
 
-def main():
-    args = parse_args()
-    suites = checked_suites()
-    if args.check_data:
-        print("Verified 30 Office and 30 MCP task packages and their holdout IDs.")
-        return
+def toolspace_command(args, root: Path, suite: str, output: Path | None = None) -> int:
+    command = toolspace.suite_command(root, suite, setup=args.setup, check=args.check_data,
+                                      output=output, limit=None if args.setup else args.limit)
+    name = output.parent.name if output else "data-check"
+    name = "benchmark-" + workflow.digest({"name": name})[:12]
+    env = toolspace.suite_environment(args, suite, name)
+    return subprocess.run(command, env=env, cwd=root, check=False).returncode
 
+
+def main() -> int:
+    args = parse_args()
+    chosen = selected_suites(args.suite)
+    local = [suite for suite in chosen if suite in DEFAULT_TIMEOUTS]
+    external = [suite for suite in chosen if suite in toolspace.SUITES]
+    suites = checked_suites() if local else {}
+    if args.check_data and local:
+        print("Verified 30 Office and 30 MCP task packages and their holdout IDs.")
+    toolspace_root = toolspace.checkout_at(args.toolspace_dir.resolve(), install=args.setup) if external else None
+
+    if args.setup or args.check_data:
+        failures = []
+        if args.setup and "office30" in local:
+            code = subprocess.run(["bash", str(ROOT / "scripts/setup-upstream.sh")], check=False).returncode
+            if code:
+                failures.append("office30")
+        for suite in external:
+            if toolspace_command(args, toolspace_root, suite):
+                failures.append(suite)
+        return report_failures(failures)
     workflow.configure_api(args)
-    chosen = list(suites) if args.suite == "all" else [args.suite]
-    workflow.docker_preflight("mcp" if "mcp30" in chosen else "office")
-    if "office30" in chosen:
+    if local:
+        workflow.docker_preflight("mcp" if "mcp30" in local else "office")
+    if "office30" in local:
         subprocess.run(["bash", str(ROOT / "scripts/setup-upstream.sh")], check=True)
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=True)
@@ -110,15 +151,32 @@ def main():
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             raise SystemExit(f"A benchmark is already running in {output}") from None
+        failures = []
         for suite in chosen:
             destination = output / suite
             destination.mkdir(exist_ok=True)
             workflow.frozen_config(destination / "benchmark-config.json", {
-                **workflow.model_config(args), "suite": suite, "temperature": args.temperature,
+                **workflow.model_config(args), "suite": suite,
+                "temperature": 0.7 if args.temperature is None and suite in local else args.temperature,
                 "thinking": args.thinking, "limit": args.limit,
             })
-            subprocess.run(inference_command(args, suites[suite], destination, suite), check=True, cwd=ROOT)
+            if suite in suites:
+                code = subprocess.run(inference_command(args, suites[suite], destination, suite), check=False, cwd=ROOT).returncode
+            else:
+                code = toolspace_command(args, toolspace_root, suite, destination)
+            if code:
+                failures.append(suite)
+    return report_failures(failures)
+
+
+def report_failures(failures: list[str]) -> int:
+    if failures:
+        print(f"Benchmarks with nonzero exit status: {', '.join(failures)}", file=sys.stderr)
+    return int(bool(failures))
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        raise SystemExit(main())
+    except workflow.REVIEW_ERRORS as exc:
+        raise SystemExit(str(exc)) from None
