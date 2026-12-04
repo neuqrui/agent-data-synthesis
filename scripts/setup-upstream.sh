@@ -19,6 +19,8 @@ else
   git -C "$stage" remote add origin "$UPSTREAM"
   git -C "$stage" fetch --depth 1 origin "$REVISION"
   git -C "$stage" checkout -q --detach FETCH_HEAD
-  mv -T "$stage" "$DEST"
+  if ! "${OFFICE_PYTHON:-python3}" -c 'import os, sys; os.rename(sys.argv[1], sys.argv[2])' "$stage" "$DEST"; then
+    [[ "$(git -C "$DEST" rev-parse HEAD 2>/dev/null || true)" == "$REVISION" ]]
+  fi
 fi
 printf 'Using file-manipulation-pipeline at %s\n' "$REVISION"

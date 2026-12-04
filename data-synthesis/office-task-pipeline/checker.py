@@ -5,10 +5,13 @@ from __future__ import annotations
 import csv
 import json
 import re
+import tempfile
 from datetime import date
 from pathlib import Path
 from xml.etree.ElementTree import ParseError
 from zipfile import BadZipFile, ZipFile
+
+from office_verifier import validate_assertions_spec, verify_deliveries
 
 
 AREAS = ("inputs", "solvability", "delivery", "scoring", "leakage")
@@ -19,29 +22,48 @@ OFFICE_PARTS = {
 }
 REFERENCE = re.compile(r"(?<![\w/])(?:\./)?reference_files/([^\s`'\"<>),;]+)")
 SECTION_POINTS = re.compile(r"^#{1,6}\s+.*?\((\d+)\s+(?:points?|pts)\)\s*$", re.I)
-TOTAL_POINTS = re.compile(r"^Total points:\s*(\d+)\s*$", re.I | re.M)
+TOTAL_POINTS = re.compile(
+    r"(?:\bTotal\s+(?:points|positive)\s*[:=]\s*(\d+)\b|\bTotal:\s*(\d+)\s+(?:points?|pts)\b)",
+    re.I | re.M,
+)
+BULLET_ITEM_POINTS = re.compile(r"^\s*[-*]\s+[A-Z]\d+\s*\((\d+)\)")
+INLINE_ITEM_END_POINTS = re.compile(r"\((\d+)\)\s*\.?\s*$")
+ITEM_START = re.compile(r"^\s*(?:[-*]\s+)?[A-Z]\d+[.\s(]")
 
 
 def _rubric_discrepancies(rubric: str) -> list[str]:
     discrepancies = []
-    declared_total = TOTAL_POINTS.search(rubric)
+    declared_match = TOTAL_POINTS.search(rubric)
+    declared_total = int(declared_match.group(1) or declared_match.group(2)) if declared_match else None
     table_total = 0
+    prose_total = 0
     heading = ""
-    cells_for_section = []
+    in_penalties = False
+    cells_for_section: list[int] = []
+    prose_for_section: list[int] = []
     weight_column = None
 
     def compare_section() -> None:
         match = SECTION_POINTS.fullmatch(heading)
-        if match and cells_for_section and sum(cells_for_section) != int(match[1]):
+        items = cells_for_section or prose_for_section
+        if match and items and sum(items) != int(match[1]):
             discrepancies.append(
                 f"{heading.lstrip('# ')} declares {match[1]} points, "
-                f"but its scored rows sum to {sum(cells_for_section)}."
+                f"but its scored items sum to {sum(items)}."
             )
 
+    current_item_pts: int | None = None
+    in_prose_item = False
     for line in rubric.splitlines():
         if line.startswith("#"):
+            if in_prose_item and current_item_pts is not None:
+                prose_for_section.append(current_item_pts)
+                prose_total += current_item_pts
+            in_prose_item, current_item_pts = False, None
             compare_section()
-            heading, cells_for_section, weight_column = line.strip(), [], None
+            heading = line.strip()
+            in_penalties = "penalt" in heading.casefold()
+            cells_for_section, prose_for_section, weight_column = [], [], None
         elif line.startswith("|") and line.rstrip().endswith("|"):
             cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
             for i, cell in enumerate(cells):
@@ -51,15 +73,45 @@ def _rubric_discrepancies(rubric: str) -> list[str]:
             else:
                 if weight_column is not None and len(cells) > weight_column:
                     value = cells[weight_column]
-                    if value.isdecimal():
+                    if value.isdecimal() and not in_penalties:
                         cells_for_section.append(int(value))
                         table_total += int(value)
         else:
             weight_column = None
+            if in_penalties:
+                continue
+            m_bullet = BULLET_ITEM_POINTS.match(line)
+            if m_bullet:
+                if in_prose_item and current_item_pts is not None:
+                    prose_for_section.append(current_item_pts)
+                    prose_total += current_item_pts
+                pts = int(m_bullet.group(1))
+                prose_for_section.append(pts)
+                prose_total += pts
+                in_prose_item, current_item_pts = False, None
+                continue
+            if ITEM_START.match(line):
+                if in_prose_item and current_item_pts is not None:
+                    prose_for_section.append(current_item_pts)
+                    prose_total += current_item_pts
+                in_prose_item, current_item_pts = True, None
+            if in_prose_item:
+                m_end = INLINE_ITEM_END_POINTS.search(line)
+                if m_end:
+                    current_item_pts = int(m_end.group(1))
+                elif not line.strip():
+                    if current_item_pts is not None:
+                        prose_for_section.append(current_item_pts)
+                        prose_total += current_item_pts
+                    in_prose_item, current_item_pts = False, None
+    if in_prose_item and current_item_pts is not None:
+        prose_for_section.append(current_item_pts)
+        prose_total += current_item_pts
     compare_section()
-    if declared_total and table_total and int(declared_total[1]) != table_total:
+    observed_total = table_total or prose_total
+    if declared_total is not None and observed_total and declared_total != observed_total:
         discrepancies.append(
-            f"Declared total is {declared_total[1]}, but scored table rows sum to {table_total}."
+            f"Declared total is {declared_total}, but scored items sum to {observed_total}."
         )
     return discrepancies
 
@@ -162,6 +214,44 @@ def static_findings(outputs: Path) -> list[dict[str, str]]:
                 raise RuntimeError("Checker requires openpyxl to inspect XLSX; use the pipeline .venv interpreter.") from exc
             except (BadZipFile, csv.Error, UnicodeError, OSError, KeyError, ParseError, ValueError) as exc:
                 add("inputs", f"{label}: {exc}", "Regenerate the attachment and ensure its rows can be parsed.")
+
+    assertions_path = outputs / "assertions.json"
+    if assertions_path.is_file():
+        try:
+            spec_data = json.loads(assertions_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            add("scoring", f"assertions.json: invalid JSON ({exc})", "Write valid JSON matching the assertions schema.")
+            return findings
+        schema_errors = validate_assertions_spec(spec_data)
+        for err in schema_errors:
+            add("scoring", f"assertions.json: {err}", "Fix the assertion schema in assertions.json.")
+        if not schema_errors:
+            completed = outputs / "completed_work"
+            if completed.is_dir() and any(p.is_file() for p in completed.rglob("*")):
+                gold = verify_deliveries(spec_data, completed)
+                if not gold["all_passed"]:
+                    failed = [f"{r['id']}: {r['detail']}" for r in gold["results"] if not r["passed"]]
+                    add(
+                        "scoring",
+                        f"assertions.json failed on completed_work ({len(failed)} failed: {'; '.join(failed[:4])}).",
+                        "Reconcile assertions.json with completed_work so gold deliverables pass 100% of assertions.",
+                    )
+            with tempfile.TemporaryDirectory(prefix="checker-empty-") as empty_dir:
+                empty_res = verify_deliveries(spec_data, Path(empty_dir))
+                if empty_res["partial_credit"] > 0:
+                    add(
+                        "scoring",
+                        "assertions.json awards positive credit on an empty deliveries directory.",
+                        "Ensure positive assertions require actual delivered artifacts.",
+                    )
+            if refs.is_dir() and any(p.is_file() for p in refs.rglob("*")):
+                raw_res = verify_deliveries(spec_data, refs)
+                if raw_res["all_passed"]:
+                    add(
+                        "scoring",
+                        "assertions.json passes 100% against unmodified reference_files/.",
+                        "Add assertions checking the actual computed deliverables, not just raw inputs.",
+                    )
     return findings
 
 

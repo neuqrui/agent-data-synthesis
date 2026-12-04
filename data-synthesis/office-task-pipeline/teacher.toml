@@ -107,14 +107,59 @@ type = "disabled"
 [models."Qwen3.8-27B".limit]
 context = 262144
 input = 229376
-output = 16384
+output = 32768
+
+[models."Qwen3.8-27B".compatibility]
+maxTokensField = "max_tokens"
+reasoningField = "reasoning_content"
+
+[models."Qwen3.8-27B".body]
+temperature = 0.7
+
+[models."Qwen3.8-27B".body.chat_template_kwargs]
+enable_thinking = true
+reasoning_effort = "medium"
+
+[stage_model_overrides.classify."Qwen3.8-27B".limit]
+input = 229376
+output = 32768
+
+[stage_model_overrides.classify."Qwen3.8-27B".body.chat_template_kwargs]
+enable_thinking = true
+reasoning_effort = "medium"
+
+[stage_model_overrides.stage1."Qwen3.8-27B".limit]
+input = 229376
+output = 32768
+
+[stage_model_overrides.stage1."Qwen3.8-27B".body.chat_template_kwargs]
+enable_thinking = true
+reasoning_effort = "medium"
+
+[stage_model_overrides.stage2."Qwen3.8-27B".limit]
+input = 196608
+output = 49152
 
 [stage_model_overrides.stage2."Qwen3.8-27B".body.chat_template_kwargs]
-enable_thinking = false
+enable_thinking = true
+reasoning_effort = "medium"
+
+[stage_model_overrides.checker."Qwen3.8-27B".limit]
+input = 229376
+output = 16384
+
+[stage_model_overrides.checker."Qwen3.8-27B".body]
+temperature = 0.7
+
+[stage_model_overrides.checker."Qwen3.8-27B".body.chat_template_kwargs]
+enable_thinking = true
+reasoning_effort = "low"
 
 [timeout]
+classify = 1800
 stage1 = 3600
-stage2 = 4200
+stage2 = 7200
+checker = 3600
 
 [[permission]]
 action = "shell"

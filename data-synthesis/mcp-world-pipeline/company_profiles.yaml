@@ -1,0 +1,440 @@
+# 25 diverse company worlds covering 12+ industries & cross-environment bundles
+# Each world spawns 15-25 deterministic tasks across multiple recipes and native/api_fetch modes.
+
+worlds:
+  - world_id: w01_cloudsec_saas
+    company_name: Northstar CloudSec Inc.
+    industry: B2B Cloud Security SaaS
+    domain_tags: [technology, business, finance]
+    keywords: [cloud, security, software, revenue, enterprise, SaaS, contract, SLA]
+    saas_apps: [hubspot, zendesk, jira, confluence, slack, gmail]
+    distractor_app: trello
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: vip_sla_escalation_and_erp_credit
+        recipe: R2_R3_cross
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Read SLA credit policy in Confluence and reference cost/contract table, find breached VIP Zendesk tickets, file linked Jira bug, record SLA credit in SQLite ERP ledger, and notify account channel in Slack without touching non-VIP or closed tickets.
+      - slug: sales_renewal_api_fetch
+        recipe: R1
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: false
+        brief: Using api_search and api_fetch, cross-check Gmail renewal requests against HubSpot deals, update qualifying deals to renewal_pending, and send Slack summary to #sales-ops while leaving declined deals untouched.
+
+  - world_id: w02_finbridge_capital
+    company_name: FinBridge Asset Management
+    industry: Financial Advisory & Asset Management
+    domain_tags: [finance, tax, business]
+    keywords: [financial, tax, budget, expenditure, investment, treasury, audit, revenue]
+    saas_apps: [quickbooks, hubspot, gmail, slack, google_sheets]
+    distractor_app: asana
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: quarterly_invoice_reconciliation
+        recipe: R3
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Reconcile reference financial figures against SQLite ERP disbursements and QuickBooks invoices, create missing approved bills in QuickBooks, flag discrepancies in ERP table, and email controller summary.
+      - slug: client_portfolio_sheet_sync
+        recipe: R5
+        mcp_mode: api_fetch
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Compute key ratio metrics from reference files, update target rows in Google Sheets via api_fetch, and alert #finance-review on Slack.
+
+  - world_id: w03_greengrid_energy
+    company_name: GreenGrid Renewables Ltd.
+    industry: Renewable Energy & Utilities
+    domain_tags: [energy, utilities, environment]
+    keywords: [energy, electricity, renewable, generation, solar, wind, emissions, utility]
+    saas_apps: [jira, google_sheets, confluence, slack, gmail]
+    distractor_app: zendesk
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: grid_outage_compliance_audit
+        recipe: R5
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Cross-check reference energy generation tables against SQLite plant telemetry logs and Confluence outage reporting rules, create Jira incident tickets only for plants exceeding threshold, and update Google Sheets tracker.
+
+  - world_id: w04_meridian_freight
+    company_name: Meridian Freight & Port Logistics
+    industry: Freight & Transportation Logistics
+    domain_tags: [transport, operations, procurement]
+    keywords: [freight, port, transport, shipping, traffic, fleet, logistics, tonnage]
+    saas_apps: [asana, zendesk, google_sheets, slack, gmail]
+    distractor_app: hubspot
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: shipment_delay_claim_triage
+        recipe: R2_R3_cross
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Compare port freight throughput reference files and SQLite shipment manifests against open Zendesk delay claims, update eligible claims and ERP compensation table, and assign Asana follow-up tasks.
+
+  - world_id: w05_clearpath_health
+    company_name: ClearPath Regional Clinics
+    industry: Healthcare Operations & Clinics
+    domain_tags: [health-operations, assessment]
+    keywords: [health, hospital, clinic, patient, medical, care, waiting, NHS]
+    saas_apps: [bamboohr, zendesk, confluence, google_calendar, gmail]
+    distractor_app: mailchimp
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: clinic_staffing_policy_compliance
+        recipe: R4
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Read clinic staffing ratio policy in Confluence and reference health operational stats, check BambooHR active staff rosters, schedule coverage review meetings in Google Calendar for understaffed clinics, and email ops lead.
+
+  - world_id: w06_verve_commerce
+    company_name: Verve Direct Retail Group
+    industry: Omnichannel E-commerce & Retail
+    domain_tags: [business, operations, finance]
+    keywords: [retail, sales, consumer, price, order, inventory, trade]
+    saas_apps: [intercom, xero, airtable, slack, gmail]
+    distractor_app: jira
+    include_local_files: false
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: refund_policy_xero_sync
+        recipe: R2_R3_cross
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: true
+        brief: Query SQLite orders and Intercom refund conversations, apply return-window rules, issue credit entries in Xero for valid orders only, and update Airtable return log.
+
+  - world_id: w07_brightleaf_edu
+    company_name: BrightLeaf University Systems
+    industry: Higher Education & EdTech
+    domain_tags: [education, assessment]
+    keywords: [education, school, student, university, outcomes, grant, enrollment]
+    saas_apps: [notion, google_sheets, google_calendar, gmail, slack]
+    distractor_app: salesforce
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: scholarship_outcomes_sync
+        recipe: R5
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Extract scholarship eligibility criteria from Notion and outcomes metrics from reference education files, update qualifying cohort metrics in Google Sheets, and schedule advisor check-ins.
+
+  - world_id: w08_apex_procurement
+    company_name: Apex Industrial Procurement Co.
+    industry: Supply Chain & Government Procurement
+    domain_tags: [procurement, operations, business-compliance]
+    keywords: [procurement, tender, supplier, contract, spending, vendor, compliance]
+    saas_apps: [monday, docusign, quickbooks, gmail, slack]
+    distractor_app: buffer
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: vendor_contract_approval_gate
+        recipe: R3
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Verify supplier bids in reference procurement sheets against SQLite vendor risk ratings and DocuSign envelope status, approve compliant POs in QuickBooks and Monday, and reject non-compliant bids via Gmail.
+
+  - world_id: w09_aquaguard_env
+    company_name: AquaGuard Environmental Services
+    industry: Water Quality & Environmental Monitoring
+    domain_tags: [environment, water quality]
+    keywords: [water, quality, environment, pollution, river, monitoring, sampling, agricultural]
+    saas_apps: [jira, airtable, confluence, slack, gmail]
+    distractor_app: hubspot
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: water_exceedance_incident_dispatch
+        recipe: R5
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Analyze reference water/environmental monitoring files and SQLite lab readings against Confluence threshold limits, log violations in Airtable and Jira, and alert #field-ops in Slack.
+
+  - world_id: w10_pulse_adtech
+    company_name: Pulse Digital Media Agency
+    industry: Digital Marketing & AdTech
+    domain_tags: [media, business, technology]
+    keywords: [media, advertising, digital, campaign, audience, market]
+    saas_apps: [google_ads, mailchimp, airtable, slack, gmail]
+    distractor_app: bamboohr
+    include_local_files: false
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: roas_campaign_reallocation
+        recipe: R6
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: false
+        brief: Pull campaign metrics from Google Ads via api_fetch, identify underperforming campaigns and top-converting segments, update Airtable budget plan and Mailchimp segment tags, and post recap in Slack.
+
+  - world_id: w11_cobalt_hr
+    company_name: Cobalt Talent & Workforce Solutions
+    industry: Enterprise HR & Recruiting
+    domain_tags: [business, operations, employment statistics]
+    keywords: [employment, workforce, wages, labour, staffing, recruitment, earnings]
+    saas_apps: [bamboohr, recruitee, docusign, google_calendar, gmail]
+    distractor_app: quickbooks
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: executive_onboarding_workflow
+        recipe: R4
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Cross-check Recruitee hired candidates and DocuSign signed offers against reference wage band data, create BambooHR employee records only for fully signed candidates, and book orientation on Google Calendar.
+
+  - world_id: w12_strata_proptech
+    company_name: Strata Commercial Facilities Group
+    industry: Commercial Real Estate & Facilities
+    domain_tags: [public facility inventory, operations, finance]
+    keywords: [facility, building, property, housing, maintenance, lease, inventory]
+    saas_apps: [freshdesk, trello, wave, gmail, slack]
+    distractor_app: mailchimp
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: tenant_maintenance_billing
+        recipe: R2_R3_cross
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Cross-check Freshdesk maintenance tickets with SQLite lease clauses and reference facility inventory, create Trello work orders and Wave invoices only for tenant-billable repairs.
+
+  - world_id: w13_helios_pharma
+    company_name: Helios Clinical Research Ops
+    industry: Biotech & Clinical Trials
+    domain_tags: [health-operations, assessment, business-compliance]
+    keywords: [clinical, health, safety, trial, regulatory, compliance, audit]
+    saas_apps: [confluence, jira, google_drive, gmail, slack]
+    distractor_app: hubspot
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: protocol_deviation_tracking
+        recipe: R2
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Review Confluence SOP deviation rules and reference compliance logs, file high-severity Jira CAPA tickets, and send audit notifications via Gmail without duplicating existing tickets.
+
+  - world_id: w14_vanguard_insure
+    company_name: Vanguard Commercial Insurance
+    industry: Insurance Claims & Underwriting
+    domain_tags: [finance, business-compliance, assessment]
+    keywords: [insurance, claim, risk, tax, financial, loss, coverage]
+    saas_apps: [salesforce, zendesk, quickbooks, gmail, slack]
+    distractor_app: trello
+    include_local_files: false
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: policy_claim_payout_verification
+        recipe: R3
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: true
+        brief: Verify Zendesk claims against SQLite policy coverage limits and Salesforce account standing, record approved payouts in QuickBooks, and notify claims desk in Slack.
+
+  - world_id: w15_atlas_manufacturing
+    company_name: Atlas Precision Manufacturing
+    industry: Industrial Manufacturing & QA
+    domain_tags: [operations, technology, procurement]
+    keywords: [manufacturing, production, industrial, supply, quality, trade, output]
+    saas_apps: [jira, asana, google_sheets, slack, gmail]
+    distractor_app: intercom
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: supplier_defect_escalation
+        recipe: R5
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Aggregate batch defect rates from SQLite QA logs and reference production tables, flag failing suppliers in Google Sheets, open Jira supplier CAPAs, and update Asana line schedule.
+
+  - world_id: w16_kestrel_telecom
+    company_name: Kestrel Enterprise Telecom
+    industry: Telecommunications & Network Ops
+    domain_tags: [technology, operations, business]
+    keywords: [telecom, broadband, network, connectivity, digital, infrastructure]
+    saas_apps: [helpscout, jira, notion, slack, gmail]
+    distractor_app: wave
+    include_local_files: false
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: enterprise_circuit_sla_triage
+        recipe: R2
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: false
+        brief: Check Notion SLA tiers and HelpScout enterprise outage tickets via api_fetch, escalate P1 incidents to Jira, and notify #noc-alerts on Slack.
+
+  - world_id: w17_harbor_legal
+    company_name: Harbor & Vance Corporate Law
+    industry: Legal & Regulatory Advisory
+    domain_tags: [business-compliance, finance, tax]
+    keywords: [legal, regulation, compliance, tax, governance, policy, statutory]
+    saas_apps: [docusign, notion, xero, gmail, google_calendar]
+    distractor_app: google_ads
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: retainer_billing_and_filing_deadlines
+        recipe: R3
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Match signed DocuSign engagement letters and Notion matter records against statutory deadlines in reference files, create Xero retainer invoices, and calendar filing deadlines.
+
+  - world_id: w18_solstice_hospitality
+    company_name: Solstice Boutique Hotels
+    industry: Hospitality & Corporate Events
+    domain_tags: [business, operations, finance]
+    keywords: [tourism, hospitality, travel, accommodation, revenue, expenditure]
+    saas_apps: [hubspot, calendly, quickbooks, gmail, slack]
+    distractor_app: jira
+    include_local_files: false
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: corporate_event_deposit_reconciliation
+        recipe: R1
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: true
+        brief: Match Calendly event bookings and SQLite room-block reservations with HubSpot deals, issue QuickBooks deposit invoices for confirmed bookings only, and send confirmation emails.
+
+  - world_id: w19_metro_transit
+    company_name: MetroLink Public Transit Authority
+    industry: Public Transit & Fleet Operations
+    domain_tags: [transportation performance, transport, public facility inventory]
+    keywords: [bus, rail, transit, passenger, highway, transport, performance, road]
+    saas_apps: [monday, zendesk, google_sheets, slack, gmail]
+    distractor_app: salesforce
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: route_on_time_performance_audit
+        recipe: R5
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Compute route OTP metrics from reference transit performance files and SQLite dispatch logs, log below-target routes in Google Sheets and Monday board, and alert transit supervisors.
+
+  - world_id: w20_terragrow_agri
+    company_name: TerraGrow AgriSupply Co.
+    industry: Agribusiness & Commodity Supply
+    domain_tags: [environment, business, procurement]
+    keywords: [agricultural, farm, crop, food, price, index, commodity, trade]
+    saas_apps: [salesforce, airtable, wave, gmail, slack]
+    distractor_app: confluence
+    include_local_files: true
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: commodity_price_contract_adjustment
+        recipe: R3
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: true
+        brief: Extract commodity price index shifts from reference agricultural price notices, recalculate indexed supplier contracts in SQLite, update Airtable contract table, and create Wave adjustment bills.
+
+  - world_id: w21_orion_semiconductor
+    company_name: Orion Microelectronics Corp.
+    industry: Semiconductor Design & Foundry Ops
+    domain_tags: [technology, finance, operations]
+    keywords: [technology, research, export, industrial, innovation, capital, trade]
+    saas_apps: [jira, confluence, bamboohr, slack, gmail]
+    distractor_app: mailchimp
+    include_local_files: false
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: tapeout_milestone_and_access_audit
+        recipe: R5
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: true
+        brief: Audit Jira tapeout blockers against SQLite wafer lot records and BambooHR department rosters, reassign orphaned blockers, and post executive status in Slack.
+
+  - world_id: w22_beacon_nonprofit
+    company_name: Beacon Community Grants Foundation
+    industry: Non-Profit & Public Grantmaking
+    domain_tags: [education, finance, assessment]
+    keywords: [grant, funding, charity, public, expenditure, community, education]
+    saas_apps: [airtable, google_sheets, quickbooks, gmail, slack]
+    distractor_app: zendesk
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: grant_disbursement_compliance
+        recipe: R7_R3_cross
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Verify grantee financial submissions in reference files against Airtable grant caps, compute exact eligible tranche payouts, record QuickBooks disbursements, and update Google Sheets ledger.
+
+  - world_id: w23_summit_consulting
+    company_name: Summit Strategy Partners
+    industry: Management & Financial Consulting
+    domain_tags: [finance, business, tax]
+    keywords: [economic, fiscal, budget, forecast, productivity, corporate, tax]
+    saas_apps: [hubspot, asana, xero, google_calendar, gmail]
+    distractor_app: freshdesk
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: engagement_utilization_billing
+        recipe: R3
+        mcp_mode: api_fetch
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Cross-check Asana project hours and HubSpot SOW caps with reference rate schedules, generate accurate Xero client invoices via api_fetch, and email partners on over-cap projects.
+
+  - world_id: w24_civicworks_data
+    company_name: CivicWorks Analytics Bureau
+    industry: Public Sector Economic & Statistical Analysis
+    domain_tags: [finance, energy statistics, employment statistics]
+    keywords: [statistics, index, budget, quarterly, annual, GDP, revenue, expenditure]
+    saas_apps: [google_drive, google_sheets, slack, gmail]
+    distractor_app: trello
+    include_local_files: true
+    include_sqlite_erp: false
+    task_scenarios:
+      - slug: multi_file_quantitative_reconciliation
+        recipe: R7
+        mcp_mode: native
+        use_local_files: true
+        use_sqlite_erp: false
+        brief: Perform multi-document quantitative analysis across reference statistical reports and tables (exact YoY/CAGR/unit conversions), write verified structured JSON report to deliveries/answer.json, and record headline metrics in Google Sheets.
+
+  - world_id: w25_nexus_cyberops
+    company_name: Nexus Managed Security Ops
+    industry: Managed Security & Incident Response
+    domain_tags: [technology, business-compliance, operations]
+    keywords: [cyber, incident, security, compliance, SLA, audit, infrastructure]
+    saas_apps: [gorgias, jira, confluence, slack, gmail]
+    distractor_app: hubspot
+    include_local_files: false
+    include_sqlite_erp: true
+    task_scenarios:
+      - slug: soc_alert_containment_workflow
+        recipe: R2
+        mcp_mode: api_fetch
+        use_local_files: false
+        use_sqlite_erp: true
+        brief: Correlate SQLite SIEM alerts with Gorgias customer reports and Confluence incident playbooks via api_fetch, escalate confirmed breaches to Jira, and notify affected client contacts via Gmail.

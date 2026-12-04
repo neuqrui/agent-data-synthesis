@@ -42,4 +42,5 @@ if [[ "$packages" == "$ROOT/datasets/seed-screen/source_packages.jsonl" && ! -s 
 fi
 
 exec "$PYTHON" -B "$ROOT/data-synthesis/office-task-pipeline/generate_batch.py" \
-    --packages "$packages" --out "$out" --workers 2 "${provider[@]}" "$@"
+    --packages "$packages" --out "$out" --workers 2 "${provider[@]}" \
+    --precheck-review-endpoints "${VERIFIER_PRECHECK_ENDPOINTS-http://127.0.0.1:18522/v1,http://127.0.0.1:18523/v1}" "$@"
