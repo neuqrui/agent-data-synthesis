@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="406" viewBox="0 0 1176 406" role="img" aria-labelledby="title description">
+  <title id="title">Office 与 MCP 数据合成流程</title>
+  <desc id="description">从左到右依次为合成并审题、推理和评分、轨迹复核。两条路线共享审题 Agent。复核时修改评分器后重放原轨迹，修改题面或初始环境后重新推理。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#536781"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#98582f"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", "Heiti SC", sans-serif; fill: #192b3f; }
+      .panel { font-size: 24px; font-weight: 650; }
+      .letter { font-family: Arial, sans-serif; font-weight: 700; font-size: 24px; fill: #31587e; }
+      .command { font-family: "SFMono-Regular", Consolas, monospace; font-size: 14px; fill: #536781; }
+      .primary { font-size: 17px; font-weight: 650; }
+      .secondary { font-size: 14px; fill: #465d73; }
+      .result { font-size: 17px; font-weight: 650; fill: #1d4c74; }
+      .feedback-label { font-size: 14px; font-weight: 600; fill: #874c29; }
+      .note { font-size: 13px; fill: #52667b; }
+      .rule { stroke: #a5b4c5; stroke-width: 1; }
+      .process { fill: #f7f9fc; stroke: #aebdcd; }
+      .artifact { fill: #e9f1f8; stroke: #a3b8cf; }
+      .revision { fill: #fbf2e9; stroke: #c5a38a; }
+      .flow, .branch, .feedback { fill: none; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
+      .flow, .branch { stroke: #536781; }
+      .flow { marker-end: url(#arrow); }
+      .feedback { stroke: #98582f; stroke-dasharray: 5 4; marker-end: url(#return-arrow); }
+    </style>
+  </defs>
+
+  <rect width="1176" height="406" fill="#fff"/>
+
+  <g aria-label="阶段标题">
+    <path class="rule" d="M28 66H391 M441 66H731 M783 66H1148"/>
+    <text class="letter" x="28" y="49">a</text>
+    <text class="panel" x="54" y="49">合成并审题</text>
+    <text class="command" x="390" y="47" text-anchor="end">synthesize</text>
+    <text class="letter" x="441" y="49">b</text>
+    <text class="panel" x="468" y="49">推理与评分</text>
+    <text class="command" x="730" y="47" text-anchor="end">infer</text>
+    <text class="letter" x="783" y="49">c</text>
+    <text class="panel" x="808" y="49">轨迹复核</text>
+    <text class="command" x="1148" y="47" text-anchor="end">audit</text>
+  </g>
+
+  <g aria-label="主要数据流">
+    <path class="branch" d="M209 119V132H111 M209 132H307 M111 206V217H209 M307 206V217H209"/>
+    <path class="flow" d="M111 132V143"/>
+    <path class="flow" d="M307 132V143"/>
+    <path class="flow" d="M209 217V230"/>
+    <path class="flow" d="M209 278V304"/>
+    <path class="flow" d="M391 326H410V111H441"/>
+    <path class="flow" d="M586 142V173"/>
+    <path class="flow" d="M586 229V304"/>
+    <path class="flow" d="M731 326H756V111H783"/>
+    <path class="branch" d="M966 142V156H839 M966 156H1090 M839 229V259H902 M964 229V259H902"/>
+    <path class="flow" d="M839 156V173"/>
+    <path class="flow" d="M964 156V173"/>
+    <path class="flow" d="M1090 156V173"/>
+    <path class="flow" d="M902 259V304"/>
+    <path class="flow" d="M1090 229V304"/>
+    <path class="feedback" d="M1090 348V372H428V128H441"/>
+  </g>
+
+  <g aria-label="合成并审题">
+    <rect class="artifact" x="28" y="84" width="363" height="35" rx="5"/>
+    <text class="result" x="209" y="107" text-anchor="middle">已审核的材料组包</text>
+
+    <rect class="process" x="28" y="143" width="165" height="63" rx="5"/>
+    <rect class="process" x="223" y="143" width="168" height="63" rx="5"/>
+    <text class="primary" x="41" y="167">Office</text>
+    <text class="secondary" x="179" y="165" text-anchor="end">OpenCode</text>
+    <text class="secondary" x="41" y="190">模板 → 设计 → 出题</text>
+    <text class="primary" x="236" y="167">MCP</text>
+    <text class="secondary" x="377" y="165" text-anchor="end">直调 LLM</text>
+    <text class="secondary" x="236" y="190">世界 → 场景 → 出题</text>
+
+    <rect class="process" x="28" y="230" width="363" height="48" rx="5"/>
+    <text class="primary" x="42" y="251">共享审题 Agent 与程序验收</text>
+    <text class="secondary" x="377" y="251" text-anchor="end">合成模型</text>
+    <text class="secondary" x="42" y="270">检查并修订任务 · 校验格式和初态零分</text>
+
+    <rect class="artifact" x="28" y="304" width="363" height="44" rx="5"/>
+    <text class="result" x="209" y="333" text-anchor="middle">已审 Harbor 任务包 + 审核清单</text>
+  </g>
+
+  <g aria-label="推理与评分">
+    <rect class="process" x="441" y="84" width="290" height="58" rx="5"/>
+    <text class="primary" x="455" y="108">OpenCode 解题 Agent</text>
+    <text class="secondary" x="455" y="130">独立推理模型 · 读取附件或调用 MCP</text>
+
+    <rect class="process" x="441" y="173" width="290" height="56" rx="5"/>
+    <text class="primary" x="455" y="197">确定性 verifier</text>
+    <text class="secondary" x="455" y="218">Office 交付文件 · MCP 最终状态</text>
+
+    <rect class="artifact" x="441" y="304" width="290" height="44" rx="5"/>
+    <text class="result" x="586" y="323" text-anchor="middle">解题轨迹 + 原始分数</text>
+    <text class="secondary" x="586" y="341" text-anchor="middle">附最终交付或状态</text>
+  </g>
+
+  <g aria-label="轨迹复核">
+    <rect class="process" x="783" y="84" width="365" height="58" rx="5"/>
+    <text class="primary" x="797" y="108">复核 Agent</text>
+    <text class="secondary" x="797" y="130">对照题目、评分器、轨迹和状态 · 默认复用合成模型</text>
+
+    <rect class="process" x="783" y="173" width="112" height="56" rx="5"/>
+    <rect class="process" x="908" y="173" width="112" height="56" rx="5"/>
+    <rect class="revision" x="1032" y="173" width="116" height="56" rx="5"/>
+    <text class="primary" x="839" y="197" text-anchor="middle">分数合理</text>
+    <text class="secondary" x="839" y="218" text-anchor="middle">沿用原分</text>
+    <text class="primary" x="964" y="197" text-anchor="middle">修评分器</text>
+    <text class="secondary" x="964" y="218" text-anchor="middle">重放原轨迹</text>
+    <text class="primary" x="1090" y="197" text-anchor="middle">修题面或初态</text>
+    <text class="secondary" x="1090" y="218" text-anchor="middle">原轨迹退出</text>
+
+    <rect class="artifact" x="783" y="304" width="237" height="44" rx="5"/>
+    <rect class="revision" x="1032" y="304" width="116" height="44" rx="5"/>
+    <text class="result" x="902" y="323" text-anchor="middle">训练轨迹 JSONL</text>
+    <text class="secondary" x="902" y="341" text-anchor="middle">验收通过且分数达阈值</text>
+    <text class="primary" x="1090" y="333" text-anchor="middle">修订任务</text>
+
+    <text class="feedback-label" x="754" y="363" text-anchor="middle">用修订任务重新推理</text>
+  </g>
+
+  <g aria-label="连线图例">
+    <path class="branch" d="M28 382H49"/>
+    <text class="note" x="57" y="386">任务与轨迹流转</text>
+    <path d="M177 382H198" stroke="#98582f" stroke-width="1.45" stroke-dasharray="5 4"/>
+    <text class="note" x="206" y="386">重跑</text>
+  </g>
+</svg>

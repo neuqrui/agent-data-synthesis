@@ -4,46 +4,9 @@
 
 ## 数据合成流程图
 
-```mermaid
-flowchart TB
-    seeds["已审核的材料组包<br/>清单 + 原始附件"]
+![横向三阶段数据合成流程图, Office 与 MCP 汇入共享审题, 再独立推理并复核](docs/images/synthesis-workflow.svg)
 
-    subgraph synthesis["1 · synthesize · 合成并审题"]
-        office["Office · OpenCode Agent<br/>元模板匹配 → Designer → Writer"]
-        mcp["MCP · 直调 LLM + 程序校验<br/>复用 MCP Server → 重建业务世界 → 生成场景并出题"]
-        check["共享审题 Agent · 合成模型<br/>检查可解性、交付、评分和泄露，修订候选任务"]
-        approved["程序验收通过<br/>Harbor 任务包 + 审核清单"]
-        office --> check
-        mcp --> check
-        check -->|"结构检查、初态零分"| approved
-    end
-
-    subgraph inference["2 · infer · 推理和评分"]
-        solver["OpenCode 解题 Agent · 独立推理模型<br/>读取附件，按任务调用 MCP 工具"]
-        results["程序评分<br/>完整轨迹 + 最终交付或状态 + 原始分数"]
-        solver --> results
-    end
-
-    subgraph auditing["3 · audit · 复核"]
-        audit["复核 Agent · 默认复用合成模型<br/>对照题面、评分器、轨迹和前后状态"]
-        replay["仅修改评分器<br/>程序重放原轨迹并记录复核分"]
-        rerun["修改题面或初始环境<br/>生成修订任务清单"]
-        training["审核通过且达阈值<br/>训练轨迹 JSONL"]
-        blocked["评分绕过、证据不足或缺少分数<br/>保留复核记录"]
-        audit -->|"分数合理"| training
-        audit -->|"评分器缺陷"| replay
-        replay -->|"重放验收通过"| training
-        replay -->|"重放验收失败"| blocked
-        audit -->|"任务或环境缺陷"| rerun
-        audit -->|"排除"| blocked
-    end
-
-    seeds --> office
-    seeds --> mcp
-    approved --> solver
-    results --> audit
-    rerun -.->|"用修订任务重新推理"| solver
-```
+> 图 1. Office 与 MCP 两条路线共享审题、推理和轨迹复核。评分器修订后重放原轨迹, 题面或初态修订后沿虚线重新推理。
 
 ## 在新服务器准备
 
