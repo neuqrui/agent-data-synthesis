@@ -1,0 +1,36 @@
+{
+  "world_id": "w09_aquaguard_env",
+  "company_name": "AquaGuard Environmental Services",
+  "industry": "Water Quality & Environmental Monitoring",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "jira",
+          "airtable",
+          "confluence",
+          "slack",
+          "gmail"
+        ],
+        "distractor_app": "hubspot",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

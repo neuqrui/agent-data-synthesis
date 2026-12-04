@@ -1,0 +1,36 @@
+{
+  "world_id": "w21_orion_semiconductor",
+  "company_name": "Orion Microelectronics Corp.",
+  "industry": "Semiconductor Design & Foundry Ops",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "jira",
+          "confluence",
+          "bamboohr",
+          "slack",
+          "gmail"
+        ],
+        "distractor_app": "mailchimp",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

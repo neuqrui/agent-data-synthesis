@@ -1,0 +1,5 @@
+name = "w22_beacon_nonprofit__statistical_revision_impact_on_benchmark_baseline"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w22_beacon_nonprofit"
+docker_image = "office-mcp-synth:1"

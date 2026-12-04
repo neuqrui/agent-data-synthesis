@@ -1,0 +1,1379 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:31:40.770293Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "zendesk",
+      "confluence",
+      "slack",
+      "jira",
+      "hubspot"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "confluence_b926afcda418442b8f8870ee5084ec32",
+          "action_key": "create_page",
+          "params": {
+            "title": "AI Security Incident Response SOP v2.1",
+            "space": "SEC-OPS",
+            "body": "See /work/wiki_kb/AI_Security_Incident_Response_SOP.md"
+          },
+          "created_at": "2026-06-14T10:00:00Z"
+        }
+      ],
+      "update_page": [
+        {
+          "id": "confluence_b5a9f8c6906348ada24842556f3b54fe",
+          "action_key": "update_page",
+          "params": {
+            "page_id": "pg-001",
+            "title": "Customer Data Protection Policy",
+            "space": "SEC-OPS",
+            "body": "Updated tier thresholds per 2026 review"
+          },
+          "created_at": "2026-06-01T09:00:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "key": "NSC-1042",
+        "summary": "Implement certifiable defence layer for AI model deployment",
+        "issuetype": "Story",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "p.sharma",
+        "created": "2026-05-01T09:00:00Z",
+        "updated": "2026-06-14T10:00:00Z",
+        "description": "Per Mindgard recommendations, add adversarial training + certifiable defences. Target: reduce poisoning surface by 60%."
+      },
+      {
+        "key": "NSC-1043",
+        "summary": "Fix ChatGPT plugin privacy leak in integration module",
+        "issuetype": "Bug",
+        "status": "Open",
+        "priority": "Highest",
+        "assignee": "k.osei",
+        "created": "2026-06-12T07:00:00Z",
+        "updated": "2026-06-14T10:00:00Z",
+        "description": "Plugin leaking customer PII to third-party endpoint. Ref: Grant Thornton AI risk report case study."
+      },
+      {
+        "key": "NSC-1044",
+        "summary": "Add AI lifecycle threat model (white-box/black-box) to onboarding",
+        "issuetype": "Task",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "l.fischer",
+        "created": "2026-06-01T10:00:00Z",
+        "updated": "2026-06-14T10:00:00Z",
+        "description": "Per Queen's Belfast meta-study: poisoning, backdoor, adversarial training, certifiable defences."
+      }
+    ],
+    "projects": [
+      {
+        "key": "NSC",
+        "name": "Northstar CloudSec Platform",
+        "lead": "p.sharma"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "th1",
+        "from_": "j.chen@meridianbank.com",
+        "from_name": "James Chen",
+        "to": [
+          "security@northstarcloudsec.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "URGENT: AI model returning corrupted risk scores",
+        "body_plain": "Our classifier returning anomalous outputs since 03:00 UTC. Suspect model poisoning. Need response per SLA Tier 1 (4h).",
+        "body_html": null,
+        "snippet": "URGENT: AI model returning corrupted risk scores",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1750000000,
+        "internal_date": 1750000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "gm2",
+        "thread_id": "th2",
+        "from_": "p.sharma@northstarcloudsec.com",
+        "from_name": "Priya Sharma",
+        "to": [
+          "j.chen@meridianbank.com"
+        ],
+        "cc": [
+          "a.nguyen@northstarcloudsec.com"
+        ],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: URGENT: AI model - incident INC-2026-0610",
+        "body_plain": "Confirmed white-box poisoning. Deploying certifiable defence patch. Per SOP §4.2, full rollback if >5% error persists after 2h.",
+        "body_html": null,
+        "snippet": "RE: URGENT: AI model - incident INC-2026-0610",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [
+          "att1"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1750003600,
+        "internal_date": 1750003600000,
+        "size_estimate": 5120
+      },
+      {
+        "id": "gm3",
+        "thread_id": "th3",
+        "from_": "d.walsh@freelance-consult.co.uk",
+        "from_name": "Dave Walsh",
+        "to": [
+          "billing@northstarcloudsec.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "VAT question on Starter plan invoice",
+        "body_plain": "Sole trader, not VAT registered (70% of 4.1m cohort). Can you issue invoices without VAT line? Turnover under £90k.",
+        "body_html": null,
+        "snippet": "VAT question on Starter plan invoice",
+        "label_ids": [
+          "lbl2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750100000,
+        "internal_date": 1750100000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl1",
+        "name": "AI-Security-Incidents",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#fce8e6",
+        "text_color": "#5f0f0f",
+        "messages_total": 2,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl2",
+        "name": "Billing",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#e6f3ff",
+        "text_color": "#0f3f5f",
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr1",
+        "message_id": "gm2"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att1",
+        "message_id": "gm2",
+        "filename": "INC-2026-0610_forensics.pdf",
+        "mime_type": "application/pdf",
+        "size": 559063,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th1",
+        "message_ids": [
+          "gm1"
+        ]
+      },
+      {
+        "id": "th2",
+        "message_ids": [
+          "gm2"
+        ]
+      },
+      {
+        "id": "th3",
+        "message_ids": [
+          "gm3"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [
+      {
+        "id": "c1",
+        "email": "j.chen@meridianbank.com",
+        "firstname": "James",
+        "lastname": "Chen",
+        "phone": null,
+        "company": "Meridian Bank",
+        "jobtitle": "CISO",
+        "lifecyclestage": "customer",
+        "lead_score": 95,
+        "properties": {},
+        "created_at": "2025-01-15T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 8,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "active",
+        "payment_retry_count": null,
+        "lifetime_value": 240000.0,
+        "notes": null
+      },
+      {
+        "id": "c2",
+        "email": "s.okafor@apexhealth.org",
+        "firstname": "Sarah",
+        "lastname": "Okafor",
+        "phone": null,
+        "company": "Apex Health Group",
+        "jobtitle": "VP Security",
+        "lifecyclestage": "customer",
+        "lead_score": 88,
+        "properties": {},
+        "created_at": "2025-03-20T10:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 7,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "active",
+        "payment_retry_count": null,
+        "lifetime_value": 180000.0,
+        "notes": null
+      },
+      {
+        "id": "c3",
+        "email": "m.reyes@cloudforge.io",
+        "firstname": "Miguel",
+        "lastname": "Reyes",
+        "phone": null,
+        "company": "CloudForge AI",
+        "jobtitle": "CTO",
+        "lifecyclestage": "lead",
+        "lead_score": 72,
+        "properties": {},
+        "created_at": "2026-04-01T12:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": true,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 0.0,
+        "notes": null
+      },
+      {
+        "id": "c4",
+        "email": "l.tanaka@nordicretail.se",
+        "firstname": "Lena",
+        "lastname": "Tanaka",
+        "phone": null,
+        "company": "Nordic Retail Group",
+        "jobtitle": "Head of IT",
+        "lifecyclestage": "customer",
+        "lead_score": 81,
+        "properties": {},
+        "created_at": "2025-06-10T09:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 6,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "overdue",
+        "payment_retry_count": 2,
+        "lifetime_value": 95000.0,
+        "notes": null
+      },
+      {
+        "id": "c5",
+        "email": "d.walsh@freelance-consult.co.uk",
+        "firstname": "Dave",
+        "lastname": "Walsh",
+        "phone": null,
+        "company": "Walsh Consulting",
+        "jobtitle": "Owner",
+        "lifecyclestage": "subscriber",
+        "lead_score": 45,
+        "properties": {},
+        "created_at": "2026-02-14T14:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 5,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "active",
+        "payment_retry_count": null,
+        "lifetime_value": 12000.0,
+        "notes": null
+      },
+      {
+        "id": "c6",
+        "email": "r.brightside@brightsidedigital.co.uk",
+        "firstname": "Rachel",
+        "lastname": "Brightside",
+        "phone": null,
+        "company": "Brightside Digital",
+        "jobtitle": "Founder",
+        "lifecyclestage": "subscriber",
+        "lead_score": 38,
+        "properties": {},
+        "created_at": "2026-05-20T10:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": "Professional Services",
+        "company_size": "1-10",
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 4,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "active",
+        "payment_retry_count": null,
+        "lifetime_value": 2400.0,
+        "notes": null
+      },
+      {
+        "id": "c7",
+        "email": "t.cedar@cedarlaneanalytics.co.uk",
+        "firstname": "Tom",
+        "lastname": "Cedar",
+        "phone": null,
+        "company": "Cedar Lane Analytics",
+        "jobtitle": "Owner",
+        "lifecyclestage": "subscriber",
+        "lead_score": 42,
+        "properties": {},
+        "created_at": "2026-05-28T14:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": "Professional Services",
+        "company_size": "1-10",
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 5,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "active",
+        "payment_retry_count": null,
+        "lifetime_value": 3600.0,
+        "notes": null
+      }
+    ],
+    "companies": [
+      {
+        "id": "co1",
+        "name": "Meridian Bank",
+        "domain": "meridianbank.com",
+        "industry": "Financial Services",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 2400000000.0,
+        "employee_count": 12000,
+        "properties": {},
+        "created_at": "2025-01-10T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "co2",
+        "name": "Apex Health Group",
+        "domain": "apexhealth.org",
+        "industry": "Healthcare",
+        "phone": null,
+        "city": "Manchester",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 850000000.0,
+        "employee_count": 4500,
+        "properties": {},
+        "created_at": "2025-03-15T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "co3",
+        "name": "CloudForge AI",
+        "domain": "cloudforge.io",
+        "industry": "AI / SaaS",
+        "phone": null,
+        "city": "Bristol",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "lead",
+        "annual_revenue": 12000000.0,
+        "employee_count": 85,
+        "properties": {},
+        "created_at": "2026-03-28T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "co4",
+        "name": "Nordic Retail Group",
+        "domain": "nordicretail.se",
+        "industry": "Retail",
+        "phone": null,
+        "city": "Stockholm",
+        "state": null,
+        "country": "Sweden",
+        "lifecyclestage": "customer",
+        "annual_revenue": 320000000.0,
+        "employee_count": 2100,
+        "properties": {},
+        "created_at": "2025-06-05T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "co5",
+        "name": "Walsh Consulting",
+        "domain": "freelance-consult.co.uk",
+        "industry": "Professional Services",
+        "phone": null,
+        "city": "Leeds",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "subscriber",
+        "annual_revenue": 45000.0,
+        "employee_count": 1,
+        "properties": {},
+        "created_at": "2026-02-10T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      }
+    ],
+    "deals": [
+      {
+        "id": "d1",
+        "dealname": "Meridian Bank - AI Threat Detection Tier 3",
+        "dealstage": "closed_won",
+        "pipeline": "Existing Business",
+        "amount": 120000.0,
+        "closedate": "2026-05-01T00:00:00",
+        "dealtype": "existingbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "associated_company_ids": [
+          "co1"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-01-10T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "days_in_stage": 0
+      },
+      {
+        "id": "d2",
+        "dealname": "CloudForge AI - Enterprise AI Security Suite",
+        "dealstage": "negotiation",
+        "pipeline": "New Business",
+        "amount": 85000.0,
+        "closedate": "2026-07-15T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c3"
+        ],
+        "associated_company_ids": [
+          "co3"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-04-05T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "days_in_stage": 12
+      },
+      {
+        "id": "d3",
+        "dealname": "Apex Health - Model Poisoning Detection Add-on",
+        "dealstage": "qualified",
+        "pipeline": "Existing Business",
+        "amount": 45000.0,
+        "closedate": "2026-08-01T00:00:00",
+        "dealtype": "existingbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c2"
+        ],
+        "associated_company_ids": [
+          "co2"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-05-20T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "days_in_stage": 5
+      }
+    ],
+    "tickets": [
+      {
+        "id": "t1",
+        "subject": "AI model inference endpoint returning poisoned outputs",
+        "content": null,
+        "hs_pipeline": "Support",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "URGENT",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "properties": {},
+        "created_at": "2026-06-10T03:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "company_name": "Meridian Bank",
+        "company_phone": null,
+        "customer_email": "j.chen@meridianbank.com",
+        "complexity": "high",
+        "notes": null
+      },
+      {
+        "id": "t2",
+        "subject": "ChatGPT plugin data leak - customer PII exposure",
+        "content": null,
+        "hs_pipeline": "Support",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "HIGH",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c2"
+        ],
+        "properties": {},
+        "created_at": "2026-06-12T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z",
+        "company_name": "Apex Health Group",
+        "company_phone": null,
+        "customer_email": "s.okafor@apexhealth.org",
+        "complexity": "high",
+        "notes": null
+      }
+    ],
+    "engagements": [
+      {
+        "id": "e1",
+        "engagement_type": "EMAIL",
+        "body": "Sent AI security incident report re: model poisoning vector (white-box attack)",
+        "timestamp": "2026-06-10T09:00:00Z",
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "associated_company_ids": [
+          "co1"
+        ],
+        "associated_deal_ids": [],
+        "created_at": "2026-06-10T09:00:00Z"
+      },
+      {
+        "id": "e2",
+        "engagement_type": "MEETING",
+        "body": "QBR with CloudForge AI - discussed 47% no-AI-security-practice gap (DSIT Apr 2024)",
+        "timestamp": "2026-06-01T14:00:00Z",
+        "associated_contact_ids": [
+          "c3"
+        ],
+        "associated_company_ids": [
+          "co3"
+        ],
+        "associated_deal_ids": [],
+        "created_at": "2026-06-01T14:00:00Z"
+      }
+    ]
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "sc1",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Northstar CloudSec team",
+        "purpose": "General",
+        "creator_id": "su1",
+        "created": "2024-01-01T00:00:00",
+        "member_ids": [
+          "su1",
+          "su2",
+          "su3",
+          "su4",
+          "su5"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "sc2",
+        "name": "ai-security-incidents",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "AI model security - 47% of customers lack AI-specific controls",
+        "purpose": "Rapid response",
+        "creator_id": "su2",
+        "created": "2025-03-01T00:00:00",
+        "member_ids": [
+          "su1",
+          "su2",
+          "su3",
+          "su4"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "sc3",
+        "name": "trello-sync-legacy",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": true,
+        "is_general": false,
+        "topic": "(archived) Trello sync",
+        "purpose": "Legacy distractor",
+        "creator_id": "su5",
+        "created": "2024-06-01T00:00:00",
+        "member_ids": [
+          "su5"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "sm1",
+        "ts": "1750000000.001",
+        "channel_id": "sc2",
+        "user_id": "su2",
+        "text": "URGENT: Meridian Bank reports poisoned inference outputs. White-box attack. Escalating per SOP §4.2 (threshold: >3 anomalous predictions/hr).",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "su1",
+              "su3"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-10T03:15:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm2",
+        "ts": "1750000100.002",
+        "channel_id": "sc2",
+        "user_id": "su3",
+        "text": "Confirmed backdoor trigger in v3.2 classifier. Deploying adversarial training patch. ETA 4h.",
+        "thread_ts": "1750000000.001",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-10T04:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm3",
+        "ts": "1750100000.003",
+        "channel_id": "sc1",
+        "user_id": "su1",
+        "text": "Q3 AI security audit due. 47% of customer base has no AI-specific practices (DSIT Apr 2024). Pushing Tier 2+ onboarding.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "su2",
+              "su4"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-11T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm4",
+        "ts": "1750200000.004",
+        "channel_id": "sc3",
+        "user_id": "su5",
+        "text": "Trello board synced (legacy - ignore)",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "trello-bot",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-13T12:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "su1",
+        "username": "alex.nguyen",
+        "name": "Alex Nguyen",
+        "email": "a.nguyen@northstarcloudsec.com",
+        "first_name": "Alex",
+        "last_name": "Nguyen",
+        "title": "CEO",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su2",
+        "username": "priya.sharma",
+        "name": "Priya Sharma",
+        "email": "p.sharma@northstarcloudsec.com",
+        "first_name": "Priya",
+        "last_name": "Sharma",
+        "title": "Head of ML Security",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su3",
+        "username": "kofi.osei",
+        "name": "Kofi Osei",
+        "email": "k.osei@northstarcloudsec.com",
+        "first_name": "Kofi",
+        "last_name": "Osei",
+        "title": "Senior Security Engineer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su4",
+        "username": "lisa.fischer",
+        "name": "Lisa Fischer",
+        "email": "l.fischer@northstarcloudsec.com",
+        "first_name": "Lisa",
+        "last_name": "Fischer",
+        "title": "Product Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/Berlin",
+        "tz_label": null
+      },
+      {
+        "id": "su5",
+        "username": "tom.bradley",
+        "name": "Tom Bradley",
+        "email": "t.bradley@northstarcloudsec.com",
+        "first_name": "Tom",
+        "last_name": "Bradley",
+        "title": "Support Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [
+      {
+        "id": "zt1",
+        "subject": "Adversarial training bypass on v3.2 classifier",
+        "description": "Backdoor trigger in deployed model. Black-box attack vector suspected.",
+        "status": "open",
+        "priority": "urgent",
+        "ticket_type": "incident",
+        "requester_id": "zu1",
+        "assignee_id": "zu3",
+        "group_id": "zg1",
+        "organization_id": "zo1",
+        "channel": "email",
+        "tags": [
+          "ai-security",
+          "model-poisoning"
+        ],
+        "comments": [
+          {
+            "id": "zc1",
+            "body": "Escalating to ML security team per SOP-AI-2026 §4.2",
+            "public": true,
+            "author_id": "zu3",
+            "created_at": "2026-06-11T10:00:00Z"
+          }
+        ],
+        "external_id": null,
+        "created_at": "2026-06-11T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zt2",
+        "subject": "VAT registration query - sole trader on Starter tier",
+        "description": "Customer (4.1m cohort, ~70% not VAT-registered) asking about invoice formatting.",
+        "status": "pending",
+        "priority": "low",
+        "ticket_type": "question",
+        "requester_id": "zu2",
+        "assignee_id": "zu4",
+        "group_id": "zg2",
+        "organization_id": "zo3",
+        "channel": "web",
+        "tags": [
+          "billing",
+          "vat"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-13T11:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "zu1",
+        "name": "James Chen",
+        "email": "j.chen@meridianbank.com",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "zo1",
+        "tags": [
+          "enterprise"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-01-15T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zu2",
+        "name": "Dave Walsh",
+        "email": "d.walsh@freelance-consult.co.uk",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "zo3",
+        "tags": [
+          "starter"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2026-02-14T14:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zu3",
+        "name": "Priya Sharma",
+        "email": "p.sharma@northstarcloudsec.com",
+        "phone": null,
+        "role": "agent",
+        "organization_id": null,
+        "tags": [
+          "ml-security"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2024-06-01T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zu4",
+        "name": "Tom Bradley",
+        "email": "t.bradley@northstarcloudsec.com",
+        "phone": null,
+        "role": "agent",
+        "organization_id": null,
+        "tags": [
+          "billing"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2024-09-15T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      }
+    ],
+    "organizations": [
+      {
+        "id": "zo1",
+        "name": "Meridian Bank",
+        "domain_names": [
+          "meridianbank.com"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "enterprise",
+          "financial"
+        ],
+        "group_id": "zg1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2025-01-10T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zo2",
+        "name": "Apex Health Group",
+        "domain_names": [
+          "apexhealth.org"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "enterprise",
+          "healthcare"
+        ],
+        "group_id": "zg1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2025-03-15T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zo3",
+        "name": "Walsh Consulting",
+        "domain_names": [
+          "freelance-consult.co.uk"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "starter",
+          "sole-trader"
+        ],
+        "group_id": "zg2",
+        "shared_tickets": false,
+        "shared_comments": false,
+        "external_id": null,
+        "created_at": "2026-02-10T08:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      }
+    ],
+    "groups": [
+      {
+        "id": "zg1",
+        "name": "Enterprise Support",
+        "description": "Tier 1-3 enterprise accounts",
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "zg2",
+        "name": "SMB & Starter",
+        "description": "Sole traders and small businesses (4.1m UK cohort per LSBS 2023)",
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2026-06-14T10:00:00Z"
+      }
+    ]
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

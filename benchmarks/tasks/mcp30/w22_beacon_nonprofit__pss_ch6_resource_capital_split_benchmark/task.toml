@@ -1,0 +1,5 @@
+name = "w22_beacon_nonprofit__pss_ch6_resource_capital_split_benchmark"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w22_beacon_nonprofit"
+docker_image = "office-mcp-synth:1"

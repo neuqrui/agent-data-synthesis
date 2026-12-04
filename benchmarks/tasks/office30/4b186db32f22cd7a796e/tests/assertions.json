@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "hybrid_weights": {
+    "programmatic": 0.7,
+    "rubric": 0.3
+  },
+  "assertions": [
+    {
+      "id": "sop_file_exists",
+      "type": "file_exists",
+      "path": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "min_bytes": 2000,
+      "weight": 2,
+      "description": "Deliverable exists with the exact contracted filename and is a valid .docx"
+    },
+    {
+      "id": "sop_sections_in_order",
+      "type": "doc_sections_in_order",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "sections": ["Purpose", "Scope", "Responsibilities", "Definitions", "Procedure", "References", "Sign-off"],
+      "weight": 2,
+      "description": "SOP carries the required sections in the standard order, ending with a sign-off block"
+    },
+    {
+      "id": "sop_core_entities",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["SOP-UKSS-01", "United Kingdom Slaughter Statistics", "provisional and subject to revision", "UK Code of Practice for Official Statistics"],
+      "weight": 3,
+      "description": "Names the SOP identifier, the series, the provisional-and-subject-to-revision state, and the Code of Practice review context"
+    },
+    {
+      "id": "sop_methodology_facts",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["registered England and Wales slaughterhouses", "Food Standards Agency", "derived from monthly", "calendar months", "5-week"],
+      "weight": 3,
+      "description": "Definitions carry the checkable methodology facts: E&W slaughterhouse survey, FSA supplementation, derived weekly averages, calendar-month basis with the 5-week transition"
+    },
+    {
+      "id": "sop_named_users",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["EU Commission", "AHDB Pork", "EBLEX", "BPEX"],
+      "weight": 2,
+      "description": "Notification step names the users from the Data users section, including the AHDB divisions and their former names"
+    },
+    {
+      "id": "sop_regulation",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["EC\\s*[.\\s)]*\\s*(?:No\\.?\\s*)?1165/2008", "AHDB Beef\\s*(?:&|and)\\s*Lamb"],
+      "regex": true,
+      "weight": 2,
+      "description": "References Regulation EC 1165/2008 (any standard spelling: 'no. EC 1165/2008', 'EC.1165/2008', '(EC) No 1165/2008', 'EC 1165/2008', 'EC No 1165/2008') and AHDB Beef & Lamb (or 'and')"
+    },
+    {
+      "id": "sop_reissue_precedent",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["replac\\w+\\s+(?:the\\s+)?notice", "0?9:30", "same-day", "11th October 2018", "banner"],
+      "regex": true,
+      "weight": 3,
+      "description": "Codifies the September 2018 replacement as the re-issue precedent: banner line, same-day mechanic, 11th October 2018, reconciled against the 09:30 timetable"
+    },
+    {
+      "id": "sop_triggers",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["Trigger (a)", "Trigger (b)", "Trigger (c)", "previous returns", "amended figures", "replacement condition"],
+      "weight": 2,
+      "description": "All three lettered revision triggers from Section 6 appear as owned exception steps with replacement conditions"
+    },
+    {
+      "id": "sop_reconciliation",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["Table 1", "Table 5", "not the simple sum", "imported livestock"],
+      "weight": 2,
+      "description": "Validation step names the Table 1 vs Table 5 reconciliation: UK total is not the sum of the country blocks and includes imported livestock"
+    },
+    {
+      "id": "sop_signoff",
+      "type": "doc_contains_all",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "patterns": ["Sign-off", "Document owner", "Approved by"],
+      "weight": 1,
+      "description": "Explicit sign-off block with document owner and approver"
+    },
+    {
+      "id": "metric_survey_91",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "91",
+      "near_keywords": ["registered"],
+      "weight": 1,
+      "description": "Survey size quoted accurately: approximately 91 registered slaughterhouses"
+    },
+    {
+      "id": "metric_throughput_90",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "90",
+      "near_keywords": ["throughput"],
+      "weight": 1,
+      "description": "Survey coverage quoted accurately: around 90% of E&W throughput"
+    },
+    {
+      "id": "metric_weighed_55",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "55",
+      "near_keywords": ["weighed"],
+      "weight": 1,
+      "description": "Carcase-weight sample quoted accurately: around 55 weighed respondents"
+    },
+    {
+      "id": "metric_response_100",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "100",
+      "near_keywords": ["response"],
+      "weight": 1,
+      "description": "Response rate quoted accurately: typically 100%"
+    },
+    {
+      "id": "metric_sheep_1109",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "1109",
+      "near_keywords": ["sheep"],
+      "weight": 1,
+      "description": "Precision-drift example anchored: September 2018 clean sheep 1,109 (thousand) from the table"
+    },
+    {
+      "id": "metric_sheep_9_5",
+      "type": "doc_contains_metric",
+      "file": "SOP-UKSS-01_Revision_Cycle_v1.0.docx",
+      "value": "9.5",
+      "near_keywords": ["sheep"],
+      "weight": 1,
+      "description": "Precision-drift example anchored: September 2018 key-point figure of 9.5% for clean sheep"
+    },
+    {
+      "id": "no_placeholders",
+      "type": "doc_not_contains",
+      "patterns": ["TBD", "TODO", "placeholder", "[insert", "[name of"],
+      "weight": 2,
+      "description": "No placeholders or drafting residue survive in the issued SOP"
+    }
+  ]
+}

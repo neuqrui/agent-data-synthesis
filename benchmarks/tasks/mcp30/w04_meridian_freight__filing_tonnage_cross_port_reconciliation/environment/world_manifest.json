@@ -1,0 +1,36 @@
+{
+  "world_id": "w04_meridian_freight",
+  "company_name": "Meridian Freight & Port Logistics",
+  "industry": "Freight & Transportation Logistics",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "asana",
+          "zendesk",
+          "google_sheets",
+          "slack",
+          "gmail"
+        ],
+        "distractor_app": "hubspot",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

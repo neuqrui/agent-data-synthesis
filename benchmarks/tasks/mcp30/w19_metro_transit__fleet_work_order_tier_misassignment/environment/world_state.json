@@ -1,0 +1,1018 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:55:02.299924Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "google_sheets",
+      "zendesk",
+      "monday",
+      "slack",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {
+      "fleet_maintenance_board": [
+        {
+          "id": "monday_6543de326aec482085ab22f8be68e5bf",
+          "action_key": "fleet_maintenance_board",
+          "params": {
+            "board_name": "Fleet Maintenance FY2025",
+            "columns": [
+              "Bus ID",
+              "Mode",
+              "Last Service",
+              "Next Due",
+              "Status",
+              "On-Time %"
+            ],
+            "rows": [
+              {
+                "Bus ID": "BUS-4471",
+                "Mode": "core_bus",
+                "Last Service": "2025-05-02",
+                "Next Due": "2025-08-02",
+                "Status": "Active",
+                "On-Time %": 81.0
+              },
+              {
+                "Bus ID": "BUS-4472",
+                "Mode": "core_bus",
+                "Last Service": "2025-04-18",
+                "Next Due": "2025-07-18",
+                "Status": "In Shop",
+                "On-Time %": 82.4
+              },
+              {
+                "Bus ID": "MTR-2201",
+                "Mode": "metro",
+                "Last Service": "2025-03-15",
+                "Next Due": "2025-09-15",
+                "Status": "Active",
+                "On-Time %": 95.0
+              },
+              {
+                "Bus ID": "LR-0815",
+                "Mode": "light_rail",
+                "Last Service": "2025-05-20",
+                "Next Due": "2025-11-20",
+                "Status": "Active",
+                "On-Time %": 97.0
+              },
+              {
+                "Bus ID": "MARC-330",
+                "Mode": "marc",
+                "Last Service": "2025-02-10",
+                "Next Due": "2025-08-10",
+                "Status": "Recall",
+                "On-Time %": 92.0
+              },
+              {
+                "Bus ID": "TAXI-ACC-12",
+                "Mode": "mobility_taxi_access",
+                "Last Service": "2025-06-01",
+                "Next Due": "2025-09-01",
+                "Status": "Active",
+                "On-Time %": 88.0
+              }
+            ]
+          },
+          "created_at": "2026-12-02T17:55:02.300002Z"
+        }
+      ],
+      "performance_review": [
+        {
+          "id": "monday_558827d5ea5e480499d183ef2503e5b9",
+          "action_key": "performance_review",
+          "params": {
+            "title": "FY2025 Q2 On-Time Performance Review",
+            "fiscal_years": [
+              "FY 2011",
+              "FY 2012",
+              "FY 2013",
+              "FY 2014",
+              "FY 2015"
+            ],
+            "thresholds": {
+              "core_bus": 82.0,
+              "metro": 95.0,
+              "light_rail": 96.0,
+              "marc": 88.0,
+              "mobility_taxi_access": 88.0
+            }
+          },
+          "created_at": "2026-12-02T17:55:02.300013Z"
+        }
+      ]
+    }
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "th1",
+        "from_": "d.whitfield@metrolink.gov",
+        "from_name": "Dana Whitfield",
+        "to": [
+          "c.reyes@metrolink.gov"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "URGENT: Core Bus below 82% threshold FY2025 Q2",
+        "body_plain": "Carlos, core_bus on-time hit 81% (FY2011 was 85%, FY2015 was 81%). BUS-4471 brake + BUS-4472 in shop. Need Apex Bus Co 72-hr turnaround per SOP 4.2.",
+        "body_html": null,
+        "snippet": "Carlos, core_bus on-time hit 81%...",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1718000000,
+        "internal_date": 1718000000000,
+        "size_estimate": 1200
+      },
+      {
+        "id": "gm2",
+        "thread_id": "th2",
+        "from_": "c.reyes@metrolink.gov",
+        "from_name": "Carlos Reyes",
+        "to": [
+          "d.whitfield@metrolink.gov"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: MARC-330 recall status",
+        "body_plain": "Dana, axle vibration confirmed. Vendor ETA Jun 20. FY2015 MARC avg was 92% so we have buffer. No service disruption expected beyond 5 days.",
+        "body_html": null,
+        "snippet": "Dana, axle vibration confirmed...",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1718050000,
+        "internal_date": 1718050000000,
+        "size_estimate": 900
+      },
+      {
+        "id": "gm3",
+        "thread_id": "th3",
+        "from_": "metrobot@metrolink.gov",
+        "from_name": "MetroBot",
+        "to": [
+          "d.whitfield@metrolink.gov",
+          "c.reyes@metrolink.gov"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Weekly Performance Digest - Week 24",
+        "body_plain": "Core Bus: 81% (thr 82%) FAIL | Metro: 95% (thr 95%) PASS | Light Rail: 97% (thr 96%) PASS | MARC: 92% (thr 88%) PASS | Mobility: 88% (thr 88%) PASS. NHS route segments under maintenance: 12 of 680.",
+        "body_html": null,
+        "snippet": "Core Bus: 81% FAIL...",
+        "label_ids": [
+          "lbl2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1718100000,
+        "internal_date": 1718100000000,
+        "size_estimate": 2000
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl1",
+        "name": "Fleet Ops",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl2",
+        "name": "Performance Reports",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss1",
+        "title": "MetroLink On-Time Performance FY2011-FY2015",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Date",
+          "Fiscal Year",
+          "Core Bus",
+          "Metro",
+          "Light Rail",
+          "MARC",
+          "Mobility/Taxi Access"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws1",
+        "spreadsheet_id": "ss1",
+        "title": "Performance Data",
+        "headers": [
+          "Date",
+          "Fiscal Year",
+          "Core Bus",
+          "Metro",
+          "Light Rail",
+          "MARC",
+          "Mobility/Taxi Access"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r2",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r3",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 3,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r4",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 4,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r5",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 5,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r6",
+        "spreadsheet_id": "ss1",
+        "worksheet_id": "ws1",
+        "row_id": 6,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch1",
+        "name": "fleet-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Fleet maintenance and on-time performance",
+        "purpose": "Daily ops",
+        "creator_id": "su1",
+        "created": "2024-01-15T00:00:00Z",
+        "member_ids": [
+          "su1",
+          "su2",
+          "su3"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch2",
+        "name": "rider-services",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Rider complaints and accessibility",
+        "purpose": "Public issues",
+        "creator_id": "su1",
+        "created": "2024-01-15T00:00:00Z",
+        "member_ids": [
+          "su1",
+          "su2"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "1718000000.000100",
+        "channel_id": "ch1",
+        "user_id": "su1",
+        "text": "FY2025 Q2: core_bus on-time at 81% - below 82% threshold. BUS-4471 and BUS-4472 in shop. Need Apex Bus Co ETA per SOP 4.2.",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "su2"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2025-06-10T14:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m2",
+        "ts": "1718000100.000200",
+        "channel_id": "ch1",
+        "user_id": "su2",
+        "text": "MARC-330 recall confirmed. Axle vibration. Back est Jun 20. FY2015 MARC was 92% - we can absorb the gap.",
+        "thread_ts": "1718000000.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2025-06-10T14:05:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m3",
+        "ts": "1718000200.000300",
+        "channel_id": "ch1",
+        "user_id": "su3",
+        "text": "Auto-report: Light Rail 97% (thr 96%) OK | Metro 95% (thr 95%) WARN | Mobility 88% (thr 88%) WARN",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "MetroBot",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2025-06-11T06:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m4",
+        "ts": "1718000300.000400",
+        "channel_id": "ch2",
+        "user_id": "su1",
+        "text": "TAXI-ACC-12 wheelchair lift down. Rider M. Torres filed ticket t3. Dispatching tech AM.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2025-06-12T08:35:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "su1",
+        "username": "dwhitfield",
+        "name": "Dana Whitfield",
+        "email": "d.whitfield@metrolink.gov",
+        "first_name": null,
+        "last_name": null,
+        "title": "Fleet Ops Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/New_York",
+        "tz_label": "ET"
+      },
+      {
+        "id": "su2",
+        "username": "creyes",
+        "name": "Carlos Reyes",
+        "email": "c.reyes@metrolink.gov",
+        "first_name": null,
+        "last_name": null,
+        "title": "Metro Engineer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/New_York",
+        "tz_label": "ET"
+      },
+      {
+        "id": "su3",
+        "username": "metrobot",
+        "name": "MetroBot",
+        "email": null,
+        "first_name": null,
+        "last_name": null,
+        "title": null,
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [
+      {
+        "id": "t1",
+        "subject": "BUS-4471 brake warning - Route 12",
+        "description": "Intermittent brake warning. On-time dropped to 81% below 82% threshold.",
+        "status": "open",
+        "priority": "urgent",
+        "ticket_type": "incident",
+        "requester_id": "u2",
+        "assignee_id": "u1",
+        "group_id": "g1",
+        "organization_id": "org1",
+        "channel": null,
+        "tags": [
+          "brake",
+          "core_bus"
+        ],
+        "comments": [
+          {
+            "id": "c1",
+            "body": "Escalated to Apex Bus Co.",
+            "public": false,
+            "author_id": "u1",
+            "created_at": "2025-06-10T14:00:00Z"
+          }
+        ],
+        "external_id": null,
+        "created_at": "2025-06-10T13:00:00Z",
+        "updated_at": "2025-06-10T14:00:00Z"
+      },
+      {
+        "id": "t2",
+        "subject": "MARC-330 recall - axle vibration",
+        "description": "FY2015 MARC on-time was 92%. Recall may impact Q3.",
+        "status": "pending",
+        "priority": "high",
+        "ticket_type": "problem",
+        "requester_id": "u4",
+        "assignee_id": "u1",
+        "group_id": "g1",
+        "organization_id": "org2",
+        "channel": null,
+        "tags": [
+          "marc",
+          "recall"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2025-06-05T09:00:00Z",
+        "updated_at": "2025-06-08T11:00:00Z"
+      },
+      {
+        "id": "t3",
+        "subject": "TAXI-ACC-12 wheelchair lift failure",
+        "description": "Mobility on-time 88% at threshold. Lift inoperable.",
+        "status": "open",
+        "priority": "high",
+        "ticket_type": "incident",
+        "requester_id": "u3",
+        "assignee_id": null,
+        "group_id": "g2",
+        "organization_id": null,
+        "channel": null,
+        "tags": [
+          "mobility_taxi_access",
+          "accessibility"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2025-06-12T08:30:00Z",
+        "updated_at": "2025-06-12T08:30:00Z"
+      },
+      {
+        "id": "t4",
+        "subject": "Light Rail 97% reference (distractor)",
+        "description": "FY2015 light_rail 97% exceeds 96% threshold. Closed.",
+        "status": "closed",
+        "priority": "low",
+        "ticket_type": "question",
+        "requester_id": "u2",
+        "assignee_id": "u1",
+        "group_id": "g1",
+        "organization_id": null,
+        "channel": null,
+        "tags": [
+          "light_rail",
+          "reference"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2025-05-01T10:00:00Z",
+        "updated_at": "2025-05-02T10:00:00Z"
+      },
+      {
+        "id": "t5",
+        "subject": "MARC-331 axle vibration - follow-up torque check",
+        "description": "Routine scheduled follow-up torque check on MARC-331 axle assembly. No active fault. Normal maintenance cycle.",
+        "status": "open",
+        "priority": "normal",
+        "ticket_type": "task",
+        "requester_id": "u4",
+        "assignee_id": "u1",
+        "group_id": "g1",
+        "organization_id": "org2",
+        "channel": null,
+        "tags": [
+          "marc",
+          "maintenance",
+          "routine"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2025-06-13T10:00:00Z",
+        "updated_at": "2025-06-13T10:00:00Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "u1",
+        "name": "Dana Whitfield",
+        "email": "d.whitfield@metrolink.gov",
+        "phone": null,
+        "role": "agent",
+        "organization_id": "org1",
+        "tags": [
+          "ops"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2024-01-10T08:00:00Z",
+        "updated_at": "2025-06-01T12:00:00Z"
+      },
+      {
+        "id": "u2",
+        "name": "J. Park",
+        "email": "jpark@example.com",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": null,
+        "tags": [
+          "rider"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": false,
+        "created_at": "2025-05-20T10:00:00Z",
+        "updated_at": "2025-05-20T10:00:00Z"
+      },
+      {
+        "id": "u3",
+        "name": "M. Torres",
+        "email": "mtorres@example.com",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": null,
+        "tags": [
+          "rider"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": false,
+        "created_at": "2025-06-02T09:00:00Z",
+        "updated_at": "2025-06-02T09:00:00Z"
+      },
+      {
+        "id": "u4",
+        "name": "Apex Bus Co",
+        "email": "service@apexbus.com",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "org2",
+        "tags": [
+          "vendor"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2024-03-01T08:00:00Z",
+        "updated_at": "2025-01-15T08:00:00Z"
+      }
+    ],
+    "organizations": [
+      {
+        "id": "org1",
+        "name": "MetroLink PTA",
+        "domain_names": [
+          "metrolink.gov"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "internal"
+        ],
+        "group_id": "g1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2025-01-01T00:00:00Z"
+      },
+      {
+        "id": "org2",
+        "name": "Apex Bus Company",
+        "domain_names": [
+          "apexbus.com"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "vendor"
+        ],
+        "group_id": null,
+        "shared_tickets": false,
+        "shared_comments": false,
+        "external_id": null,
+        "created_at": "2024-03-01T00:00:00Z",
+        "updated_at": "2024-03-01T00:00:00Z"
+      }
+    ],
+    "groups": [
+      {
+        "id": "g1",
+        "name": "Fleet Operations",
+        "description": "Bus/metro/light-rail maintenance",
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2025-01-01T00:00:00Z"
+      },
+      {
+        "id": "g2",
+        "name": "Rider Services",
+        "description": "Public inquiries",
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2025-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

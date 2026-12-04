@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.75, "rubric": 0.25 },
+  "assertions": [
+    {
+      "id": "doc_reviewed_exists",
+      "type": "file_exists",
+      "path": "SB24_growth_reviewed.docx",
+      "min_bytes": 1500,
+      "valid_format": true,
+      "weight": 2,
+      "description": "The reviewed draft (SB24_growth_reviewed.docx) is delivered and is a valid docx."
+    },
+    {
+      "id": "csv_log_exists",
+      "type": "file_exists",
+      "path": "SB24_growth_factcheck_log.csv",
+      "min_bytes": 800,
+      "valid_format": true,
+      "weight": 2,
+      "description": "The fact-check log (SB24_growth_factcheck_log.csv) is delivered and parses as CSV."
+    },
+    {
+      "id": "csv_shape",
+      "type": "table_shape",
+      "file": "SB24_growth_factcheck_log.csv",
+      "required_columns": ["claim_id", "section", "draft_claim", "status", "correction", "source_file", "source_locator", "reviewer_note"],
+      "min_rows": 18,
+      "weight": 3,
+      "description": "The log has the exact required columns and covers the load-bearing claims (>=18 rows)."
+    },
+    {
+      "id": "csv_status_incorrect",
+      "type": "table_column_aggregate",
+      "file": "SB24_growth_factcheck_log.csv",
+      "op": "count_where",
+      "where": { "status": "incorrect" },
+      "expected": 5,
+      "abs_tol": 1,
+      "weight": 3,
+      "description": "The log flags the wrong figures (Class 4 rate, VAT date, film budget, non-dom date, business-head total) as 'incorrect'."
+    },
+    {
+      "id": "csv_status_misattributed",
+      "type": "table_column_aggregate",
+      "file": "SB24_growth_factcheck_log.csv",
+      "op": "count_where",
+      "where": { "status": "misattributed" },
+      "expected": 2,
+      "abs_tol": 1,
+      "weight": 3,
+      "description": "The log flags the misattributed claims ('largest ever cut' and the 'progressive impact' finding) as 'misattributed'."
+    },
+    {
+      "id": "csv_status_out_of_scope",
+      "type": "table_column_aggregate",
+      "file": "SB24_growth_factcheck_log.csv",
+      "op": "count_where",
+      "where": { "status": "out_of_scope" },
+      "expected": 1,
+      "abs_tol": 1,
+      "weight": 2,
+      "description": "The log flags the previously-announced measures as 'out_of_scope' (not new Spring Budget decisions)."
+    },
+    {
+      "id": "doc_corrected_core",
+      "type": "doc_contains_all",
+      "file": "SB24_growth_reviewed.docx",
+      "patterns": ["from 8% to 6%", "1 April 2024", "under £15 million", "6 April 2025", "progressive impact", "Previously announced"],
+      "case_sensitive": false,
+      "weight": 3,
+      "description": "The reviewed draft carries the corrected Class 4 rate, VAT date, film budget, non-dom date, the progressive finding, and the previously-announced flag."
+    },
+    {
+      "id": "doc_retained_figures",
+      "type": "doc_contains_all",
+      "file": "SB24_growth_reviewed.docx",
+      "patterns": ["9,360", "29 million", "92.9", "39.4", "265.3", "2,805", "95.3", "82.1", "49.0", "28.9", "10.0"],
+      "weight": 2,
+      "description": "The retained correct figures (NICs cost, workers, debt/borrowing paths, DMO NFR and gilt split, non-dom 2026-27) survive in the reviewed draft."
+    },
+    {
+      "id": "doc_comments_section",
+      "type": "doc_sections_in_order",
+      "file": "SB24_growth_reviewed.docx",
+      "sections": ["Spring Budget 2024: the growth package", "Reviewer's comments"],
+      "weight": 2,
+      "description": "The reviewed draft keeps the headline and ends with a 'Reviewer's comments' section."
+    }
+  ]
+}

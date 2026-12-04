@@ -1,0 +1,29 @@
+{
+  "world_id": "w16_kestrel_telecom",
+  "company_name": "Kestrel Enterprise Telecom",
+  "industry": "Telecommunications & Network Ops",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "helpscout",
+          "jira",
+          "notion",
+          "slack",
+          "gmail"
+        ],
+        "distractor_app": "wave",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

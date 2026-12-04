@@ -1,0 +1,1614 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:59:46.679517Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "airtable",
+      "gmail",
+      "wave",
+      "salesforce",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {
+      "low_stock_alert": [
+        {
+          "id": "airtable_2ae300bd17fe4a58a16144f23f3a1732",
+          "action_key": "low_stock_alert",
+          "params": {
+            "sku": "NPK-15-15-15",
+            "threshold_days": 15,
+            "benchmark_days": 22,
+            "account": "acc_002"
+          },
+          "created_at": "2026-06-08T14:00:00Z"
+        }
+      ]
+    },
+    "bases": [
+      {
+        "id": "base_001",
+        "name": "TerraGrow Inventory",
+        "tables": [
+          {
+            "id": "tbl_001",
+            "name": "Stock Levels",
+            "fields": [
+              {
+                "id": "f1",
+                "name": "SKU",
+                "type": "singleLineText"
+              },
+              {
+                "id": "f2",
+                "name": "Days_Cover",
+                "type": "number"
+              },
+              {
+                "id": "f3",
+                "name": "Warehouse",
+                "type": "singleLineText"
+              }
+            ],
+            "records": [
+              {
+                "id": "rec_001",
+                "fields": {
+                  "SKU": "NPK-15-15-15",
+                  "Days_Cover": 12,
+                  "Warehouse": "Leeds-1"
+                }
+              },
+              {
+                "id": "rec_002",
+                "fields": {
+                  "SKU": "UREA-46",
+                  "Days_Cover": 18,
+                  "Warehouse": "Leeds-1"
+                }
+              },
+              {
+                "id": "rec_003",
+                "fields": {
+                  "SKU": "POTASH-60",
+                  "Days_Cover": 25,
+                  "Warehouse": "Norwich-2"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm_001",
+        "thread_id": "th_001",
+        "from_": "d.okafor@harvestco.co.uk",
+        "from_name": "David Okafor",
+        "to": [
+          "swhitmore@terragrow.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Urgent: urea delivery 4 days late",
+        "body_plain": "Hi Sarah, order TG-0412 is 4 days late. Our stock is below 15-day threshold. Need ETA today.",
+        "body_html": null,
+        "snippet": "Urgent: urea delivery 4 days late",
+        "label_ids": [
+          "lbl_001"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1749379200,
+        "internal_date": 1749379200000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "gm_002",
+        "thread_id": "th_002",
+        "from_": "m.hawthorne@greenfieldfarms.co.uk",
+        "from_name": "Margaret Hawthorne",
+        "to": [
+          "achen@terragrow.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Invoice 0547 discrepancy",
+        "body_plain": "Alex, INV-0547 shows 12400 but our PO was 11850. Please clarify the 550 difference.",
+        "body_html": null,
+        "snippet": "Invoice 0547 discrepancy",
+        "label_ids": [
+          "lbl_002"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749552000,
+        "internal_date": 1749552000000000,
+        "size_estimate": 1536
+      },
+      {
+        "id": "gm_003",
+        "thread_id": "th_003",
+        "from_": "s.voss@gffholdings.com",
+        "from_name": "Sandra Voss",
+        "to": [
+          "jobrien@terragrow.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Intro - GreenField Holdings procurement",
+        "body_plain": "James, we are the parent holding co of GreenField Farms. Exploring consolidated supply. Note: we are a separate legal entity.",
+        "body_html": null,
+        "snippet": "Intro - GreenField Holdings",
+        "label_ids": [
+          "lbl_001"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749638400,
+        "internal_date": 1749638400000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl_001",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl_002",
+        "name": "Billing",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr_001",
+        "message_id": "gm_001"
+      }
+    ],
+    "attachments": [],
+    "threads": [
+      {
+        "id": "th_001",
+        "message_ids": [
+          "gm_001"
+        ]
+      },
+      {
+        "id": "th_002",
+        "message_ids": [
+          "gm_002"
+        ]
+      },
+      {
+        "id": "th_003",
+        "message_ids": [
+          "gm_003"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [
+      {
+        "id": "acc_001",
+        "created_date": "2024-03-15T09:00:00Z",
+        "last_modified_date": "2026-06-10T14:30:00Z",
+        "owner_id": "usr_001",
+        "account_name": "GreenField Farms Ltd",
+        "account_type": "Customer",
+        "industry": "Agriculture",
+        "description": "2400ha arable. GVA ~4.2M GBP (Pocketbook 2016 Ch1.2).",
+        "phone": null,
+        "fax": null,
+        "website": null,
+        "billing_street": null,
+        "billing_city": "Norwich",
+        "billing_state": "Norfolk",
+        "billing_postal_code": null,
+        "billing_country": "UK",
+        "shipping_street": null,
+        "shipping_city": null,
+        "shipping_state": null,
+        "shipping_postal_code": null,
+        "shipping_country": null,
+        "number_of_employees": 85,
+        "annual_revenue": 4200000.0,
+        "rating": null,
+        "parent_id": null,
+        "tier": "Platinum",
+        "health_status": "Healthy",
+        "priority": "High",
+        "currency": null,
+        "last_activity": null,
+        "health_score": null,
+        "do_not_contact": null,
+        "email": null,
+        "region": "East",
+        "country": null,
+        "domain": null,
+        "contract_end": "2026-12-31",
+        "contract_renewal_date": null,
+        "auto_renew": null,
+        "payment_terms": "Net 30"
+      },
+      {
+        "id": "acc_002",
+        "created_date": "2024-01-20T10:00:00Z",
+        "last_modified_date": "2026-06-12T08:15:00Z",
+        "owner_id": "usr_002",
+        "account_name": "Harvest & Co Distributors",
+        "account_type": "Customer",
+        "industry": "Food Distribution",
+        "description": "12000t/yr. Stock vs 22-day benchmark (Pocketbook Ch3).",
+        "phone": null,
+        "fax": null,
+        "website": null,
+        "billing_street": null,
+        "billing_city": "Leeds",
+        "billing_state": "West Yorkshire",
+        "billing_postal_code": null,
+        "billing_country": "UK",
+        "shipping_street": null,
+        "shipping_city": null,
+        "shipping_state": null,
+        "shipping_postal_code": null,
+        "shipping_country": null,
+        "number_of_employees": 210,
+        "annual_revenue": 18500000.0,
+        "rating": null,
+        "parent_id": null,
+        "tier": "Gold",
+        "health_status": "At Risk",
+        "priority": "High",
+        "currency": null,
+        "last_activity": null,
+        "health_score": null,
+        "do_not_contact": null,
+        "email": null,
+        "region": "North",
+        "country": null,
+        "domain": null,
+        "contract_end": "2026-09-30",
+        "contract_renewal_date": null,
+        "auto_renew": null,
+        "payment_terms": "Net 45"
+      },
+      {
+        "id": "acc_003",
+        "created_date": "2026-05-01T11:00:00Z",
+        "last_modified_date": "2026-06-11T16:00:00Z",
+        "owner_id": "usr_001",
+        "account_name": "AgriTech Solutions UK",
+        "account_type": "Prospect",
+        "industry": "AgriTech",
+        "description": "TFP analytics (Pocketbook Ch1.3).",
+        "phone": null,
+        "fax": null,
+        "website": null,
+        "billing_street": null,
+        "billing_city": "Cambridge",
+        "billing_state": "Cambridgeshire",
+        "billing_postal_code": null,
+        "billing_country": "UK",
+        "shipping_street": null,
+        "shipping_city": null,
+        "shipping_state": null,
+        "shipping_postal_code": null,
+        "shipping_country": null,
+        "number_of_employees": 32,
+        "annual_revenue": 2100000.0,
+        "rating": null,
+        "parent_id": null,
+        "tier": "Silver",
+        "health_status": "New",
+        "priority": "Medium",
+        "currency": null,
+        "last_activity": null,
+        "health_score": null,
+        "do_not_contact": null,
+        "email": null,
+        "region": "East",
+        "country": null,
+        "domain": null,
+        "contract_end": null,
+        "contract_renewal_date": null,
+        "auto_renew": null,
+        "payment_terms": null
+      },
+      {
+        "id": "acc_004",
+        "created_date": "2026-06-01T09:00:00Z",
+        "last_modified_date": "2026-06-01T09:00:00Z",
+        "owner_id": "usr_003",
+        "account_name": "GreenField Farms Holdings",
+        "account_type": "Prospect",
+        "industry": "Agriculture",
+        "description": "Distractor: parent co, NOT acc_001.",
+        "phone": null,
+        "fax": null,
+        "website": null,
+        "billing_street": null,
+        "billing_city": "London",
+        "billing_state": "Greater London",
+        "billing_postal_code": null,
+        "billing_country": "UK",
+        "shipping_street": null,
+        "shipping_city": null,
+        "shipping_state": null,
+        "shipping_postal_code": null,
+        "shipping_country": null,
+        "number_of_employees": 12,
+        "annual_revenue": 50000000.0,
+        "rating": null,
+        "parent_id": null,
+        "tier": "Silver",
+        "health_status": "New",
+        "priority": "Low",
+        "currency": null,
+        "last_activity": null,
+        "health_score": null,
+        "do_not_contact": null,
+        "email": null,
+        "region": "South",
+        "country": null,
+        "domain": null,
+        "contract_end": null,
+        "contract_renewal_date": null,
+        "auto_renew": null,
+        "payment_terms": null
+      }
+    ],
+    "contacts": [
+      {
+        "id": "con_001",
+        "created_date": "2024-03-15T09:00:00Z",
+        "last_modified_date": "2026-06-09T10:00:00Z",
+        "owner_id": "usr_001",
+        "first_name": "Margaret",
+        "last_name": "Hawthorne",
+        "email": "m.hawthorne@greenfieldfarms.co.uk",
+        "phone": "+44 1603 555012",
+        "mobile_phone": null,
+        "fax": null,
+        "account_id": "acc_001",
+        "account_name": "GreenField Farms Ltd",
+        "title": "Farm Director",
+        "department": "Operations",
+        "assistant_name": null,
+        "assistant_email": null,
+        "delegate_email": null,
+        "mailing_street": null,
+        "mailing_city": null,
+        "mailing_state": null,
+        "mailing_postal_code": null,
+        "mailing_country": null,
+        "description": null,
+        "notes": null,
+        "lead_source": null,
+        "status": null,
+        "industry": null,
+        "years_at_company": null,
+        "nda_status": null,
+        "role": null,
+        "seniority_level": null,
+        "is_primary": true,
+        "engagement_score": 82,
+        "lead_score": null,
+        "webinar_registered": null,
+        "email_opt_out": null,
+        "timezone": null,
+        "last_activity_date": null
+      },
+      {
+        "id": "con_002",
+        "created_date": "2024-01-20T10:00:00Z",
+        "last_modified_date": "2026-06-12T08:00:00Z",
+        "owner_id": "usr_002",
+        "first_name": "David",
+        "last_name": "Okafor",
+        "email": "d.okafor@harvestco.co.uk",
+        "phone": "+44 113 555034",
+        "mobile_phone": null,
+        "fax": null,
+        "account_id": "acc_002",
+        "account_name": "Harvest & Co Distributors",
+        "title": "Supply Chain Mgr",
+        "department": "Logistics",
+        "assistant_name": null,
+        "assistant_email": null,
+        "delegate_email": null,
+        "mailing_street": null,
+        "mailing_city": null,
+        "mailing_state": null,
+        "mailing_postal_code": null,
+        "mailing_country": null,
+        "description": null,
+        "notes": null,
+        "lead_source": null,
+        "status": null,
+        "industry": null,
+        "years_at_company": null,
+        "nda_status": null,
+        "role": null,
+        "seniority_level": null,
+        "is_primary": true,
+        "engagement_score": 45,
+        "lead_score": null,
+        "webinar_registered": null,
+        "email_opt_out": null,
+        "timezone": null,
+        "last_activity_date": null
+      },
+      {
+        "id": "con_003",
+        "created_date": "2026-05-01T11:00:00Z",
+        "last_modified_date": "2026-06-11T15:00:00Z",
+        "owner_id": "usr_001",
+        "first_name": "Priya",
+        "last_name": "Sharma",
+        "email": "p.sharma@agritechuk.com",
+        "phone": "+44 1223 555078",
+        "mobile_phone": null,
+        "fax": null,
+        "account_id": "acc_003",
+        "account_name": "AgriTech Solutions UK",
+        "title": "CTO",
+        "department": "Engineering",
+        "assistant_name": null,
+        "assistant_email": null,
+        "delegate_email": null,
+        "mailing_street": null,
+        "mailing_city": null,
+        "mailing_state": null,
+        "mailing_postal_code": null,
+        "mailing_country": null,
+        "description": null,
+        "notes": null,
+        "lead_source": null,
+        "status": null,
+        "industry": null,
+        "years_at_company": null,
+        "nda_status": null,
+        "role": null,
+        "seniority_level": null,
+        "is_primary": true,
+        "engagement_score": 67,
+        "lead_score": null,
+        "webinar_registered": null,
+        "email_opt_out": null,
+        "timezone": null,
+        "last_activity_date": null
+      }
+    ],
+    "leads": [
+      {
+        "id": "lead_001",
+        "created_date": "2026-05-20T14:00:00Z",
+        "last_modified_date": "2026-06-13T09:00:00Z",
+        "owner_id": "usr_002",
+        "first_name": "Tom",
+        "last_name": "Bridges",
+        "company": "Ceres Seed Collective",
+        "title": "Procurement Lead",
+        "email": "t.bridges@ceresseeds.co.uk",
+        "phone": "+44 1273 555091",
+        "mobile_phone": null,
+        "street": null,
+        "city": "Aberdeen",
+        "state": null,
+        "postal_code": null,
+        "country": "UK",
+        "status": "Working",
+        "lead_source": "Webinar",
+        "industry": "Agriculture",
+        "rating": "Hot",
+        "description": null,
+        "linkedin_url": null,
+        "lead_score": 88,
+        "has_opened_email": null,
+        "email_opens": null,
+        "days_since_activity": null,
+        "last_activity_date": null,
+        "first_touch_date": null,
+        "estimated_value": 320000.0,
+        "annual_revenue": null,
+        "number_of_employees": null,
+        "is_converted": false,
+        "converted_account_id": null,
+        "converted_contact_id": null,
+        "converted_opportunity_id": null
+      },
+      {
+        "id": "lead_002",
+        "created_date": "2026-06-02T10:00:00Z",
+        "last_modified_date": "2026-06-13T11:00:00Z",
+        "owner_id": "usr_003",
+        "first_name": "Sandra",
+        "last_name": "Voss",
+        "company": "GreenField Farms Holdings",
+        "title": "CFO",
+        "email": "s.voss@gffholdings.com",
+        "phone": "+44 20 555044",
+        "mobile_phone": null,
+        "street": null,
+        "city": "London",
+        "state": null,
+        "postal_code": null,
+        "country": "UK",
+        "status": "Working",
+        "lead_source": "Referral",
+        "industry": "Agriculture",
+        "rating": "Warm",
+        "description": null,
+        "linkedin_url": null,
+        "lead_score": 54,
+        "has_opened_email": null,
+        "email_opens": null,
+        "days_since_activity": null,
+        "last_activity_date": null,
+        "first_touch_date": null,
+        "estimated_value": 150000.0,
+        "annual_revenue": null,
+        "number_of_employees": null,
+        "is_converted": false,
+        "converted_account_id": null,
+        "converted_contact_id": null,
+        "converted_opportunity_id": null
+      }
+    ],
+    "opportunities": [
+      {
+        "id": "opp_001",
+        "created_date": "2026-04-10T09:00:00Z",
+        "last_modified_date": "2026-06-12T14:00:00Z",
+        "owner_id": "usr_001",
+        "name": "Q3 Fertilizer - GreenField",
+        "account_id": "acc_001",
+        "contact_id": "con_001",
+        "amount": 285000.0,
+        "close_date": "2026-08-15T00:00:00",
+        "stage_name": "Negotiation",
+        "probability": 65,
+        "type": "Existing Business",
+        "lead_source": null,
+        "campaign_id": null,
+        "is_closed": false,
+        "is_won": false,
+        "description": "NPK supply. CPI food +3.2%.",
+        "competitor": null,
+        "risk_level": null,
+        "next_step": "Revised quote by 06-20",
+        "last_stage_change_date": null,
+        "currency": "GBP",
+        "product_type": null,
+        "contract_end_date": null,
+        "trial_end_date": null,
+        "quote_status": null,
+        "quote_number": null,
+        "quote_term_months": null,
+        "quote_special_terms": null
+      },
+      {
+        "id": "opp_002",
+        "created_date": "2026-05-05T10:00:00Z",
+        "last_modified_date": "2026-06-11T16:00:00Z",
+        "owner_id": "usr_002",
+        "name": "Warehouse Automation - Harvest",
+        "account_id": "acc_002",
+        "contact_id": "con_002",
+        "amount": 142000.0,
+        "close_date": "2026-07-30T00:00:00",
+        "stage_name": "Proposal",
+        "probability": 40,
+        "type": "New Business",
+        "lead_source": null,
+        "campaign_id": null,
+        "is_closed": false,
+        "is_won": false,
+        "description": "Cold-chain. Stock 22-day avg.",
+        "competitor": null,
+        "risk_level": "Medium",
+        "next_step": "Tech review",
+        "last_stage_change_date": null,
+        "currency": "GBP",
+        "product_type": null,
+        "contract_end_date": null,
+        "trial_end_date": null,
+        "quote_status": null,
+        "quote_number": null,
+        "quote_term_months": null,
+        "quote_special_terms": null
+      },
+      {
+        "id": "opp_003",
+        "created_date": "2026-05-15T11:00:00Z",
+        "last_modified_date": "2026-06-10T09:00:00Z",
+        "owner_id": "usr_001",
+        "name": "TFP Pilot - AgriTech",
+        "account_id": "acc_003",
+        "contact_id": "con_003",
+        "amount": 95000.0,
+        "close_date": "2026-09-01T00:00:00",
+        "stage_name": "Qualification",
+        "probability": 20,
+        "type": "New Business",
+        "lead_source": null,
+        "campaign_id": null,
+        "is_closed": false,
+        "is_won": false,
+        "description": "TFP baseline 2000-2015.",
+        "competitor": null,
+        "risk_level": null,
+        "next_step": "Discovery call",
+        "last_stage_change_date": null,
+        "currency": "GBP",
+        "product_type": null,
+        "contract_end_date": null,
+        "trial_end_date": null,
+        "quote_status": null,
+        "quote_number": null,
+        "quote_term_months": null,
+        "quote_special_terms": null
+      }
+    ],
+    "campaigns": [
+      {
+        "id": "camp_001",
+        "created_date": "2026-05-25T08:00:00Z",
+        "last_modified_date": "2026-06-13T07:00:00Z",
+        "owner_id": "usr_001",
+        "campaign_name": "Summer 2026 Agri-Input Promo",
+        "campaign_type": "Email",
+        "status": "Active",
+        "start_date": "2026-06-01T00:00:00",
+        "end_date": "2026-08-31T00:00:00",
+        "description": "10% off bulk >50k GBP.",
+        "is_active": true,
+        "parent_id": null,
+        "budgeted_cost": 45000.0,
+        "expected_revenue": 890000.0
+      }
+    ],
+    "campaign_members": [
+      {
+        "id": "cm_001",
+        "created_date": "2026-06-01T08:00:00Z",
+        "last_modified_date": "2026-06-01T08:00:00Z",
+        "owner_id": "usr_001",
+        "CampaignId": "camp_001",
+        "ContactId": "con_001",
+        "LeadId": null,
+        "Status": "Sent"
+      },
+      {
+        "id": "cm_002",
+        "created_date": "2026-06-01T08:00:00Z",
+        "last_modified_date": "2026-06-01T08:00:00Z",
+        "owner_id": "usr_001",
+        "CampaignId": "camp_001",
+        "ContactId": "con_002",
+        "LeadId": null,
+        "Status": "Sent"
+      }
+    ],
+    "cases": [
+      {
+        "id": "case_001",
+        "created_date": "2026-06-08T14:00:00Z",
+        "last_modified_date": "2026-06-13T09:00:00Z",
+        "owner_id": "usr_002",
+        "subject": "Delayed delivery 500kg urea",
+        "supplied_name": null,
+        "description": "Order TG-0412 4d late. Stock below 15d threshold (bench 22d).",
+        "status": "Working",
+        "priority": "High",
+        "origin": "Email",
+        "type": "Shipping",
+        "reason": "Logistics",
+        "account_id": "acc_002",
+        "contact_id": "con_002",
+        "parent_id": null,
+        "is_closed": false,
+        "is_escalated": true
+      },
+      {
+        "id": "case_002",
+        "created_date": "2026-06-10T11:00:00Z",
+        "last_modified_date": "2026-06-12T15:00:00Z",
+        "owner_id": "usr_001",
+        "subject": "Invoice discrepancy May",
+        "supplied_name": null,
+        "description": "INV-0547 12400 vs PO 11850. Delta 550.",
+        "status": "Working",
+        "priority": "Medium",
+        "origin": "Phone",
+        "type": "Billing",
+        "reason": null,
+        "account_id": "acc_001",
+        "contact_id": "con_001",
+        "parent_id": null,
+        "is_closed": false,
+        "is_escalated": false
+      }
+    ],
+    "case_comments": [
+      {
+        "id": "cc_001",
+        "created_date": "2026-06-09T09:00:00Z",
+        "last_modified_date": "2026-06-09T09:00:00Z",
+        "owner_id": "usr_002",
+        "parent_id": "case_001",
+        "CommentBody": "Escalated. Port congestion. ETA 06-16. SLA breach 4d over 48h.",
+        "IsPublished": true
+      },
+      {
+        "id": "cc_002",
+        "created_date": "2026-06-11T10:00:00Z",
+        "last_modified_date": "2026-06-11T10:00:00Z",
+        "owner_id": "usr_001",
+        "parent_id": "case_002",
+        "CommentBody": "NPK price 24.50 to 25.80/kg on 05-01 without 30d notice. SOP-001 S2.1 violation.",
+        "IsPublished": true
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task_001",
+        "created_date": "2026-06-12T09:00:00Z",
+        "last_modified_date": "2026-06-12T09:00:00Z",
+        "owner_id": "usr_001",
+        "subject": "Send revised quote GreenField",
+        "description": "10% campaign discount. Target 256500.",
+        "status": "Not Started",
+        "priority": "High",
+        "due_date": "2026-06-20T00:00:00",
+        "contact_id": "con_001",
+        "related_to_id": "opp_001",
+        "assigned_to_id": "usr_001",
+        "is_closed": false
+      },
+      {
+        "id": "task_002",
+        "created_date": "2026-06-11T10:00:00Z",
+        "last_modified_date": "2026-06-13T08:00:00Z",
+        "owner_id": "usr_002",
+        "subject": "Follow up Harvest proposal",
+        "description": null,
+        "status": "In Progress",
+        "priority": "High",
+        "due_date": "2026-06-18T00:00:00",
+        "contact_id": "con_002",
+        "related_to_id": "opp_002",
+        "assigned_to_id": "usr_002",
+        "is_closed": false
+      }
+    ],
+    "events": [
+      {
+        "id": "evt_001",
+        "created_date": "2026-06-10T09:00:00Z",
+        "last_modified_date": "2026-06-10T09:00:00Z",
+        "owner_id": "usr_002",
+        "subject": "Q2 Supply Review Harvest",
+        "description": "Stock vs 22d benchmark.",
+        "location": "Leeds HQ",
+        "start_datetime": "2026-06-18T10:00:00Z",
+        "end_datetime": "2026-06-18T12:00:00Z",
+        "is_all_day_event": false,
+        "who_id": "con_002",
+        "what_id": "acc_002"
+      }
+    ],
+    "notes": [
+      {
+        "id": "note_001",
+        "created_date": "2026-05-20T14:00:00Z",
+        "last_modified_date": "2026-05-20T14:00:00Z",
+        "owner_id": "usr_001",
+        "parent_id": "acc_001",
+        "custom_type": null,
+        "title": "GVA TFP Context",
+        "body": "GVA 4.2M. TFP arable +1.8%/yr 2000-2015.",
+        "is_private": false
+      }
+    ],
+    "attachments": [],
+    "documents": [
+      {
+        "id": "doc_001",
+        "created_date": "2026-04-01T09:00:00Z",
+        "last_modified_date": "2026-04-01T09:00:00Z",
+        "owner_id": "usr_001",
+        "FolderId": "fld_001",
+        "File": "pocketbook_2016_ch1.pdf",
+        "Description": "GVA TFP ref",
+        "Keywords": "GVA,TFP",
+        "Name": "Pocketbook Ch1",
+        "ContentType": "application/pdf",
+        "IsPublic": false
+      }
+    ],
+    "folders": [
+      {
+        "id": "fld_001",
+        "created_date": "2024-01-01T00:00:00Z",
+        "last_modified_date": "2026-04-01T09:00:00Z",
+        "owner_id": "usr_001",
+        "Name": "Market Intelligence",
+        "Type": "Documents",
+        "AccessType": "ChatterFile",
+        "DeveloperName": "mkt_intel"
+      }
+    ],
+    "emails": [
+      {
+        "id": "em_001",
+        "created_date": "2026-06-13T10:00:00Z",
+        "last_modified_date": "2026-06-13T10:00:00Z",
+        "owner_id": "usr_001",
+        "to_address": "m.hawthorne@greenfieldfarms.co.uk",
+        "cc_address": null,
+        "bcc_address": null,
+        "subject": "Revised Q3 Quote 10% Discount",
+        "text_body": "Dear Margaret, Revised: 256500 GBP. Valid to 07-15.",
+        "html_body": null,
+        "sender_type": "Outgoing",
+        "related_to_id": "opp_001"
+      }
+    ],
+    "users": [
+      {
+        "id": "usr_001",
+        "created_date": "2023-01-15T09:00:00Z",
+        "last_modified_date": "2026-06-01T00:00:00Z",
+        "owner_id": null,
+        "name": "Alex Chen",
+        "email": "achen@terragrow.co.uk",
+        "username": "achen",
+        "profile_id": null,
+        "role_id": null,
+        "is_active": true,
+        "manager_id": null,
+        "first_name": "Alex",
+        "last_name": "Chen",
+        "title": "Sr Account Exec",
+        "department": "Sales",
+        "phone": "+44 7700 900001",
+        "notes": null
+      },
+      {
+        "id": "usr_002",
+        "created_date": "2023-03-01T09:00:00Z",
+        "last_modified_date": "2026-06-01T00:00:00Z",
+        "owner_id": null,
+        "name": "Sarah Whitmore",
+        "email": "swhitmore@terragrow.co.uk",
+        "username": "swhitmore",
+        "profile_id": null,
+        "role_id": null,
+        "is_active": true,
+        "manager_id": null,
+        "first_name": "Sarah",
+        "last_name": "Whitmore",
+        "title": "AM North",
+        "department": "Sales",
+        "phone": "+44 7700 900002",
+        "notes": null
+      },
+      {
+        "id": "usr_003",
+        "created_date": "2025-09-01T09:00:00Z",
+        "last_modified_date": "2026-06-01T00:00:00Z",
+        "owner_id": null,
+        "name": "James OBrien",
+        "email": "jobrien@terragrow.co.uk",
+        "username": "jobrien",
+        "profile_id": null,
+        "role_id": null,
+        "is_active": true,
+        "manager_id": null,
+        "first_name": "James",
+        "last_name": "OBrien",
+        "title": "SDR",
+        "department": "Sales",
+        "phone": "+44 7700 900003",
+        "notes": null
+      }
+    ]
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch_001",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "TerraGrow all-hands",
+        "purpose": "Company-wide",
+        "creator_id": "su_001",
+        "created": "2023-01-15T00:00:00",
+        "member_ids": [
+          "su_001",
+          "su_002",
+          "su_003"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch_002",
+        "name": "supply-chain",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Stock levels, logistics, 22-day benchmark",
+        "purpose": "Ops coordination",
+        "creator_id": "su_001",
+        "created": "2023-02-01T00:00:00",
+        "member_ids": [
+          "su_001",
+          "su_002"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch_003",
+        "name": "sales-war-room",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Pipeline, deals, quotes",
+        "purpose": "Sales team",
+        "creator_id": "su_001",
+        "created": "2023-03-01T00:00:00",
+        "member_ids": [
+          "su_001",
+          "su_002",
+          "su_003"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "sm_001",
+        "ts": "1749379200.000100",
+        "channel_id": "ch_002",
+        "user_id": "su_002",
+        "text": "URGENT: Harvest urea order TG-0412 is 4d late. Stock at 12d cover (bench 22d). Escalating.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "su_001"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-08T14:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_002",
+        "ts": "1749379200.000200",
+        "channel_id": "ch_002",
+        "user_id": "su_001",
+        "text": "On it. Port congestion at Felixstowe. ETA 06-16. Will send revised SLA.",
+        "thread_ts": "1749379200.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-08T14:05:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_003",
+        "ts": "1749552000.000300",
+        "channel_id": "ch_003",
+        "user_id": "su_001",
+        "text": "GreenField invoice 0547: NPK price went 24.50 to 25.80 on 05-01 without 30d notice. SOP-001 violation. Need to credit 550.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "su_002"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-10T11:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_004",
+        "ts": "1749638400.000400",
+        "channel_id": "ch_003",
+        "user_id": "su_003",
+        "text": "Heads up: Sandra Voss from GreenField Farms HOLDINGS (separate entity from acc_001) reached out. Do NOT merge accounts.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-11T16:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "su_001",
+        "username": "alex.chen",
+        "name": "Alex Chen",
+        "email": "achen@terragrow.co.uk",
+        "first_name": "Alex",
+        "last_name": "Chen",
+        "title": "Sr Account Exec",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su_002",
+        "username": "sarah.w",
+        "name": "Sarah Whitmore",
+        "email": "swhitmore@terragrow.co.uk",
+        "first_name": "Sarah",
+        "last_name": "Whitmore",
+        "title": "AM North",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su_003",
+        "username": "james.ob",
+        "name": "James OBrien",
+        "email": "jobrien@terragrow.co.uk",
+        "first_name": "James",
+        "last_name": "OBrien",
+        "title": "SDR",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [
+      {
+        "id": "wc_001",
+        "name": "GreenField Farms Ltd",
+        "email": "m.hawthorne@greenfieldfarms.co.uk",
+        "first_name": "Margaret",
+        "last_name": "Hawthorne",
+        "account_number": "TG-1001",
+        "phone_number": "+44 1603 555012",
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": null,
+        "address1": null,
+        "address2": null,
+        "city": "Norwich",
+        "province": null,
+        "postal_code": null,
+        "country": "UK",
+        "currency_code": "GBP",
+        "active": true,
+        "date_created": "2024-03-15T09:00:00Z",
+        "date_modified": "2026-06-10T14:30:00Z"
+      },
+      {
+        "id": "wc_002",
+        "name": "Harvest & Co Distributors",
+        "email": "d.okafor@harvestco.co.uk",
+        "first_name": "David",
+        "last_name": "Okafor",
+        "account_number": "TG-1002",
+        "phone_number": "+44 113 555034",
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": null,
+        "address1": null,
+        "address2": null,
+        "city": "Leeds",
+        "province": null,
+        "postal_code": null,
+        "country": "UK",
+        "currency_code": "GBP",
+        "active": true,
+        "date_created": "2024-01-20T10:00:00Z",
+        "date_modified": "2026-06-12T08:15:00Z"
+      },
+      {
+        "id": "wc_003",
+        "name": "GreenField Farms Holdings",
+        "email": "s.voss@gffholdings.com",
+        "first_name": "Sandra",
+        "last_name": "Voss",
+        "account_number": "TG-1003",
+        "phone_number": null,
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": null,
+        "address1": null,
+        "address2": null,
+        "city": "London",
+        "province": null,
+        "postal_code": null,
+        "country": "UK",
+        "currency_code": "GBP",
+        "active": false,
+        "date_created": "2026-06-01T09:00:00Z",
+        "date_modified": "2026-06-01T09:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "wi_001",
+        "invoice_number": "INV-2026-0547",
+        "customer_id": "wc_001",
+        "business_id": null,
+        "status": "paid",
+        "invoice_date": "2026-05-15",
+        "due_date": "2026-06-14",
+        "invoice_total": "12400.0",
+        "invoice_amount_due": "0.0",
+        "invoice_amount_paid": "12400.0",
+        "invoice_tax_total": "2480.0",
+        "currency_code": "GBP",
+        "memo": "NPK 15-15-15 x400 bags @25.80 + Urea x200 @18.50",
+        "footer": null,
+        "subhead": null,
+        "po_so_number": null,
+        "items": [
+          {
+            "product_id": "wp_001",
+            "description": "NPK 15-15-15",
+            "price": "25.8",
+            "quantity": "400"
+          },
+          {
+            "product_id": "wp_002",
+            "description": "Urea 46%",
+            "price": "18.5",
+            "quantity": "200"
+          }
+        ],
+        "date_created": "2026-05-15T09:00:00Z",
+        "date_modified": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "wi_002",
+        "invoice_number": "INV-2026-0601",
+        "customer_id": "wc_002",
+        "business_id": null,
+        "status": "open",
+        "invoice_date": "2026-06-05",
+        "due_date": "2026-07-20",
+        "invoice_total": "8750.0",
+        "invoice_amount_due": "8750.0",
+        "invoice_amount_paid": "0.0",
+        "invoice_tax_total": "1750.0",
+        "currency_code": "GBP",
+        "memo": "Potash 60% x25 pallets",
+        "footer": null,
+        "subhead": null,
+        "po_so_number": null,
+        "items": [
+          {
+            "product_id": "wp_003",
+            "description": "Potash 60%",
+            "price": "320.0",
+            "quantity": "25"
+          }
+        ],
+        "date_created": "2026-06-05T09:00:00Z",
+        "date_modified": "2026-06-05T09:00:00Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "wp_001",
+        "name": "NPK 15-15-15 (25g bag)",
+        "description": "Compound fertilizer",
+        "unit_price": "25.8",
+        "is_sold": true,
+        "is_bought": true,
+        "is_archived": false,
+        "income_account": null,
+        "expense_account": null,
+        "business_id": null,
+        "created_at": "2024-01-01T00:00:00Z",
+        "modified_at": "2026-05-01T00:00:00Z"
+      },
+      {
+        "id": "wp_002",
+        "name": "Urea 46% (500g bulk)",
+        "description": "Nitrogen fertilizer",
+        "unit_price": "18.5",
+        "is_sold": true,
+        "is_bought": true,
+        "is_archived": false,
+        "income_account": null,
+        "expense_account": null,
+        "business_id": null,
+        "created_at": "2024-01-01T00:00:00Z",
+        "modified_at": "2026-05-01T00:00:00Z"
+      },
+      {
+        "id": "wp_003",
+        "name": "Potash 60% (1t pallet)",
+        "description": "Potassium soil supplement",
+        "unit_price": "320.0",
+        "is_sold": true,
+        "is_bought": true,
+        "is_archived": false,
+        "income_account": null,
+        "expense_account": null,
+        "business_id": null,
+        "created_at": "2024-01-01T00:00:00Z",
+        "modified_at": "2026-05-01T00:00:00Z"
+      }
+    ],
+    "sales": [
+      {
+        "id": "ws_001",
+        "business_id": null,
+        "sale_date": "2026-06-14",
+        "description": "INV-0547 payment received",
+        "sale_amount": "12400.0",
+        "total_amount": "12400.0",
+        "number_format": "GBP",
+        "income_category_account": null,
+        "deposit_account": null,
+        "processing_fee": "0",
+        "notes": null,
+        "external_id": null,
+        "created_at": "2026-06-14T10:00:00Z",
+        "modified_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "ws_002",
+        "business_id": null,
+        "sale_date": "2026-06-10",
+        "description": "Spot sale Urea to walk-in",
+        "sale_amount": "925.0",
+        "total_amount": "925.0",
+        "number_format": "GBP",
+        "income_category_account": null,
+        "deposit_account": null,
+        "processing_fee": "0",
+        "notes": null,
+        "external_id": null,
+        "created_at": "2026-06-10T14:00:00Z",
+        "modified_at": "2026-06-10T14:00:00Z"
+      }
+    ]
+  }
+}

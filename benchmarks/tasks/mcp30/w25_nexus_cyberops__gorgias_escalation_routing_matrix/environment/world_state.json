@@ -1,0 +1,1412 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T18:20:38.849378Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "slack",
+      "gmail",
+      "confluence",
+      "gorgias",
+      "jira"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "page_view": [
+        {
+          "id": "CA-1",
+          "action_key": "page_view",
+          "params": {
+            "page": "PB-IR-01 Ransomware & Exfiltration Playbook",
+            "user": "marcus.webb@nexusmsops.com"
+          },
+          "created_at": "2026-11-30T02:50:00Z"
+        },
+        {
+          "id": "CA-2",
+          "action_key": "page_view",
+          "params": {
+            "page": "NT-07 Breach Notification Template",
+            "user": "elena.vasquez@nexusmsops.com"
+          },
+          "created_at": "2026-11-30T06:55:00Z"
+        },
+        {
+          "id": "CA-3",
+          "action_key": "page_view",
+          "params": {
+            "page": "PB-IR-04 Triage Runbook",
+            "user": "tom.okafor@nexusmsops.com"
+          },
+          "created_at": "2026-12-01T09:15:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "key": "IR-147",
+        "summary": "SEV1: Confirmed PII exfiltration - Meridian Health Systems (INC-2026-0147)",
+        "type": "Incident",
+        "status": "In Progress",
+        "project": "IR",
+        "priority": "Highest",
+        "assignee": "marcus.webb@nexusmsops.com",
+        "reporter": "tom.okafor@nexusmsops.com",
+        "labels": [
+          "sev1",
+          "breach",
+          "hipaa",
+          "meridian-health"
+        ],
+        "created_at": "2026-11-30T02:45:00Z",
+        "updated_at": "2026-12-02T07:30:00Z",
+        "description": "Correlated SIEM alerts AL-9001..9003, AL-9014 (triage score 12). Gorgias T-1042 corroborates client-side detection. Playbook PB-IR-01. FCA/HIPAA notification clocks running."
+      },
+      {
+        "key": "IR-146",
+        "summary": "SEV2: Phishing cluster - Beacon Retail Group (INC-2026-0146)",
+        "type": "Incident",
+        "status": "Done",
+        "project": "IR",
+        "priority": "High",
+        "assignee": "tom.okafor@nexusmsops.com",
+        "reporter": "tom.okafor@nexusmsops.com",
+        "labels": [
+          "sev2",
+          "phishing",
+          "beacon-retail"
+        ],
+        "created_at": "2026-11-28T15:10:00Z",
+        "updated_at": "2026-11-29T18:30:00Z"
+      },
+      {
+        "key": "IR-145",
+        "summary": "SEV1: Ransomware containment - Halcyon Logistics (INC-2026-0145)",
+        "type": "Incident",
+        "status": "Done",
+        "project": "IR",
+        "priority": "Highest",
+        "assignee": "marcus.webb@nexusmsops.com",
+        "reporter": "priya.raman@nexusmsops.com",
+        "labels": [
+          "sev1",
+          "ransomware",
+          "halcyon-logistics"
+        ],
+        "created_at": "2026-11-25T06:05:00Z",
+        "updated_at": "2026-11-27T09:15:00Z"
+      },
+      {
+        "key": "SOC-88",
+        "summary": "Tune mass_pii_export_anomaly rule: 3 false positives this month",
+        "type": "Task",
+        "status": "To Do",
+        "project": "SOC",
+        "priority": "Medium",
+        "assignee": "tom.okafor@nexusmsops.com",
+        "reporter": "priya.raman@nexusmsops.com",
+        "labels": [
+          "siem",
+          "tuning"
+        ],
+        "created_at": "2026-11-29T10:00:00Z",
+        "updated_at": "2026-11-29T10:00:00Z"
+      }
+    ],
+    "projects": [
+      {
+        "key": "IR",
+        "name": "Incident Response",
+        "project_type_key": "software"
+      },
+      {
+        "key": "SOC",
+        "name": "SOC Operations",
+        "project_type_key": "service"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "G-1",
+        "thread_id": "TH-1",
+        "from_": "sarah.chen@meridianhealth.com",
+        "from_name": "Sarah Chen",
+        "to": [
+          "elena.vasquez@nexusmsops.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "URGENT: data leaving our EHR overnight",
+        "body_plain": "Our audit team flagged ~2.1GB of patient records leaving mhs-ehr-03 around 02:15 UTC Nov 30 to 185.220.101.44. Is this under investigation? We need to assess HIPAA exposure.",
+        "body_html": null,
+        "snippet": "Our audit team flagged ~2.1GB of patient records...",
+        "label_ids": [
+          "L-0",
+          "L-2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796019120,
+        "internal_date": 1796019120,
+        "size_estimate": 1840
+      },
+      {
+        "id": "G-2",
+        "thread_id": "TH-1",
+        "from_": "elena.vasquez@nexusmsops.com",
+        "from_name": "Elena Vasquez",
+        "to": [
+          "sarah.chen@meridianhealth.com"
+        ],
+        "cc": [
+          "priya.raman@nexusmsops.com"
+        ],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: URGENT: data leaving our EHR overnight - CONFIRMED INCIDENT INC-2026-0147",
+        "body_plain": "Dear Sarah, we confirm a SEV1 incident (INC-2026-0147) is active. Initial indicators match your findings (source 185.220.101.44, asset mhs-ehr-03). Containment: OAuth tokens revoked, egress blocked. Estimated 2.1GB PHI affected. Next update within 12 hours per our suspected-breach cadence; formal breach notification to follow. - Elena Vasquez, Nexus Managed Security Ops",
+        "body_html": null,
+        "snippet": "we confirm a SEV1 incident (INC-2026-0147) is active...",
+        "label_ids": [
+          "L-1",
+          "L-2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796126400,
+        "internal_date": 1796126400,
+        "size_estimate": 2210
+      },
+      {
+        "id": "G-3",
+        "thread_id": "TH-2",
+        "from_": "mia.torres@beaconretailgroup.com",
+        "from_name": "Mia Torres",
+        "to": [
+          "tom.okafor@nexusmsops.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Phishing status update?",
+        "body_plain": "Any update on the Nov 28 phishing wave? Two finance users may have entered credentials.",
+        "body_html": null,
+        "snippet": "Any update on the Nov 28 phishing wave?",
+        "label_ids": [
+          "L-0"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796139000,
+        "internal_date": 1796139000,
+        "size_estimate": 920
+      },
+      {
+        "id": "G-4",
+        "thread_id": "TH-3",
+        "from_": "d.osei@aurorafinancialgroup.com",
+        "from_name": "David Osei",
+        "to": [
+          "tom.okafor@nexusmsops.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: port scan alert - thanks, closing",
+        "body_plain": "Thanks, confirmed it was our scanner. Closing this out.",
+        "body_html": null,
+        "snippet": "Thanks, confirmed it was our scanner.",
+        "label_ids": [
+          "L-0"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1795784400,
+        "internal_date": 1795784400,
+        "size_estimate": 640
+      },
+      {
+        "id": "G-5",
+        "thread_id": "TH-4",
+        "from_": "dana.kim@nexusmsops.com",
+        "from_name": "Dana Kim",
+        "to": [
+          "regulator-relations@nexusmsops.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "GDPR 72h clock - Meridian (INC-2026-0147) draft",
+        "body_plain": "Draft supervisory-authority notification attached for review. Confirmation timestamp 2026-11-30T04:00:00Z -> 72h deadline 2026-12-03T04:00:00Z.",
+        "body_html": null,
+        "snippet": "Draft supervisory-authority notification attached...",
+        "label_ids": [
+          "L-1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796140800,
+        "internal_date": 1796140800,
+        "size_estimate": 1500
+      },
+      {
+        "id": "G-7",
+        "thread_id": "TH-1",
+        "from_": "elena.vasquez@nexusmsops.com",
+        "from_name": "Elena Vasquez",
+        "to": [
+          "sarah.chen@meridianhealth.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: URGENT: data leaving our EHR overnight - 12h status update (DRAFT)",
+        "body_plain": "Status: forensics complete on mhs-ehr-03; no persistence found beyond the compromised OAuth app. Regulator filing in progress. Full forensic report ETA 2026-12-04.",
+        "body_html": null,
+        "snippet": "Status: forensics complete on mhs-ehr-03...",
+        "label_ids": [
+          "L-0"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796198400,
+        "internal_date": 1796198400,
+        "size_estimate": 1100
+      },
+      {
+        "id": "G-6",
+        "thread_id": "TH-5",
+        "from_": "newsletter@cyberweekly.io",
+        "from_name": "Cyber Weekly",
+        "to": [
+          "tom.okafor@nexusmsops.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Cyber Weekly: AI attack surfaces & the 47% gap",
+        "body_plain": "This week: why 47% of AI-using businesses have no AI-specific security practices (DSIT, April 2024), and a QUB CSIT taxonomy of model poisoning attacks.",
+        "body_html": null,
+        "snippet": "This week: why 47% of AI-using businesses...",
+        "label_ids": [
+          "L-0"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1796108400,
+        "internal_date": 1796108400,
+        "size_estimate": 3200
+      }
+    ],
+    "labels": [
+      {
+        "id": "L-0",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 6,
+        "messages_unread": 2
+      },
+      {
+        "id": "L-1",
+        "name": "SENT",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 0
+      },
+      {
+        "id": "L-2",
+        "name": "Breach-Notifications",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "D-1",
+        "message_id": "G-7"
+      }
+    ],
+    "attachments": [],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [
+      {
+        "id": "HS-1",
+        "email": "jordan.blake@brightpathconsulting.com",
+        "firstname": "Jordan",
+        "lastname": "Blake",
+        "phone": null,
+        "company": null,
+        "jobtitle": null,
+        "lifecyclestage": "lead",
+        "lead_score": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849650",
+        "updated_at": "2026-12-02T18:20:38.849652",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": null,
+        "notes": null
+      },
+      {
+        "id": "HS-2",
+        "email": "nina.petrov@solsticetravel.com",
+        "firstname": "Nina",
+        "lastname": "Petrov",
+        "phone": null,
+        "company": null,
+        "jobtitle": null,
+        "lifecyclestage": "subscriber",
+        "lead_score": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849665",
+        "updated_at": "2026-12-02T18:20:38.849665",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": null,
+        "notes": null
+      }
+    ],
+    "companies": [
+      {
+        "id": "HSC-1",
+        "name": "BrightPath Consulting",
+        "domain": "brightpathconsulting.com",
+        "industry": "consulting",
+        "phone": null,
+        "city": null,
+        "state": null,
+        "country": null,
+        "lifecyclestage": "lead",
+        "annual_revenue": null,
+        "employee_count": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849671",
+        "updated_at": "2026-12-02T18:20:38.849671"
+      },
+      {
+        "id": "HSC-2",
+        "name": "Solstice Travel",
+        "domain": "solsticetravel.com",
+        "industry": "travel",
+        "phone": null,
+        "city": null,
+        "state": null,
+        "country": null,
+        "lifecyclestage": "lead",
+        "annual_revenue": null,
+        "employee_count": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849674",
+        "updated_at": "2026-12-02T18:20:38.849674"
+      }
+    ],
+    "deals": [
+      {
+        "id": "HSD-1",
+        "dealname": "BrightPath - Q1 retainer",
+        "dealstage": "negotiation",
+        "pipeline": "default",
+        "amount": 12000.0,
+        "closedate": null,
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [],
+        "associated_company_ids": [],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849682",
+        "updated_at": "2026-12-02T18:20:38.849682",
+        "days_in_stage": null
+      },
+      {
+        "id": "HSD-2",
+        "dealname": "Solstice - newsletter sponsorship",
+        "dealstage": "closed_lost",
+        "pipeline": "default",
+        "amount": 3500.0,
+        "closedate": null,
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [],
+        "associated_company_ids": [],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-12-02T18:20:38.849686",
+        "updated_at": "2026-12-02T18:20:38.849686",
+        "days_in_stage": null
+      }
+    ],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "C-GEN",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Company-wide",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U-01",
+          "U-02",
+          "U-03",
+          "U-04",
+          "U-05"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "C-SOC",
+        "name": "soc-floor",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "24x7 SOC operations",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U-01",
+          "U-02",
+          "U-03",
+          "U-04",
+          "U-05"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "C-INC",
+        "name": "inc-2026-0147",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "SEV1 Meridian Health breach - EYES ONLY",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U-01",
+          "U-02",
+          "U-03",
+          "U-05"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "C-MER",
+        "name": "client-meridian",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Meridian Health Systems account",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U-03",
+          "U-01"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "M-1",
+        "ts": "1764485640.000100",
+        "channel_id": "C-SOC",
+        "user_id": "U-BOT",
+        "text": "ALERT AL-9001 CRITICAL suspicious_oauth_token_usage @ Meridian Health Systems (mhs-ehr-03) src 185.220.101.44",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "NexusSIEM",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-30T02:14:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-2",
+        "ts": "1764485940.000200",
+        "channel_id": "C-SOC",
+        "user_id": "U-BOT",
+        "text": "ALERT AL-9002 CRITICAL mass_pii_export_anomaly @ Meridian Health Systems (mhs-ehr-03) src 185.220.101.44",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "NexusSIEM",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-30T02:19:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-3",
+        "ts": "1764487200.000300",
+        "channel_id": "C-SOC",
+        "user_id": "U-04",
+        "text": "4 correlated alerts on Meridian in 17 min, same source IP. Triage score 12 >= 8 -> auto-escalating to SEV1 review per PB-IR-04. Opening INC-2026-0147.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-30T02:40:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-4",
+        "ts": "1764488400.000400",
+        "channel_id": "C-INC",
+        "user_id": "U-01",
+        "text": "SEV1 confirmed. Marcus on forensics, Dana on notification clocks (HIPAA 60-day, GDPR 72h). Jira IR-147 opened before any client comms per policy v3.1.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-30T03:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-5",
+        "ts": "1764488460.000500",
+        "channel_id": "C-INC",
+        "user_id": "U-05",
+        "text": "Reminder: client notification due within 4 business hours of confirmation -> deadline 2026-11-30T11:00:00Z. Elena has template NT-07.",
+        "thread_ts": "1764488400.000400",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-30T03:01:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-6",
+        "ts": "1764574800.000600",
+        "channel_id": "C-INC",
+        "user_id": "U-02",
+        "text": "Containment update: OAuth tokens revoked, egress to 185.220.101.44 blocked at perimeter. Est. 2.1GB PHI affected - above the 500-record notification threshold, so full client + regulator notification applies.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-12-01T12:20:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-7",
+        "ts": "1764566400.000700",
+        "channel_id": "C-MER",
+        "user_id": "U-03",
+        "text": "Sent first notification to Sarah Chen (sarah.chen@meridianhealth.com) at 12:00 UTC - within 4-business-hour window. Gorgias T-1042 updated.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-12-01T12:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-8",
+        "ts": "1764537600.000800",
+        "channel_id": "C-GEN",
+        "user_id": "U-05",
+        "text": "FYI for client risk assessments: DSIT's April 2024 survey found 47% of AI-using businesses have no AI-specific security practices. We should push the AI addendum to Crestline Pharma (INC-2026-0143).",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-12-01T04:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-9",
+        "ts": "1764538200.000900",
+        "channel_id": "C-GEN",
+        "user_id": "U-04",
+        "text": "Heads up: Aurora Financial Group (CL-1002) and Aurora Financial Holdings (CL-1007) are DIFFERENT clients - don't merge their alert feeds.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-12-01T04:10:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "U-01",
+        "username": "priya",
+        "name": "Priya Raman",
+        "email": "priya.raman@nexusmsops.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "SOC Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U-02",
+        "username": "marcus",
+        "name": "Marcus Webb",
+        "email": "marcus.webb@nexusmsops.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Senior IR Engineer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U-03",
+        "username": "elena",
+        "name": "Elena Vasquez",
+        "email": "elena.vasquez@nexusmsops.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Client Success Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U-04",
+        "username": "tom",
+        "name": "Tom Okafor",
+        "email": "tom.okafor@nexusmsops.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "SOC Analyst II",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U-05",
+        "username": "dana",
+        "name": "Dana Kim",
+        "email": "dana.kim@nexusmsops.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Compliance Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U-BOT",
+        "username": "nexus-siem",
+        "name": "NexusSIEM",
+        "email": null,
+        "first_name": null,
+        "last_name": null,
+        "title": "SIEM Bot",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [
+      {
+        "id": "T-1042",
+        "subject": "Suspicious outbound data transfer from our EHR system overnight",
+        "status": "open",
+        "channel": "email",
+        "customer": {
+          "id": "GC-1",
+          "email": "sarah.chen@meridianhealth.com",
+          "name": "Sarah Chen"
+        },
+        "customer_email": "sarah.chen@meridianhealth.com",
+        "messages": [
+          {
+            "id": "GM-1",
+            "body_html": null,
+            "body_text": "Hi, our audit team flagged ~2.1GB of patient records leaving mhs-ehr-03 around 02:15 UTC on Nov 30 to an IP we don't recognize (185.220.101.44). Can you confirm whether this is under investigation? We need to know if PHI was exposed.",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "sarah.chen@meridianhealth.com",
+            "sender_name": "Sarah Chen",
+            "created_at": "2026-11-30T06:12:00Z"
+          },
+          {
+            "id": "GM-2",
+            "body_html": null,
+            "body_text": "Thank you Sarah - this matches SIEM alerts AL-9001/9002/9003/9014 and incident INC-2026-0147 (SEV1, active). Containment in progress; per our 4-business-hour breach notification policy you will receive a formal update shortly.",
+            "channel": "email",
+            "sender_type": "agent",
+            "sender_email": "elena.vasquez@nexusmsops.com",
+            "sender_name": "Elena Vasquez",
+            "created_at": "2026-11-30T07:05:00Z"
+          }
+        ],
+        "tags": [
+          "sev1",
+          "breach",
+          "meridian-health",
+          "hipaa"
+        ],
+        "assignee_user_id": "U-03",
+        "created_at": "2026-11-30T06:12:00Z",
+        "updated_at": "2026-11-30T07:05:00Z"
+      },
+      {
+        "id": "T-1039",
+        "subject": "Phishing emails to finance team - 11 clicks",
+        "status": "open",
+        "channel": "email",
+        "customer": {
+          "id": "GC-2",
+          "email": "mia.torres@beaconretailgroup.com",
+          "name": "Mia Torres"
+        },
+        "customer_email": "mia.torres@beaconretailgroup.com",
+        "messages": [
+          {
+            "id": "GM-3",
+            "body_html": null,
+            "body_text": "Our finance team got a 'vendor invoice' phishing wave on Nov 28; 11 users clicked. Two may have entered credentials. What's the status?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "mia.torres@beaconretailgroup.com",
+            "sender_name": "Mia Torres",
+            "created_at": "2026-11-29T09:00:00Z"
+          }
+        ],
+        "tags": [
+          "sev2",
+          "phishing",
+          "beacon-retail"
+        ],
+        "assignee_user_id": "U-04",
+        "created_at": "2026-11-29T09:00:00Z",
+        "updated_at": "2026-11-29T09:00:00Z"
+      },
+      {
+        "id": "T-1031",
+        "subject": "Question about port scan alert on our firewall",
+        "status": "closed",
+        "channel": "email",
+        "customer": {
+          "id": "GC-3",
+          "email": "d.osei@aurorafinancialgroup.com",
+          "name": "David Osei"
+        },
+        "customer_email": "d.osei@aurorafinancialgroup.com",
+        "messages": [
+          {
+            "id": "GM-4",
+            "body_html": null,
+            "body_text": "We saw an internal port scan alert on Nov 27 (AL-9007). Was it us?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "d.osei@aurorafinancialgroup.com",
+            "sender_name": "David Osei",
+            "created_at": "2026-11-27T10:00:00Z"
+          },
+          {
+            "id": "GM-5",
+            "body_html": null,
+            "body_text": "Confirmed as your own vulnerability scanner (10.4.0.7). Incident INC-2026-0144 closed as SEV3, no action needed.",
+            "channel": "email",
+            "sender_type": "agent",
+            "sender_email": "tom.okafor@nexusmsops.com",
+            "sender_name": "Tom Okafor",
+            "created_at": "2026-11-27T11:30:00Z"
+          }
+        ],
+        "tags": [
+          "sev3",
+          "closed",
+          "aurora-financial-group"
+        ],
+        "assignee_user_id": "U-04",
+        "created_at": "2026-11-27T10:00:00Z",
+        "updated_at": "2026-11-27T16:00:00Z"
+      },
+      {
+        "id": "T-1028",
+        "subject": "Spam volume on our mail server",
+        "status": "closed",
+        "channel": "email",
+        "customer": {
+          "id": "GC-4",
+          "email": "liam@vantagemedia.co",
+          "name": "Liam Doyle"
+        },
+        "customer_email": "liam@vantagemedia.co",
+        "messages": [
+          {
+            "id": "GM-6",
+            "body_html": null,
+            "body_text": "Getting a lot of spam since last week, is that normal?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "liam@vantagemedia.co",
+            "sender_name": "Liam Doyle",
+            "created_at": "2026-11-22T09:00:00Z"
+          }
+        ],
+        "tags": [
+          "sev4",
+          "closed",
+          "vantage-media"
+        ],
+        "assignee_user_id": "U-04",
+        "created_at": "2026-11-22T09:00:00Z",
+        "updated_at": "2026-11-22T12:00:00Z"
+      },
+      {
+        "id": "T-1025",
+        "subject": "SSH brute force alert on edge server",
+        "status": "closed",
+        "channel": "email",
+        "customer": {
+          "id": "GC-5",
+          "email": "r.kim@aurorafinholdings.com",
+          "name": "Rachel Kim"
+        },
+        "customer_email": "r.kim@aurorafinholdings.com",
+        "messages": [
+          {
+            "id": "GM-7",
+            "body_html": null,
+            "body_text": "Got an alert about SSH brute force on Nov 24 - was it a real attack?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "r.kim@aurorafinholdings.com",
+            "sender_name": "Rachel Kim",
+            "created_at": "2026-11-24T12:00:00Z"
+          },
+          {
+            "id": "GM-8",
+            "body_html": null,
+            "body_text": "Marked false positive (AL-9011) - blocked at the edge, no compromise. Note: Aurora Financial Holdings is a separate account from Aurora Financial Group.",
+            "channel": "email",
+            "sender_type": "agent",
+            "sender_email": "tom.okafor@nexusmsops.com",
+            "sender_name": "Tom Okafor",
+            "created_at": "2026-11-24T14:00:00Z"
+          }
+        ],
+        "tags": [
+          "sev4",
+          "closed",
+          "aurora-financial-holdings"
+        ],
+        "assignee_user_id": "U-04",
+        "created_at": "2026-11-24T12:00:00Z",
+        "updated_at": "2026-11-24T15:45:00Z"
+      },
+      {
+        "id": "T-1043",
+        "subject": "Suspicious login from unknown IP - possible credential compromise",
+        "status": "open",
+        "channel": "email",
+        "customer": {
+          "id": "GC-4",
+          "email": "liam@vantagemedia.co",
+          "name": "Liam Doyle"
+        },
+        "customer_email": "liam@vantagemedia.co",
+        "messages": [
+          {
+            "id": "GM-10",
+            "body_html": null,
+            "body_text": "Hi, we noticed a login to our CMS from an IP in a country we don't operate in (45.155.205.99) at 03:42 UTC Dec 2. The user was 'admin' and it looked like a credential compromise to us. Can you confirm if this is a SEV2 and what the next steps are?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "liam@vantagemedia.co",
+            "sender_name": "Liam Doyle",
+            "created_at": "2026-12-02T09:15:00Z"
+          }
+        ],
+        "tags": [
+          "sev2",
+          "suspicious-login",
+          "vantage-media"
+        ],
+        "assignee_user_id": "U-04",
+        "created_at": "2026-12-02T09:15:00Z",
+        "updated_at": "2026-12-02T09:15:00Z"
+      },
+      {
+        "id": "T-1025",
+        "subject": "Unusual file access pattern on WMS node after ransomware incident",
+        "status": "open",
+        "channel": "email",
+        "customer": {
+          "id": "GC-5",
+          "email": "p.novak@halcyonlogistics.com",
+          "name": "Peter Novak"
+        },
+        "customer_email": "p.novak@halcyonlogistics.com",
+        "messages": [
+          {
+            "id": "GM-11",
+            "body_html": null,
+            "body_text": "Following up on the Nov 25 ransomware incident (INC-2026-0145). We're seeing some unusual file access on hlc-file-01 in the past 48 hours - a few users are accessing directories they normally don't. It's not as severe as the ransomware event but I want to make sure it's being tracked at the right level. Is this SEV2 or SEV3?",
+            "channel": "email",
+            "sender_type": "customer",
+            "sender_email": "p.novak@halcyonlogistics.com",
+            "sender_name": "Peter Novak",
+            "created_at": "2026-12-01T14:00:00Z"
+          }
+        ],
+        "tags": [
+          "sev2",
+          "file-access-anomaly",
+          "halcyon-logistics"
+        ],
+        "assignee_user_id": "U-03",
+        "created_at": "2026-12-01T14:00:00Z",
+        "updated_at": "2026-12-01T14:00:00Z"
+      }
+    ],
+    "customers": [
+      {
+        "id": "GC-1",
+        "email": "sarah.chen@meridianhealth.com",
+        "name": "Sarah Chen"
+      },
+      {
+        "id": "GC-2",
+        "email": "mia.torres@beaconretailgroup.com",
+        "name": "Mia Torres"
+      },
+      {
+        "id": "GC-3",
+        "email": "d.osei@aurorafinancialgroup.com",
+        "name": "David Osei"
+      },
+      {
+        "id": "GC-4",
+        "email": "liam@vantagemedia.co",
+        "name": "Liam Doyle"
+      },
+      {
+        "id": "GC-5",
+        "email": "r.kim@aurorafinholdings.com",
+        "name": "Rachel Kim"
+      }
+    ]
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "0ba3293c5a8afa145f86-0ba3293c5a8afa145f86"
+source = "screened-public-files"
+template = "c4_training_materials_educational.md"
+seed = "0ba3293c5a8afa145f86"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

@@ -82,6 +82,10 @@ python3 -B data-synthesis/workflow/run.py audit \
 
 主输出为 `audit/audit_results.jsonl`、`audit/repaired_tasks/` 和 `audit/audited_trajectories.jsonl`。训练轨迹只取审核通过且达到 `--min-reward` 的结果，默认阈值 1.0。有留出评测时，提供 `--exclude-ids path/to/heldout-ids.txt`，每行一个任务 ID。
 
+## Office30 + MCP30 Benchmark
+
+仓库包含 30 道 Office 文件任务和 30 道 MCP 工具任务，用同一个 OpenCode 推理入口和各题原有的评分器。评测默认单轮输出上限 **32,768 token**。 [任务、运行命令与 Qwen safe-parser 配置](benchmarks/README.md)
+
 ## 项目结构
 
 ```text
@@ -93,6 +97,7 @@ data-synthesis/
   seed-pilot/             原始材料采集和下载工具
   seed-screen/            组包筛查工具
 docs/                      材料说明和 MCP 设计
+benchmarks/                Office30、MCP30、评测入口与 Qwen safe-parser
 examples/                  人工构造的 Office 小样
 scripts/                   组包下载与固定版本模板准备
 ```

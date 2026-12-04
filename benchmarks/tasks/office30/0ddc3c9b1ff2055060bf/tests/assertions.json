@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "hybrid_weights": {"programmatic": 0.7, "rubric": 0.3},
+  "assertions": [
+    {
+      "id": "file_exists",
+      "type": "file_exists",
+      "weight": 3,
+      "description": "Deliverable PCAR_Section2_digital_subform.docx exists and is a valid DOCX.",
+      "path": "PCAR_Section2_digital_subform.docx",
+      "min_bytes": 2000,
+      "valid_format": true
+    },
+    {
+      "id": "sections_in_order",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "description": "The sub-form has the three parts in order: how-to-use/rules block, field map, design notes.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "sections": ["How to use this sub-form", "Field map", "Design notes and source discrepancies"]
+    },
+    {
+      "id": "field_refs",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "All 21 Section 2 field references 2.1-2.21 are present.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["2.1","2.2","2.3","2.4","2.5","2.6","2.7","2.8","2.9","2.10","2.11","2.12","2.13","2.14","2.15","2.16","2.17","2.18","2.19","2.20","2.21"]
+    },
+    {
+      "id": "field_labels",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "All 21 Section 2 field labels from the PCAR are present.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Property address","Landlord","e-Pims","Region","Transaction Type","Sensitivity","Usage","Floor Area","FTE site allocation","Utilisation","Rent p.a.","Incentives","Term","Break Clause","Rent Review","Other Running Costs","Security of Tenure","Cost of exiting","Alienation provisions","Yielding up","Sustainability"]
+    },
+    {
+      "id": "region_options",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The full 14-item Region option list is spelled out.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["East of England","East Midlands","Greater London","National (use for multiple property portfolios)","North East","North West","Northern Ireland","Scotland","South East","South West","TfL Zone 1","Wales","West Midlands","Yorkshire and Humber"]
+    },
+    {
+      "id": "txn_options",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The full 14-item Transaction Type option list is spelled out.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Acquisition: freehold","Acquisition: long leasehold","Agreement for lease","Development","Lease regear","Lease renewal","Licence renewal","New lease","New licence","Non-exercise break clause","Sale and leaseback","Serviced office","Surrender (with and without re-grant)","Tenancy At Will"]
+    },
+    {
+      "id": "metric_multiplier_rent",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The GBP/sq.ft to GBP/m2 conversion multiplier 10.764 is carried through.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "value": 10.764,
+      "near_keywords": ["sq.ft"]
+    },
+    {
+      "id": "metric_multiplier_area",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The sq.ft to sq.m conversion multiplier 0.0929 is carried through.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "value": 0.0929,
+      "near_keywords": ["sq.ft"]
+    },
+    {
+      "id": "metric_units",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Metric standard is stated: sq.m for size, GBP/m2 for price.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["sq.m","GBP/m2"]
+    },
+    {
+      "id": "critical_date_rule",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Critical date is restated as the earlier of the event date or the latest legal notification date.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["earlier of","event date","legal notification"]
+    },
+    {
+      "id": "civil_estate_shortcut",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Civil Estate email shortcut is restated with the NPC inbox address.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Civil Estate","nationalpropertycontrols@cabinetoffice.gov.uk"]
+    },
+    {
+      "id": "epc_top_quartile",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "EPC top-quartile requirement is restated.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["EPC","top quartile"]
+    },
+    {
+      "id": "presumption_new_leases",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The presumption against new office leases is restated/reconciled.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["presumption against new office leases"]
+    },
+    {
+      "id": "sr21_target",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The SR21 5% efficiency target is restated/reconciled.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["SR21","5% efficiency"]
+    },
+    {
+      "id": "plan_for_london_alb",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The Plan for London restriction on ALBs in Central London is restated/reconciled.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Plan for London","Central London"]
+    },
+    {
+      "id": "data_standard",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "description": "Government Property Data Standard alignment is stated.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Government Property Data Standard"]
+    },
+    {
+      "id": "region_single_select",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Region (2.4) is captured as a single-select (select one) field, not a multi-select group.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Region","select one"]
+    },
+    {
+      "id": "txn_single_select",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Transaction Type (2.5) is captured as a single-select (select one) field, not a multi-select group.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Transaction Type","select one"]
+    },
+    {
+      "id": "sustainability_multi_select",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Field 2.21 sustainability factors is captured as select-all-that-apply (multi-select).",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["select all that apply","climate change","biodiversity","embodied carbon","sustainable transport"]
+    },
+    {
+      "id": "binary_yesno_fields",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Security of tenure (2.17) and alienation provisions (2.19) are captured as Yes/No fields.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Security of Tenure","Yes / No","Alienation provisions"]
+    },
+    {
+      "id": "fte_density_correction",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Field 2.9 is reported as FTEs per sq.m (FTEs / sq.m), i.e. the label's standard density metric.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["FTEs / sq.m"]
+    },
+    {
+      "id": "dual_column_decisions",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The sub-form makes explicit current/proposed column decisions (proposed-only and current-only fields).",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Proposed only","Current only"]
+    },
+    {
+      "id": "no_scope_creeper",
+      "type": "doc_not_contains",
+      "weight": 3,
+      "description": "The sub-form is scoped to Section 2 only; it does not reproduce the distinctive content of Sections 1, 3 or 4.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["Occupying Organisation","Property Centre","One Public Estate","Commercial assurance","option appraisal","heads of terms"]
+    },
+    {
+      "id": "no_inverted_2_9",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "The sub-form does not carry forward the PCAR v1.6 inverted 2.9 arithmetic (sq.m divided by FTEs) as the operative instruction.",
+      "file": "PCAR_Section2_digital_subform.docx",
+      "patterns": ["divided by the number of FTEs"],
+      "regex": false
+    }
+  ]
+}

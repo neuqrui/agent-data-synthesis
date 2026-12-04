@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:43:25.365797Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "slack",
+      "google_sheets",
+      "jira",
+      "asana",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {
+      "list_tasks": [
+        {
+          "id": "asana_0876b9e1a6cc4147a7b624fd8ee2a3c6",
+          "action_key": "list_tasks",
+          "params": {
+            "workspace": "Atlas PM",
+            "project": "Q3 Procurement Scorecard"
+          },
+          "created_at": "2026-07-12T09:00:00Z"
+        }
+      ],
+      "get_task": [
+        {
+          "id": "asana_8b0927ae4ad549dc9fcff7f85e52e2e0",
+          "action_key": "get_task",
+          "params": {
+            "task_id": "task_001"
+          },
+          "created_at": "2026-07-12T09:05:00Z"
+        }
+      ]
+    }
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "id": "ATL-101",
+        "key": "ATL-101",
+        "project_id": "ATL",
+        "summary": "QA: Verify EN10204 Type 3.1 certs for Q3 steel batch",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "sarah.chen@atlaspm.com",
+        "created_at": "2026-07-01T09:00:00Z"
+      },
+      {
+        "id": "ATL-102",
+        "key": "ATL-102",
+        "project_id": "ATL",
+        "summary": "Balanced Scorecard: Score ST3 Supply Chain CSF for Project Titan",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "mike.rossi@atlaspm.com",
+        "created_at": "2026-07-05T14:00:00Z"
+      },
+      {
+        "id": "PROC-201",
+        "key": "PROC-201",
+        "project_id": "PROC",
+        "summary": "Publish procurement-specific balanced scorecard with tender docs (PPN 09/16)",
+        "status": "In Review",
+        "priority": "High",
+        "assignee": "sarah.chen@atlaspm.com",
+        "created_at": "2026-06-20T10:00:00Z"
+      },
+      {
+        "id": "PROC-202",
+        "key": "PROC-202",
+        "project_id": "PROC",
+        "summary": "CDN confirmation: UK-produced steel for Project Apex (>500 tonnes)",
+        "status": "To Do",
+        "priority": "Highest",
+        "assignee": "david.okafor@atlaspm.com",
+        "created_at": "2026-07-10T08:00:00Z"
+      },
+      {
+        "id": "PROC-203",
+        "key": "PROC-203",
+        "project_id": "PROC",
+        "summary": "Distractor: Legacy Reg 42 spec update (superseded by Procurement Act 2023)",
+        "status": "Done",
+        "priority": "Low",
+        "assignee": "mike.rossi@atlaspm.com",
+        "created_at": "2025-11-15T11:00:00Z"
+      }
+    ],
+    "projects": [
+      {
+        "id": "ATL",
+        "key": "ATL",
+        "name": "Atlas Manufacturing QA",
+        "description": "Precision manufacturing quality assurance"
+      },
+      {
+        "id": "PROC",
+        "key": "PROC",
+        "name": "Procurement Compliance",
+        "description": "PPN 022 steel and balanced scorecard tracking"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "th1",
+        "from_": "ppn022@dbt.gov.uk",
+        "from_name": "DBT Procurement",
+        "to": [
+          "sarah.chen@atlaspm.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PPN 022 Update: Steel Transparency Effective 1 Oct 2026",
+        "body_plain": "In-scope organisations must confirm UK-produced steel via CDN for projects >=10m GBP or >500 tonnes. National security exemption per Schedule 2 para 25.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl_proc",
+          "lbl_comp"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1752000000,
+        "internal_date": 1752000000000000,
+        "size_estimate": 1000
+      },
+      {
+        "id": "gm2",
+        "thread_id": "th2",
+        "from_": "scorecard@cabinet-office.gov.uk",
+        "from_name": "Cabinet Office",
+        "to": [
+          "mike.rossi@atlaspm.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Balanced Scorecard PPN 09/16: Publication Deadline",
+        "body_plain": "All procurements over 10m GBP must publish procurement-specific balanced scorecard with tender documentation. Seven strategic themes per Annex B.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl_proc"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1751900000,
+        "internal_date": 1751900000000000,
+        "size_estimate": 1000
+      },
+      {
+        "id": "gm3",
+        "thread_id": "th3",
+        "from_": "vendor@steelcorp-distractor.com",
+        "from_name": "SteelCorp Ltd",
+        "to": [
+          "david.okafor@atlaspm.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: Q3 Steel Supply - Updated Pricing",
+        "body_plain": "Distractor: Non-approved vendor. Do not process.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl_inbox"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1752100000,
+        "internal_date": 1752100000000000,
+        "size_estimate": 1000
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl_inbox",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_proc",
+        "name": "PROCUREMENT",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_comp",
+        "name": "COMPLIANCE",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_esc_distractor",
+        "name": "compliance-escalation",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#FFCDD2",
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss_scorecard",
+        "title": "Balanced Scorecard Assessment - Annex C",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Strategic Theme",
+          "CSF",
+          "Relevance (0-3)",
+          "Reputational Risk (0-3)",
+          "Scope (0-3)",
+          "Market Capability (0-3)",
+          "Total",
+          "Notes"
+        ]
+      },
+      {
+        "id": "ss_steel",
+        "title": "PPN 022 Steel Actuals Data Template",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Department/Agency",
+          "Project",
+          "Steel Product",
+          "Country of Origin",
+          "Is UK Origin",
+          "Tonnage (t)",
+          "Value (GBP)",
+          "EN10204 Cert Ref"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws_scorecard",
+        "spreadsheet_id": "ss_scorecard",
+        "title": "Assessment",
+        "headers": [
+          "Strategic Theme",
+          "CSF",
+          "Relevance (0-3)",
+          "Reputational Risk (0-3)",
+          "Scope (0-3)",
+          "Market Capability (0-3)",
+          "Total",
+          "Notes"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "ws_steel",
+        "spreadsheet_id": "ss_steel",
+        "title": "Actuals FY2026",
+        "headers": [
+          "Department/Agency",
+          "Project",
+          "Steel Product",
+          "Country of Origin",
+          "Is UK Origin",
+          "Tonnage (t)",
+          "Value (GBP)",
+          "EN10204 Cert Ref"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "a52b6c9078cc4a7db671e083ecc378a0",
+        "spreadsheet_id": "ss_scorecard",
+        "worksheet_id": "ws_scorecard",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "f68ddf4e14eb4b2f87726d3d869099cd",
+        "spreadsheet_id": "ss_scorecard",
+        "worksheet_id": "ws_scorecard",
+        "row_id": 2,
+        "cells": {},
+        "background_color": "#E8F5E9",
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "2903bdbc950941fd8f9365afb2864120",
+        "spreadsheet_id": "ss_scorecard",
+        "worksheet_id": "ws_scorecard",
+        "row_id": 3,
+        "cells": {},
+        "background_color": "#FFF9C4",
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "9b9655d60cbd4bdfa05b47e28bc1cbf2",
+        "spreadsheet_id": "ss_steel",
+        "worksheet_id": "ws_steel",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "e054209e526a4d58b3ab0c8e9778c99a",
+        "spreadsheet_id": "ss_steel",
+        "worksheet_id": "ws_steel",
+        "row_id": 2,
+        "cells": {},
+        "background_color": "#E3F2FD",
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "c_proc",
+        "name": "procurement-compliance",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PPN 022 and Balanced Scorecard",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u_sarah",
+          "u_mike",
+          "u_david",
+          "u_elena"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c_qa",
+        "name": "qa-alerts",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "EN10204 cert verification",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u_sarah",
+          "u_elena"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c_gen",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": null,
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u_sarah",
+          "u_mike",
+          "u_david",
+          "u_elena"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "1752100000.000100",
+        "channel_id": "c_proc",
+        "user_id": "u_mike",
+        "text": "Reminder: PPN 022 transparency measure effective 1 Oct 2026. Projects >=10m GBP or >500t need CDN confirmation of UK-produced steel.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m2",
+        "ts": "1752100200.000200",
+        "channel_id": "c_proc",
+        "user_id": "u_elena",
+        "text": "Project Apex is 720.5t - over the 500t threshold. David, confirm CDN entry by EOW?",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m3",
+        "ts": "1752100400.000300",
+        "channel_id": "c_qa",
+        "user_id": "u_sarah",
+        "text": "EN10204 Type 3.1 cert batch #2026-0042 verified. Origin: UK (Scunthorpe). No exceptions.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m4",
+        "ts": "1752100600.000400",
+        "channel_id": "c_gen",
+        "user_id": "u_david",
+        "text": "Distractor: Old Reg 42 spec template in shared drive - IGNORE, superseded by Procurement Act 2023.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m_distractor_gen",
+        "ts": "1752200000.000500",
+        "channel_id": "c_gen",
+        "user_id": "u_mike",
+        "text": "FYI: Q3 steel delivery schedule updated. All Project Apex deliveries confirmed on track. No action needed from anyone.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u_sarah",
+        "username": null,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@atlaspm.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "QA Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u_mike",
+        "username": null,
+        "name": "Mike Rossi",
+        "email": "mike.rossi@atlaspm.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Procurement Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u_david",
+        "username": null,
+        "name": "David Okafor",
+        "email": "david.okafor@atlaspm.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Operations Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u_elena",
+        "username": null,
+        "name": "Elena Vasquez",
+        "email": "elena.vasquez@atlaspm.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Compliance Officer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

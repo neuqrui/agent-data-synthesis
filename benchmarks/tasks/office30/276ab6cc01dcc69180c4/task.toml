@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "276ab6cc01dcc69180c4-276ab6cc01dcc69180c4"
+source = "screened-public-files"
+template = "j5_gis_query_technical_docs.md"
+seed = "276ab6cc01dcc69180c4"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

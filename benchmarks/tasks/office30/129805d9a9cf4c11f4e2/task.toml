@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "129805d9a9cf4c11f4e2-129805d9a9cf4c11f4e2"
+source = "screened-public-files"
+template = "d4_program_evaluation_plans.md"
+seed = "129805d9a9cf4c11f4e2"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

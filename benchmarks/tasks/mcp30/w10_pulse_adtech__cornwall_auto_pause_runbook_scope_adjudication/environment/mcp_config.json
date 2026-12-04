@@ -1,0 +1,34 @@
+{
+  "servers": {
+    "saas": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/opt/mcp_adapters/automationbench_mcp.py",
+        "--state",
+        "/var/run/mcp_state/world_state.json",
+        "--apps",
+        "google_ads,mailchimp,airtable,slack,gmail,bamboohr",
+        "--mode",
+        "api_fetch",
+        "--server-name",
+        "saas",
+        "--schema-out",
+        "/var/run/mcp_state/mcp_tools_schema_saas.json"
+      ]
+    },
+    "wiki_kb": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/opt/mcp_adapters/wiki_kb_mcp.py",
+        "--kb-dir",
+        "/var/run/mcp_state/wiki_kb",
+        "--server-name",
+        "wiki_kb",
+        "--schema-out",
+        "/var/run/mcp_state/mcp_tools_schema_wiki_kb.json"
+      ]
+    }
+  }
+}

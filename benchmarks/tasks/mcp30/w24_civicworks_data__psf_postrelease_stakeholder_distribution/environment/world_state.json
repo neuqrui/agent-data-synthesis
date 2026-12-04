@@ -1,0 +1,1056 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:56:13.315036Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "google_drive",
+      "google_sheets",
+      "gmail",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [
+      {
+        "id": "fld_psf",
+        "name": "PSF Bulletins 2026",
+        "created_at": "2026-01-05T09:00:00Z",
+        "modified_at": "2026-11-20T14:30:00Z",
+        "parent_id": null,
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "fld_pesa",
+        "name": "PESA 2014 Archive",
+        "created_at": "2024-03-12T10:00:00Z",
+        "modified_at": "2024-03-12T10:00:00Z",
+        "parent_id": null,
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "fld_bs",
+        "name": "Balance Sheet Tables",
+        "created_at": "2026-06-01T08:00:00Z",
+        "modified_at": "2026-11-18T16:00:00Z",
+        "parent_id": null,
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "fld_draft",
+        "name": "DRAFT_DO_NOT_CITE",
+        "created_at": "2026-11-01T12:00:00Z",
+        "modified_at": "2026-11-19T09:00:00Z",
+        "parent_id": null,
+        "starred": false,
+        "trashed": false
+      }
+    ],
+    "files": [
+      {
+        "id": "f_psf_oct",
+        "name": "PSF_Bulletin_October_2026_HMT.pdf",
+        "folder_id": "fld_psf",
+        "mime_type": "application/pdf",
+        "size": 1182343,
+        "created_at": "2026-11-20T09:00:00Z",
+        "modified_at": "2026-11-20T09:00:00Z",
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "f_psa_xlsx",
+        "name": "Public_Sector_Finances_Summary_Tables_Appendix_A_.xlsx",
+        "folder_id": "fld_psf",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 1673141,
+        "created_at": "2026-11-20T09:05:00Z",
+        "modified_at": "2026-11-20T09:05:00Z",
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "f_bs_xlsx",
+        "name": "Public_sector_balance_sheet_tables_Appendix_N_.xlsx",
+        "folder_id": "fld_bs",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 364938,
+        "created_at": "2026-11-18T16:00:00Z",
+        "modified_at": "2026-11-18T16:00:00Z",
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "f_pesa_pdf",
+        "name": "PESA_2014_-_print.pdf",
+        "folder_id": "fld_pesa",
+        "mime_type": "application/pdf",
+        "size": 1240303,
+        "created_at": "2024-03-12T10:00:00Z",
+        "modified_at": "2024-03-12T10:00:00Z",
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "f_rev_xlsx",
+        "name": "Public_sector_finance_summary_tables_Appendix_M_.xlsx",
+        "folder_id": "fld_psf",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 232845,
+        "created_at": "2026-11-20T09:10:00Z",
+        "modified_at": "2026-11-20T09:10:00Z",
+        "starred": false,
+        "trashed": false
+      },
+      {
+        "id": "f_draft_psn",
+        "name": "PSND_forecast_draft_v3_DO_NOT_PUBLISH.xlsx",
+        "folder_id": "fld_draft",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 89200,
+        "created_at": "2026-11-19T09:00:00Z",
+        "modified_at": "2026-11-19T09:00:00Z",
+        "starred": false,
+        "trashed": false
+      }
+    ]
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "th1",
+        "from_": "j.okafor@civicworks.gov.uk",
+        "from_name": "James Okafor",
+        "to": [
+          "h.marsh@civicworks.gov.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PSF Oct 2026 – Final QA Sign-off Request",
+        "body_plain": "Helena,\n\nPSF October 2026 bulletin is ready. Key figures: PSNB £17.0bn (+£0.8bn YoY), PSND £3,058.3bn (95.8% GDP), CG debt interest £11.2bn. Appendix M Table 6 shows +£0.3bn revision to CG expenditure. All within materiality thresholds. Requesting sign-off by 10:00 for 09:30 publication.\n\nJames",
+        "body_html": null,
+        "snippet": "PSF October 2026 bulletin is ready. Key figures: PSNB £17.0bn...",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [
+          "att1"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1763625600,
+        "internal_date": 1763625600000000,
+        "size_estimate": 45000
+      },
+      {
+        "id": "gm2",
+        "thread_id": "th1",
+        "from_": "h.marsh@civicworks.gov.uk",
+        "from_name": "Dr. Helena Marsh",
+        "to": [
+          "j.okafor@civicworks.gov.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": "gm1",
+        "in_reply_to": "gm1",
+        "subject": "Re: PSF Oct 2026 – Final QA Sign-off Request",
+        "body_plain": "James,\n\nApproved. The £0.3bn revision is within the £0.5bn threshold per SOP-PSF-2026-01 §4.2. Proceed with publication. Flag the PSNDexBoE reconciliation note for the next Appendix N update.\n\nHM",
+        "body_html": null,
+        "snippet": "Approved. The £0.3bn revision is within the £0.5bn threshold...",
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1763629200,
+        "internal_date": 1763629200000000,
+        "size_estimate": 22000
+      },
+      {
+        "id": "gm3",
+        "thread_id": "th2",
+        "from_": "p.nair@civicworks.gov.uk",
+        "from_name": "Priya Nair",
+        "to": [
+          "h.marsh@civicworks.gov.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PESA Ch4 Table 4.1 – TME Aggregates 1972-2015",
+        "body_plain": "Helena,\n\nCompleted the long-run TME aggregation from PESA 2014 Chapter 4. Table 4.1 covers 1972-73 to 2015-16: current expenditure, depreciation, net investment, TME nominal/real/%GDP. Table 4.2 has COFOG function breakdown 1990-91 to 2013-14 (cash & accruals). Ready for the wiki KB upload.\n\nPriya",
+        "body_html": null,
+        "snippet": "Completed the long-run TME aggregation from PESA 2014 Chapter 4...",
+        "label_ids": [
+          "lbl2"
+        ],
+        "attachment_ids": [
+          "att2"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1763539200,
+        "internal_date": 1763539200000000,
+        "size_estimate": 38000
+      },
+      {
+        "id": "gm4",
+        "thread_id": "th3",
+        "from_": "civicworks-bot@civicworks.gov.uk",
+        "from_name": "CivicWorksBot",
+        "to": [
+          "h.marsh@civicworks.gov.uk",
+          "j.okafor@civicworks.gov.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "⚠️ Revision Alert: PSNDex +£1.2bn (above £1.0bn threshold)",
+        "body_plain": "Automated alert: The October 2026 PSNDex figure shows a +£1.2bn revision vs the September bulletin. This EXCEEDS the £1.0bn materiality threshold in SOP-PSF-2026-01 §4.3. Chief Statistician review required before publication. See Appendix M Table 5.",
+        "body_html": null,
+        "snippet": "Automated alert: The October 2026 PSNDex figure shows a +£1.2bn...",
+        "label_ids": [
+          "lbl3"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1763632800,
+        "internal_date": 1763632800000000,
+        "size_estimate": 15000
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl1",
+        "name": "PSF_Releases",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 12,
+        "messages_unread": 2
+      },
+      {
+        "id": "lbl2",
+        "name": "PESA_Archive",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 5,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl3",
+        "name": "Revisions_Alerts",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr1",
+        "message_id": "gm5"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att1",
+        "message_id": "gm1",
+        "filename": "PSF_Bulletin_October_2026_HMT.pdf",
+        "mime_type": "application/pdf",
+        "size": 1182343,
+        "data": null
+      },
+      {
+        "id": "att2",
+        "message_id": "gm3",
+        "filename": "PESA_2014_CM_Chapter_4_Tables.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 38027,
+        "data": null
+      },
+      {
+        "id": "att_psf_oct",
+        "message_id": "gm1",
+        "filename": "PSF_Bulletin_October_2026_HMT.pdf",
+        "mime_type": "application/pdf",
+        "size": 1182343,
+        "data": null
+      },
+      {
+        "id": "att_psa_xlsx",
+        "message_id": "gm1",
+        "filename": "Public_Sector_Finances_Summary_Tables_Appendix_A_.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 1673141,
+        "data": null
+      },
+      {
+        "id": "att_bs_xlsx",
+        "message_id": "gm1",
+        "filename": "Public_sector_balance_sheet_tables_Appendix_N_.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 364938,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th1",
+        "message_ids": [
+          "gm1",
+          "gm2"
+        ]
+      },
+      {
+        "id": "th2",
+        "message_ids": [
+          "gm3"
+        ]
+      },
+      {
+        "id": "th3",
+        "message_ids": [
+          "gm4"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss_psa1",
+        "title": "PSA1_Public_Sector_Summary_2026",
+        "drive": "fld_psf",
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Month",
+          "PSNB_bn",
+          "PSND_bn",
+          "PSND_pct_GDP",
+          "CG_Borrowing_bn",
+          "Current_Budget_Deficit_bn"
+        ]
+      },
+      {
+        "id": "ss_bs",
+        "title": "Appendix_N_Balance_Sheet_Reconciliation",
+        "drive": "fld_bs",
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Measure",
+          "Value_bn",
+          "Basis",
+          "Notes"
+        ]
+      },
+      {
+        "id": "ss_pesa",
+        "title": "PESA_Ch4_Expenditure_Aggregates",
+        "drive": "fld_pesa",
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Year",
+          "Current_Exp_bn",
+          "Depreciation_bn",
+          "Net_Investment_bn",
+          "TME_bn",
+          "TME_pct_GDP"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws_psa1",
+        "spreadsheet_id": "ss_psa1",
+        "title": "PSA1_Monthly",
+        "headers": [
+          "Month",
+          "PSNB_bn",
+          "PSND_bn",
+          "PSND_pct_GDP",
+          "CG_Borrowing_bn",
+          "Current_Budget_Deficit_bn"
+        ],
+        "overwrite": true,
+        "copy_to": null
+      },
+      {
+        "id": "ws_bs",
+        "spreadsheet_id": "ss_bs",
+        "title": "Reconciliation_Chain",
+        "headers": [
+          "Measure",
+          "Value_bn",
+          "Basis",
+          "Notes"
+        ],
+        "overwrite": true,
+        "copy_to": null
+      },
+      {
+        "id": "ws_pesa",
+        "spreadsheet_id": "ss_pesa",
+        "title": "Ch4_Aggregates",
+        "headers": [
+          "Year",
+          "Current_Exp_bn",
+          "Depreciation_bn",
+          "Net_Investment_bn",
+          "TME_bn",
+          "TME_pct_GDP"
+        ],
+        "overwrite": true,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "spreadsheet_id": "ss_psa1",
+        "worksheet_id": "ws_psa1",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r2",
+        "spreadsheet_id": "ss_psa1",
+        "worksheet_id": "ws_psa1",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r3",
+        "spreadsheet_id": "ss_psa1",
+        "worksheet_id": "ws_psa1",
+        "row_id": 3,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r4",
+        "spreadsheet_id": "ss_bs",
+        "worksheet_id": "ws_bs",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r5",
+        "spreadsheet_id": "ss_bs",
+        "worksheet_id": "ws_bs",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r6",
+        "spreadsheet_id": "ss_pesa",
+        "worksheet_id": "ws_pesa",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r7",
+        "spreadsheet_id": "ss_pesa",
+        "worksheet_id": "ws_pesa",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "c1",
+        "name": "psf-releases",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Monthly PSF bulletin coordination",
+        "purpose": "PSF data release workflow",
+        "creator_id": "u1",
+        "created": "2026-01-10T09:00:00Z",
+        "member_ids": [
+          "u1",
+          "u2",
+          "u4"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c2",
+        "name": "pesa-analysis",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PESA expenditure classification & COFOG mapping",
+        "purpose": "PESA 2014 ongoing analysis",
+        "creator_id": "u3",
+        "created": "2026-02-01T10:00:00Z",
+        "member_ids": [
+          "u1",
+          "u3"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c3",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": null,
+        "purpose": null,
+        "creator_id": "u1",
+        "created": "2026-01-05T08:00:00Z",
+        "member_ids": [
+          "u1",
+          "u2",
+          "u3",
+          "u4"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "1763625600.000100",
+        "channel_id": "c1",
+        "user_id": "u2",
+        "text": "PSF Oct 2026 bulletin ready for QA. PSNB £17.0bn, PSND £3,058.3bn (95.8% GDP). CG debt interest £11.2bn. Please review Appendix M revision tables before sign-off.",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "u1"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-11-20T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m2",
+        "ts": "1763629200.000200",
+        "channel_id": "c1",
+        "user_id": "u1",
+        "text": "Approved. Note: revision to CG expenditure in Table 6 is +£0.3bn vs Sept bulletin. Within the £0.5bn materiality threshold per SOP-PSF-2026-01. Publishing at 09:30.",
+        "thread_ts": "1763625600.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "white_check_mark",
+            "user_ids": [
+              "u2"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-11-20T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m3",
+        "ts": "1763539200.000300",
+        "channel_id": "c2",
+        "user_id": "u3",
+        "text": "Finished COFOG function mapping for PESA Ch5 Table 5.1. General public services = £142.7bn, Defence = £68.3bn, Health = £198.4bn (2013-14). Cross-checked against accruals basis in Table 4.2.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-19T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m4",
+        "ts": "1763542800.000400",
+        "channel_id": "c2",
+        "user_id": "u1",
+        "text": "Good. Remember the ESA 2010 consolidation rules apply to all balance sheet measures. GGGD → PSNDexBoE → PSNDex → PSNW chain must reconcile to <£0.1bn tolerance.",
+        "thread_ts": "1763539200.000300",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "u3"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-11-19T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m5",
+        "ts": "1763632800.000500",
+        "channel_id": "c3",
+        "user_id": "u4",
+        "text": "📊 Automated: PSF Oct 2026 bulletin published. Next release: 22 Dec 2026. Dataset codes: PSA1-PSA10, Appendix M Tables 4-7, Appendix N.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "CivicWorksBot",
+        "bot_icon": ":chart:",
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-20T11:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m6",
+        "ts": "1762000000.000600",
+        "channel_id": "c1",
+        "user_id": "u2",
+        "text": "FYI for the archive: Per old SOP-PSF-2024-07 section 6, our pre-2026 distribution list was: HMT Officials, Treasury Select Committee, Parliamentary Public Accounts Committee, and General Public. This was superseded in Jan 2026 — check the current RUNBOOK for the updated protocol.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2025-11-01T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u1",
+        "username": "hmarsh",
+        "name": "Dr. Helena Marsh",
+        "email": "h.marsh@civicworks.gov.uk",
+        "first_name": "Helena",
+        "last_name": "Marsh",
+        "title": "Chief Statistician",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "u2",
+        "username": "jokafor",
+        "name": "James Okafor",
+        "email": "j.okafor@civicworks.gov.uk",
+        "first_name": "James",
+        "last_name": "Okafor",
+        "title": "PSF Data Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "u3",
+        "username": "pnair",
+        "name": "Priya Nair",
+        "email": "p.nair@civicworks.gov.uk",
+        "first_name": "Priya",
+        "last_name": "Nair",
+        "title": "PESA Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "u4",
+        "username": null,
+        "name": "CivicWorksBot",
+        "email": null,
+        "first_name": null,
+        "last_name": null,
+        "title": null,
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

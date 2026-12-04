@@ -1,0 +1,1066 @@
+[ {
+  "id" : 649135529,
+  "name" : "the_geom",
+  "dataTypeName" : "multipolygon",
+  "fieldName" : "the_geom",
+  "position" : 1,
+  "renderTypeName" : "multipolygon",
+  "tableColumnId" : 173001075,
+  "format" : { }
+}, {
+  "id" : 649135530,
+  "name" : "OBJECTID",
+  "dataTypeName" : "number",
+  "fieldName" : "objectid",
+  "position" : 2,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001076,
+  "cachedContents" : {
+    "non_null" : "4201",
+    "largest" : "4238",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2591",
+      "count" : "1"
+    }, {
+      "item" : "2747",
+      "count" : "1"
+    }, {
+      "item" : "2482",
+      "count" : "1"
+    }, {
+      "item" : "1360",
+      "count" : "1"
+    }, {
+      "item" : "2742",
+      "count" : "1"
+    }, {
+      "item" : "4042",
+      "count" : "1"
+    }, {
+      "item" : "1893",
+      "count" : "1"
+    }, {
+      "item" : "3633",
+      "count" : "1"
+    }, {
+      "item" : "3635",
+      "count" : "1"
+    }, {
+      "item" : "37",
+      "count" : "1"
+    }, {
+      "item" : "3446",
+      "count" : "1"
+    }, {
+      "item" : "2087",
+      "count" : "1"
+    }, {
+      "item" : "1665",
+      "count" : "1"
+    }, {
+      "item" : "3849",
+      "count" : "1"
+    }, {
+      "item" : "2504",
+      "count" : "1"
+    }, {
+      "item" : "1515",
+      "count" : "1"
+    }, {
+      "item" : "3714",
+      "count" : "1"
+    }, {
+      "item" : "2461",
+      "count" : "1"
+    }, {
+      "item" : "3755",
+      "count" : "1"
+    }, {
+      "item" : "204",
+      "count" : "1"
+    } ],
+    "smallest" : "1",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135531,
+  "name" : "Real Estate File Number",
+  "dataTypeName" : "text",
+  "fieldName" : "refilenum",
+  "position" : 3,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001077,
+  "cachedContents" : {
+    "non_null" : "3832",
+    "largest" : "R271",
+    "null" : "369",
+    "top" : [ {
+      "item" : "0",
+      "count" : "1387"
+    }, {
+      "item" : "3628.43",
+      "count" : "115"
+    }, {
+      "item" : "3150.13",
+      "count" : "39"
+    }, {
+      "item" : "4801.01",
+      "count" : "37"
+    }, {
+      "item" : "650219.70",
+      "count" : "26"
+    }, {
+      "item" : "4623.01",
+      "count" : "26"
+    }, {
+      "item" : "691226.24 (1-14)",
+      "count" : "26"
+    }, {
+      "item" : "3688.01",
+      "count" : "23"
+    }, {
+      "item" : "3395.06",
+      "count" : "21"
+    }, {
+      "item" : "691226.24; 1398.00",
+      "count" : "13"
+    }, {
+      "item" : "2772.04",
+      "count" : "12"
+    }, {
+      "item" : "3891.04",
+      "count" : "10"
+    }, {
+      "item" : "2772.01E",
+      "count" : "9"
+    }, {
+      "item" : "3688.41",
+      "count" : "9"
+    }, {
+      "item" : "1171, 1173, 1174, 1176, 1177, 1181, 1182",
+      "count" : "9"
+    }, {
+      "item" : "3121",
+      "count" : "8"
+    }, {
+      "item" : "691226.24(15,16,17); 691226.00",
+      "count" : "8"
+    }, {
+      "item" : "3972",
+      "count" : "8"
+    }, {
+      "item" : "3688.32",
+      "count" : "7"
+    }, {
+      "item" : "2718",
+      "count" : "7"
+    } ],
+    "smallest" : "0",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135532,
+  "name" : "GIS Category",
+  "dataTypeName" : "number",
+  "fieldName" : "giscategory",
+  "position" : 4,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001078,
+  "cachedContents" : {
+    "non_null" : "4137",
+    "largest" : "8",
+    "null" : "64",
+    "top" : [ {
+      "item" : "3",
+      "count" : "2051"
+    }, {
+      "item" : "5",
+      "count" : "959"
+    }, {
+      "item" : "1",
+      "count" : "307"
+    }, {
+      "item" : "4",
+      "count" : "258"
+    }, {
+      "item" : "2",
+      "count" : "251"
+    }, {
+      "item" : "7",
+      "count" : "173"
+    }, {
+      "item" : "8",
+      "count" : "74"
+    }, {
+      "item" : "6",
+      "count" : "63"
+    }, {
+      "item" : "0",
+      "count" : "1"
+    } ],
+    "smallest" : "0",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135533,
+  "name" : "Land Use",
+  "dataTypeName" : "text",
+  "fieldName" : "landuse",
+  "position" : 5,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001079,
+  "cachedContents" : {
+    "non_null" : "4050",
+    "largest" : "Water Utility Facility",
+    "null" : "151",
+    "top" : [ {
+      "item" : "Natural Area",
+      "count" : "1105"
+    }, {
+      "item" : "Drainage",
+      "count" : "935"
+    }, {
+      "item" : "Corridor",
+      "count" : "338"
+    }, {
+      "item" : "Active Use",
+      "count" : "179"
+    }, {
+      "item" : "Water Quality Protection Land",
+      "count" : "174"
+    }, {
+      "item" : "Special Use",
+      "count" : "161"
+    }, {
+      "item" : "Mixed",
+      "count" : "157"
+    }, {
+      "item" : "Public Safety",
+      "count" : "139"
+    }, {
+      "item" : "Aviation",
+      "count" : "134"
+    }, {
+      "item" : "Residential",
+      "count" : "110"
+    }, {
+      "item" : "Balcones Canyonland Preserve",
+      "count" : "93"
+    }, {
+      "item" : "Civic Building(s)",
+      "count" : "87"
+    }, {
+      "item" : "Other Transportation",
+      "count" : "63"
+    }, {
+      "item" : "Passive Use",
+      "count" : "60"
+    }, {
+      "item" : "Other",
+      "count" : "51"
+    }, {
+      "item" : "Right-Of-Way Remnant",
+      "count" : "48"
+    }, {
+      "item" : "Austin Nature Preserve System",
+      "count" : "47"
+    }, {
+      "item" : "Mixed Use",
+      "count" : "30"
+    }, {
+      "item" : "Utility",
+      "count" : "27"
+    }, {
+      "item" : "Commercial",
+      "count" : "26"
+    } ],
+    "smallest" : "Active Use",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135534,
+  "name" : "Address",
+  "dataTypeName" : "text",
+  "fieldName" : "address",
+  "position" : 6,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001080,
+  "cachedContents" : {
+    "non_null" : "4199",
+    "largest" : "W State Hwy 71",
+    "null" : "2",
+    "top" : [ {
+      "item" : "700 E Live Oak St.",
+      "count" : "23"
+    }, {
+      "item" : "7308 N FM 973 Rd.",
+      "count" : "20"
+    }, {
+      "item" : "4301 Rosedale Ave.",
+      "count" : "20"
+    }, {
+      "item" : "201 W 30th St.",
+      "count" : "18"
+    }, {
+      "item" : "8001 Decker Ln.",
+      "count" : "13"
+    }, {
+      "item" : "1317 W 10th St.",
+      "count" : "13"
+    }, {
+      "item" : "5609 Stuart Cir.",
+      "count" : "12"
+    }, {
+      "item" : "1911 Jesse E Segovia St.",
+      "count" : "11"
+    }, {
+      "item" : "2000 Jesse E Segovia St.",
+      "count" : "11"
+    }, {
+      "item" : "1400 Barbara Jordon Blvd",
+      "count" : "11"
+    }, {
+      "item" : "2101 Jesse E Segovia St.",
+      "count" : "10"
+    }, {
+      "item" : "5101 Wasson Rd.",
+      "count" : "9"
+    }, {
+      "item" : "2611 Park Bend Rd.",
+      "count" : "9"
+    }, {
+      "item" : "2000 Pershing Dr.",
+      "count" : "7"
+    }, {
+      "item" : "6001 Loyola Ln.",
+      "count" : "7"
+    }, {
+      "item" : "4800 Shaw Ln",
+      "count" : "7"
+    }, {
+      "item" : "400 Grove Blvd.",
+      "count" : "7"
+    }, {
+      "item" : "1009 Edgecliff Ter.",
+      "count" : "7"
+    }, {
+      "item" : "812 Springdale Rd",
+      "count" : "7"
+    }, {
+      "item" : "8503 Decker Ln.",
+      "count" : "6"
+    } ],
+    "smallest" : "0 E SLAUGHTER LN",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135535,
+  "name" : "Primary Steward",
+  "dataTypeName" : "text",
+  "fieldName" : "primarysteward",
+  "position" : 7,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001081,
+  "cachedContents" : {
+    "non_null" : "4201",
+    "largest" : "Urban Renewal Agency",
+    "null" : "0",
+    "top" : [ {
+      "item" : "Austin Parks and Recreation",
+      "count" : "2088"
+    }, {
+      "item" : "Austin Watershed Protection",
+      "count" : "944"
+    }, {
+      "item" : "Austin Water",
+      "count" : "319"
+    }, {
+      "item" : "Austin Aviation",
+      "count" : "134"
+    }, {
+      "item" : "Austin Transportation and Public Works",
+      "count" : "120"
+    }, {
+      "item" : "Austin Housing Finance Corporation",
+      "count" : "100"
+    }, {
+      "item" : "Austin Energy",
+      "count" : "96"
+    }, {
+      "item" : "Austin Fire Department",
+      "count" : "58"
+    }, {
+      "item" : "Austin Financial Services - Real Estate",
+      "count" : "54"
+    }, {
+      "item" : "Austin Economic Development",
+      "count" : "53"
+    }, {
+      "item" : "Austin Convention Center",
+      "count" : "52"
+    }, {
+      "item" : "Austin Police Department",
+      "count" : "52"
+    }, {
+      "item" : "Austin Public Library",
+      "count" : "33"
+    }, {
+      "item" : "Austin Facilities Management",
+      "count" : "21"
+    }, {
+      "item" : "Austin Public Health",
+      "count" : "20"
+    }, {
+      "item" : "Austin Resource Recovery",
+      "count" : "12"
+    }, {
+      "item" : "Austin Financial Services",
+      "count" : "12"
+    }, {
+      "item" : "Austin Homeless Strategies and Operations",
+      "count" : "10"
+    }, {
+      "item" : "Urban Renewal Agency",
+      "count" : "9"
+    }, {
+      "item" : "Austin Emergency Medical Services (EMS)",
+      "count" : "5"
+    } ],
+    "smallest" : "Austin Aviation",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135536,
+  "name" : "Secondary Steward",
+  "dataTypeName" : "text",
+  "fieldName" : "secondarysteward",
+  "position" : 8,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001082,
+  "cachedContents" : {
+    "non_null" : "4195",
+    "largest" : "Urban Renewal Agency",
+    "null" : "6",
+    "top" : [ {
+      "item" : "Austin Parks and Recreation",
+      "count" : "2025"
+    }, {
+      "item" : "Austin Watershed Protection",
+      "count" : "947"
+    }, {
+      "item" : "Austin Water - Wildland Conservation",
+      "count" : "182"
+    }, {
+      "item" : "Austin Water - Wildland Conservation BCP",
+      "count" : "141"
+    }, {
+      "item" : "Austin Aviation",
+      "count" : "135"
+    }, {
+      "item" : "Austin Transportation and Public Works",
+      "count" : "119"
+    }, {
+      "item" : "Austin Housing Finance Corporation",
+      "count" : "95"
+    }, {
+      "item" : "Austin Energy",
+      "count" : "91"
+    }, {
+      "item" : "Austin Fire Department",
+      "count" : "55"
+    }, {
+      "item" : "Austin Financial Services - Real Estate",
+      "count" : "54"
+    }, {
+      "item" : "Austin Police Department",
+      "count" : "52"
+    }, {
+      "item" : "Austin Convention Center",
+      "count" : "51"
+    }, {
+      "item" : "Austin Water",
+      "count" : "43"
+    }, {
+      "item" : "Austin Public Library",
+      "count" : "33"
+    }, {
+      "item" : "Mueller Development Area",
+      "count" : "32"
+    }, {
+      "item" : "Austin Facilities Management",
+      "count" : "24"
+    }, {
+      "item" : "Austin Public Health",
+      "count" : "22"
+    }, {
+      "item" : "Seaholm Development Area",
+      "count" : "15"
+    }, {
+      "item" : "Austin Resource Recovery",
+      "count" : "11"
+    }, {
+      "item" : "Urban Renewal Agency",
+      "count" : "9"
+    } ],
+    "smallest" : "AISD",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135537,
+  "name" : "Source Document",
+  "dataTypeName" : "text",
+  "fieldName" : "sourcedocument",
+  "position" : 9,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001083,
+  "cachedContents" : {
+    "non_null" : "3715",
+    "largest" : "Warranty Deed 11018/1008",
+    "null" : "486",
+    "top" : [ {
+      "item" : "13345/2512",
+      "count" : "115"
+    }, {
+      "item" : "12952/603",
+      "count" : "69"
+    }, {
+      "item" : "11848/1718",
+      "count" : "44"
+    }, {
+      "item" : "Deed #2013204974",
+      "count" : "37"
+    }, {
+      "item" : "Deed #440/320; Ordinance #880428-I",
+      "count" : "23"
+    }, {
+      "item" : "Deed #2000011816",
+      "count" : "23"
+    }, {
+      "item" : "Deed #6425/855",
+      "count" : "21"
+    }, {
+      "item" : "Deed #3063/526",
+      "count" : "20"
+    }, {
+      "item" : "Deed #497/337",
+      "count" : "20"
+    }, {
+      "item" : "2020160568",
+      "count" : "19"
+    }, {
+      "item" : "Deed #435/120; Ordinance #880428-I",
+      "count" : "18"
+    }, {
+      "item" : "971204-H",
+      "count" : "15"
+    }, {
+      "item" : "Deed #2011188213",
+      "count" : "14"
+    }, {
+      "item" : "2003294254",
+      "count" : "14"
+    }, {
+      "item" : "Deed #3063/475 or Deed #3036/1183",
+      "count" : "13"
+    }, {
+      "item" : "Deed #440/320",
+      "count" : "13"
+    }, {
+      "item" : "Deed #5828/186; Ordinance 850502-U",
+      "count" : "13"
+    }, {
+      "item" : "Deed #434/260; 434/276",
+      "count" : "13"
+    }, {
+      "item" : "11066/1936",
+      "count" : "13"
+    }, {
+      "item" : "Ordinance #850502-U",
+      "count" : "13"
+    } ],
+    "smallest" : "02-5823-0212",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135538,
+  "name" : "Source Document Type",
+  "dataTypeName" : "text",
+  "fieldName" : "sourcedocumenttype",
+  "position" : 10,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001084,
+  "cachedContents" : {
+    "non_null" : "3583",
+    "largest" : "WILLIAMSON COUNTY DOCUMENT",
+    "null" : "618",
+    "top" : [ {
+      "item" : "TRAVIS COUNTY DOCUMENT",
+      "count" : "2378"
+    }, {
+      "item" : "Travis County Document",
+      "count" : "945"
+    }, {
+      "item" : "CITY OF AUSTIN ORDINANCE",
+      "count" : "174"
+    }, {
+      "item" : "Travis",
+      "count" : "45"
+    }, {
+      "item" : "HAYS COUNTY DOCUMENT",
+      "count" : "21"
+    }, {
+      "item" : "WILLIAMSON COUNTY DOCUMENT",
+      "count" : "11"
+    }, {
+      "item" : "Williamson County Document",
+      "count" : "3"
+    }, {
+      "item" : "Hays County Document",
+      "count" : "2"
+    }, {
+      "item" : "BASTROP COUNTY DOCUMENT",
+      "count" : "2"
+    }, {
+      "item" : "Deed",
+      "count" : "1"
+    }, {
+      "item" : "WILLIAMSON",
+      "count" : "1"
+    } ],
+    "smallest" : "BASTROP COUNTY DOCUMENT",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135539,
+  "name" : "Size (Arces)",
+  "dataTypeName" : "number",
+  "fieldName" : "size",
+  "position" : 11,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001085,
+  "cachedContents" : {
+    "non_null" : "4031",
+    "largest" : "3655.23",
+    "null" : "170",
+    "top" : [ {
+      "item" : "0",
+      "count" : "28"
+    }, {
+      "item" : "0.0226595553815",
+      "count" : "23"
+    }, {
+      "item" : "0.149406458596",
+      "count" : "20"
+    }, {
+      "item" : "0.384493342832",
+      "count" : "20"
+    }, {
+      "item" : "0.0654296500246",
+      "count" : "18"
+    }, {
+      "item" : "0.793913428593",
+      "count" : "13"
+    }, {
+      "item" : "0.0668713852989",
+      "count" : "13"
+    }, {
+      "item" : "0.420350575897",
+      "count" : "12"
+    }, {
+      "item" : "0.0549113620103",
+      "count" : "11"
+    }, {
+      "item" : "0.198032912749",
+      "count" : "11"
+    }, {
+      "item" : "0.0322717290165",
+      "count" : "11"
+    }, {
+      "item" : "0.059022974811",
+      "count" : "10"
+    }, {
+      "item" : "0.0127230842621",
+      "count" : "9"
+    }, {
+      "item" : "0.211070643627",
+      "count" : "9"
+    }, {
+      "item" : "0.0432643955087",
+      "count" : "7"
+    }, {
+      "item" : "0.24344416668",
+      "count" : "7"
+    }, {
+      "item" : "2.8782562502",
+      "count" : "7"
+    }, {
+      "item" : "0.243814633825",
+      "count" : "7"
+    }, {
+      "item" : "1.21594171519",
+      "count" : "7"
+    }, {
+      "item" : "0.0586232974236",
+      "count" : "7"
+    } ],
+    "smallest" : "0",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135540,
+  "name" : "Wildland Urban Interface",
+  "dataTypeName" : "text",
+  "fieldName" : "wui",
+  "position" : 12,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001086,
+  "cachedContents" : {
+    "non_null" : "3931",
+    "largest" : "Not in WUI",
+    "null" : "270",
+    "top" : [ {
+      "item" : "In WUI",
+      "count" : "2784"
+    }, {
+      "item" : "Not in WUI",
+      "count" : "1147"
+    } ],
+    "smallest" : "In WUI",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135541,
+  "name" : "Property ID (TCAD)",
+  "dataTypeName" : "number",
+  "fieldName" : "propertyid",
+  "position" : 13,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001087,
+  "cachedContents" : {
+    "non_null" : "4123",
+    "largest" : "1021724",
+    "null" : "78",
+    "top" : [ {
+      "item" : "191560",
+      "count" : "42"
+    }, {
+      "item" : "214211",
+      "count" : "40"
+    }, {
+      "item" : "282818",
+      "count" : "27"
+    }, {
+      "item" : "214240",
+      "count" : "23"
+    }, {
+      "item" : "221319",
+      "count" : "20"
+    }, {
+      "item" : "284288",
+      "count" : "19"
+    }, {
+      "item" : "210512",
+      "count" : "18"
+    }, {
+      "item" : "109257",
+      "count" : "13"
+    }, {
+      "item" : "193874",
+      "count" : "12"
+    }, {
+      "item" : "230428",
+      "count" : "12"
+    }, {
+      "item" : "187455",
+      "count" : "11"
+    }, {
+      "item" : "584538",
+      "count" : "11"
+    }, {
+      "item" : "292254",
+      "count" : "10"
+    }, {
+      "item" : "105453",
+      "count" : "9"
+    }, {
+      "item" : "816146",
+      "count" : "9"
+    }, {
+      "item" : "447090",
+      "count" : "9"
+    }, {
+      "item" : "0",
+      "count" : "9"
+    }, {
+      "item" : "187497",
+      "count" : "8"
+    }, {
+      "item" : "211727",
+      "count" : "8"
+    }, {
+      "item" : "283020",
+      "count" : "7"
+    } ],
+    "smallest" : "0",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135542,
+  "name" : "Geographic ID (TCAD)",
+  "dataTypeName" : "text",
+  "fieldName" : "geoid",
+  "position" : 14,
+  "renderTypeName" : "text",
+  "tableColumnId" : 173001088,
+  "cachedContents" : {
+    "non_null" : "2956",
+    "largest" : "16-3052-000A-0002",
+    "null" : "1245",
+    "top" : [ {
+      "item" : "0204040206",
+      "count" : "42"
+    }, {
+      "item" : "0331410201",
+      "count" : "37"
+    }, {
+      "item" : "0300070101",
+      "count" : "27"
+    }, {
+      "item" : "0218500301",
+      "count" : "23"
+    }, {
+      "item" : "0223021301",
+      "count" : "20"
+    }, {
+      "item" : "0303000501",
+      "count" : "19"
+    }, {
+      "item" : "0110020615",
+      "count" : "13"
+    }, {
+      "item" : "0229180320",
+      "count" : "12"
+    }, {
+      "item" : "0220140119",
+      "count" : "11"
+    }, {
+      "item" : "0174090102",
+      "count" : "9"
+    }, {
+      "item" : "0107030301",
+      "count" : "9"
+    }, {
+      "item" : "0260100202",
+      "count" : "9"
+    }, {
+      "item" : "0200080917",
+      "count" : "8"
+    }, {
+      "item" : "0106020204",
+      "count" : "8"
+    }, {
+      "item" : "0315310601",
+      "count" : "8"
+    }, {
+      "item" : "0217080201",
+      "count" : "8"
+    }, {
+      "item" : "0212151201",
+      "count" : "7"
+    }, {
+      "item" : "0105000501",
+      "count" : "7"
+    }, {
+      "item" : "0430020102",
+      "count" : "7"
+    }, {
+      "item" : "0301040404",
+      "count" : "7"
+    } ],
+    "smallest" : "0",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135543,
+  "name" : "Shape__Area",
+  "dataTypeName" : "number",
+  "fieldName" : "shape_area",
+  "position" : 15,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001089,
+  "cachedContents" : {
+    "non_null" : "4201",
+    "largest" : "82089396.845703125",
+    "null" : "0",
+    "top" : [ {
+      "item" : "3506.109375",
+      "count" : "2"
+    }, {
+      "item" : "132978.421875",
+      "count" : "1"
+    }, {
+      "item" : "7773580.86328125",
+      "count" : "1"
+    }, {
+      "item" : "900367.044921875",
+      "count" : "1"
+    }, {
+      "item" : "13277.443359375",
+      "count" : "1"
+    }, {
+      "item" : "15087979.615234375",
+      "count" : "1"
+    }, {
+      "item" : "7648.330078125",
+      "count" : "1"
+    }, {
+      "item" : "4047.880859375",
+      "count" : "1"
+    }, {
+      "item" : "5724.681640625",
+      "count" : "1"
+    }, {
+      "item" : "2630.361328125",
+      "count" : "1"
+    }, {
+      "item" : "4671659.505859375",
+      "count" : "1"
+    }, {
+      "item" : "52587.935546875",
+      "count" : "1"
+    }, {
+      "item" : "43270.73828125",
+      "count" : "1"
+    }, {
+      "item" : "119379.236328125",
+      "count" : "1"
+    }, {
+      "item" : "18480.767578125",
+      "count" : "1"
+    }, {
+      "item" : "6941.50390625",
+      "count" : "1"
+    }, {
+      "item" : "7290.888671875",
+      "count" : "1"
+    }, {
+      "item" : "58294.76171875",
+      "count" : "1"
+    }, {
+      "item" : "16216.134765625",
+      "count" : "1"
+    }, {
+      "item" : "6024.619140625",
+      "count" : "1"
+    } ],
+    "smallest" : "0.00390625",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+}, {
+  "id" : 649135544,
+  "name" : "Shape__Length",
+  "dataTypeName" : "number",
+  "fieldName" : "shape_length",
+  "position" : 16,
+  "renderTypeName" : "number",
+  "tableColumnId" : 173001090,
+  "cachedContents" : {
+    "non_null" : "4201",
+    "largest" : "61886.445670380657",
+    "null" : "0",
+    "top" : [ {
+      "item" : "253.63311939268192",
+      "count" : "2"
+    }, {
+      "item" : "585.85381600515291",
+      "count" : "1"
+    }, {
+      "item" : "2206.0220435736373",
+      "count" : "1"
+    }, {
+      "item" : "1425.3909930196439",
+      "count" : "1"
+    }, {
+      "item" : "298.89561951629889",
+      "count" : "1"
+    }, {
+      "item" : "82.906125409411985",
+      "count" : "1"
+    }, {
+      "item" : "375.87819992524408",
+      "count" : "1"
+    }, {
+      "item" : "408.37735928734349",
+      "count" : "1"
+    }, {
+      "item" : "569.73957303772329",
+      "count" : "1"
+    }, {
+      "item" : "1079.0705334244089",
+      "count" : "1"
+    }, {
+      "item" : "3528.7189612697307",
+      "count" : "1"
+    }, {
+      "item" : "366.55600990892333",
+      "count" : "1"
+    }, {
+      "item" : "5858.2282432428083",
+      "count" : "1"
+    }, {
+      "item" : "418.40847262503877",
+      "count" : "1"
+    }, {
+      "item" : "939.28983130573351",
+      "count" : "1"
+    }, {
+      "item" : "413.91498912150422",
+      "count" : "1"
+    }, {
+      "item" : "437.57617138339617",
+      "count" : "1"
+    }, {
+      "item" : "1631.9855443972103",
+      "count" : "1"
+    }, {
+      "item" : "1062.8537315931949",
+      "count" : "1"
+    }, {
+      "item" : "498.54078858511917",
+      "count" : "1"
+    } ],
+    "smallest" : "0.07925583358772148",
+    "count" : "4201",
+    "cardinality" : "4201"
+  },
+  "format" : { }
+} ]

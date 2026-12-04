@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    { "id": "f1", "type": "file_exists", "path": "hort_self_sufficiency_2014.xlsx", "min_bytes": 2000, "description": "Workbook deliverable exists and is a valid xlsx" },
+    { "id": "f2", "type": "file_exists", "path": "self_sufficiency_review_notes.docx", "min_bytes": 400, "description": "Notes memo exists and is a valid docx" },
+
+    { "id": "s1_shape", "type": "table_shape", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series",
+      "required_columns": ["category","metric","unit","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","pct_change_2013_2014","note"],
+      "exact_rows": 8, "description": "headline_series has the required columns and exactly 8 category/metric rows" },
+
+    { "id": "s1_fv_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Field vegetables","metric":"Farm-gate value"}, "expected": {"2014": 885}, "description": "Field vegetables 2014 farm-gate value is 885" },
+    { "id": "s1_fp_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Field vegetables","metric":"Production"}, "expected": {"2014": 2500}, "description": "Field vegetables 2014 production is 2500 thousand tonnes (2.5 Mt converted)" },
+    { "id": "s1_pv_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Protected vegetables","metric":"Farm-gate value"}, "expected": {"2014": 348}, "description": "Protected vegetables 2014 farm-gate value is 348" },
+    { "id": "s1_pp_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Protected vegetables","metric":"Production"}, "expected": {"2014": 289}, "description": "Protected vegetables 2014 production is 289 thousand tonnes" },
+    { "id": "s1_fv2_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Fruit","metric":"Farm-gate value"}, "expected": {"2014": 616}, "description": "Fruit 2014 farm-gate value is 616" },
+    { "id": "s1_fp2_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Fruit","metric":"Production"}, "expected": {"2014": 435}, "description": "Fruit 2014 production is 435 thousand tonnes" },
+    { "id": "s1_or_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Ornamentals","metric":"Farm-gate value"}, "expected": {"2014": 1166}, "description": "Ornamentals 2014 value is the precise table value 1166 (not the rounded 1.2bn)" },
+    { "id": "s1_vt_val", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Vegetables","metric":"Farm-gate value"}, "expected": {"2014": 1233}, "description": "Vegetables total 2014 value is 1233 (Figure 1)" },
+
+    { "id": "s1_fp_unit", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Field vegetables","metric":"Production"}, "expected": {"unit": "thousand tonnes"}, "description": "Field vegetables production unit recorded as thousand tonnes" },
+    { "id": "s1_pp_unit", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Protected vegetables","metric":"Production"}, "expected": {"unit": "thousand tonnes"}, "description": "Protected vegetables production unit recorded as thousand tonnes" },
+    { "id": "s1_fp2_unit", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Fruit","metric":"Production"}, "expected": {"unit": "thousand tonnes"}, "description": "Fruit production unit recorded as thousand tonnes despite the report's 'Million tonnes' label" },
+
+    { "id": "s1_fv_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Field vegetables","metric":"Farm-gate value"}, "expected": {"pct_change_2013_2014": -13.7}, "abs_tol": 0.15, "description": "Field vegetables recomputed 2013-2014 change is -13.7 (confirms report)" },
+    { "id": "s1_fp_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Field vegetables","metric":"Production"}, "expected": {"pct_change_2013_2014": 4.2}, "abs_tol": 0.15, "description": "Field vegetables production recomputed change is 4.2 (differs from report's 5.6)" },
+    { "id": "s1_pv_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Protected vegetables","metric":"Farm-gate value"}, "expected": {"pct_change_2013_2014": 7.7}, "abs_tol": 0.15, "description": "Protected vegetables value recomputed change is 7.7 (differs from report's 7.8)" },
+    { "id": "s1_pp_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Protected vegetables","metric":"Production"}, "expected": {"pct_change_2013_2014": 2.1}, "abs_tol": 0.15, "description": "Protected vegetables production recomputed change is 2.1 (differs from report's 2.3)" },
+    { "id": "s1_fv2_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Fruit","metric":"Farm-gate value"}, "expected": {"pct_change_2013_2014": 7.5}, "abs_tol": 0.15, "description": "Fruit value recomputed change is 7.5 (confirms report)" },
+    { "id": "s1_fp2_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Fruit","metric":"Production"}, "expected": {"pct_change_2013_2014": 10.4}, "abs_tol": 0.15, "description": "Fruit production recomputed change is 10.4 (differs from report's 10.5)" },
+    { "id": "s1_or_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Ornamentals","metric":"Farm-gate value"}, "expected": {"pct_change_2013_2014": -2.1}, "abs_tol": 0.15, "description": "Ornamentals value recomputed change is -2.1 (differs from report's -2.0)" },
+    { "id": "s1_vt_pct", "type": "table_row_matches", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "headline_series", "where": {"category":"Vegetables","metric":"Farm-gate value"}, "expected": {"pct_change_2013_2014": -8.5}, "abs_tol": 0.15, "description": "Vegetables total recomputed change is -8.5" },
+
+    { "id": "s2_shape", "type": "table_shape", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "self_sufficiency_trade",
+      "required_columns": ["category","indicator","value","unit","year","note"], "min_rows": 10,
+      "description": "self_sufficiency_trade has the required columns and at least 10 rows" },
+    { "id": "s2_fruit2014", "type": "table_column_aggregate", "file": "hort_self_sufficiency_2014.xlsx", "sheet": "self_sufficiency_trade",
+      "op": "max", "column": "value", "where": {"category":"Fruit","unit":"%","year":2014}, "expected": 11.0, "abs_tol": 0.05,
+      "description": "Fruit home production as % of total supply in 2014 is 11" },
+
+    { "id": "s2_veg_ss", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["57.6","101.4"], "description": "Vegetables 2014 self-sufficiency (57.6) and the carrot net-exporter figure (101.4) are present and not capped at 100" },
+    { "id": "s2_veg_peak", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["60.9","19.4"], "description": "Vegetables recent peak (60.9) and tomato self-sufficiency (19.4) are present" },
+    { "id": "s2_fruit_peak", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["12.0"], "description": "Fruit recent peak self-sufficiency (12.0) is present" },
+    { "id": "s2_exports", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["79.6","53","59"], "description": "2014 export values present: veg exports 79.6, re-exported fruit 53, ornamentals exports 59" },
+    { "id": "s2_imports", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["2000","2900","1100"], "description": "2014 import values present in £ million: veg 2000, fruit 2900, ornamentals 1100" },
+    { "id": "s2_reexport", "type": "doc_contains_all", "file": "hort_self_sufficiency_2014.xlsx", "patterns": ["re-exports?ed?"], "regex": true, "description": "The re-export caveat is carried in the workbook notes" },
+
+    { "id": "n1_core", "type": "doc_contains_all", "file": "self_sufficiency_review_notes.docx", "patterns": ["re-export","thousand tonnes","metadata","gate value"], "description": "Notes carry the re-export caveat, the production-unit correction, and the out-of-scope definitions flag (metadata + farm-gate value)" },
+    { "id": "n2_context", "type": "doc_contains_all", "file": "self_sufficiency_review_notes.docx", "patterns": ["total supply","1166"], "description": "Notes discuss self-sufficiency (home production vs total supply) and commit ornamentals to the table value 1166" }
+  ]
+}

@@ -1,0 +1,5 @@
+name = "w17_harbor_legal__xero_three_way_recon_payment_terms_v32"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w17_harbor_legal"
+docker_image = "office-mcp-synth:1"

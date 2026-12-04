@@ -1,0 +1,5 @@
+name = "w03_greengrid_energy__credit_memo_sop_v3_threshold_jira_erp_calculation"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w03_greengrid_energy"
+docker_image = "office-mcp-synth:1"

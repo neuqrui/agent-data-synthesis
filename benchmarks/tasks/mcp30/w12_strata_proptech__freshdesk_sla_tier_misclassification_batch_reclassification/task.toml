@@ -1,0 +1,5 @@
+name = "w12_strata_proptech__freshdesk_sla_tier_misclassification_batch_reclassification"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w12_strata_proptech"
+docker_image = "office-mcp-synth:1"

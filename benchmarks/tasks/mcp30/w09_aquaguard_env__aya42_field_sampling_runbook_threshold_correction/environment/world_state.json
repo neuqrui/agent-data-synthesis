@@ -1,0 +1,866 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:43:19.859587Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "airtable",
+      "slack",
+      "confluence",
+      "gmail",
+      "jira"
+    ]
+  },
+  "airtable": {
+    "actions": {
+      "create_record": [
+        {
+          "id": "airtable_d0d1cad647134d0ea09cff84936dd4fc",
+          "action_key": "create_record",
+          "params": {
+            "base_id": "base_wq01",
+            "table_id": "tbl_results",
+            "fields": {
+              "LabID": "20140010001",
+              "StationID": "NAB02",
+              "Parameter": "TDS filtered water",
+              "FinalResult": "412",
+              "ResultUnits": "mg/L",
+              "MRL": "10",
+              "MDL": "5",
+              "Method": "ROE10",
+              "LabCode": "27",
+              "Status": "New"
+            }
+          },
+          "created_at": "2026-06-14T09:00:00Z"
+        }
+      ]
+    },
+    "bases": [
+      {
+        "id": "base_wq01",
+        "name": "Lab Results Registry",
+        "tables": [
+          {
+            "id": "tbl_results",
+            "name": "Results",
+            "fields": [
+              "LabID",
+              "StationID",
+              "Parameter",
+              "FinalResult",
+              "ResultUnits",
+              "MRL",
+              "MDL",
+              "Method",
+              "LabCode",
+              "Status"
+            ],
+            "records": [
+              {
+                "recId": "rec001",
+                "fields": {
+                  "LabID": "20032320167",
+                  "StationID": "593233161265700",
+                  "Parameter": "Low Level Phos-WW",
+                  "FinalResult": "0.004",
+                  "ResultUnits": "mg/L",
+                  "MRL": "0.0037",
+                  "MDL": "0.0019",
+                  "Method": "CL021",
+                  "LabCode": "2333",
+                  "Status": "Flagged"
+                }
+              },
+              {
+                "recId": "rec002",
+                "fields": {
+                  "LabID": "20032580007",
+                  "StationID": "571343154244900",
+                  "Parameter": "ROE DISS AT 180C",
+                  "FinalResult": "52",
+                  "ResultUnits": "mg/L",
+                  "MRL": "10",
+                  "MDL": "10",
+                  "Method": "ROE10",
+                  "LabCode": "27",
+                  "Status": "Reviewed"
+                }
+              },
+              {
+                "recId": "rec003",
+                "fields": {
+                  "LabID": "20111390095",
+                  "StationID": "665105151054300",
+                  "Parameter": "Manganese Water Filtered ICP-MS",
+                  "FinalResult": "33.8",
+                  "ResultUnits": "ug/L",
+                  "MRL": "0.26",
+                  "MDL": "0.13",
+                  "Method": "PLM43",
+                  "LabCode": "1793",
+                  "Status": "Pending"
+                }
+              },
+              {
+                "recId": "rec004",
+                "fields": {
+                  "LabID": "20061580182",
+                  "StationID": "623819141014500",
+                  "Parameter": "Ammonia Kone",
+                  "FinalResult": "<0.010",
+                  "ResultUnits": "mg/L",
+                  "MRL": "0.010",
+                  "MDL": "0.005",
+                  "Method": "00048",
+                  "LabCode": "3116",
+                  "Status": "Complete"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "confluence_94b500940fbc47428e048c962de5a167",
+          "action_key": "create_page",
+          "params": {
+            "space_key": "WQ",
+            "title": "2026 Q2 Exceedance Summary Togiak NWR",
+            "body": "ARL08 TDS 52.39 mg/L; GDN03 Se 7.2 ug/L; KNK02 pH 4.8. Data in 203202.xlsx."
+          },
+          "created_at": "2026-06-12T16:00:00Z"
+        }
+      ],
+      "update_page": [
+        {
+          "id": "confluence_a251c8c4c8f84a65b4c1bb329453de6b",
+          "action_key": "update_page",
+          "params": {
+            "page_id": "pg_001",
+            "body": "NAB02 specific conductance 1240 uS/cm exceeds 1200 threshold."
+          },
+          "created_at": "2026-06-13T10:30:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {
+      "create_issue": [
+        {
+          "id": "jira_7d2f39ed1fc44368a64eec503c6eb632",
+          "action_key": "create_issue",
+          "params": {
+            "project_key": "WQM",
+            "summary": "Se at Desper Creek DSP06 above 5 ug/L",
+            "priority": "High"
+          },
+          "created_at": "2026-06-13T11:00:00Z"
+        }
+      ]
+    },
+    "issues": [
+      {
+        "key": "WQM-101",
+        "project_key": "WQM",
+        "summary": "TDS exceedance at ARL08 Arolik River Togiak NWR",
+        "status": "In Progress",
+        "assignee": "jchen",
+        "priority": "High",
+        "labels": [
+          "water-quality"
+        ],
+        "created": "2026-06-10T08:00:00Z",
+        "description": "FinalResult 52.39 mg/L exceeds 45 mg/L. LabID 20032320167 Method CL021 MRL 0.0037."
+      },
+      {
+        "key": "WQM-102",
+        "project_key": "WQM",
+        "summary": "Manganese ICP-MS at South Fork Koyukuk Bettles",
+        "status": "To Do",
+        "assignee": "mkowalski",
+        "priority": "Medium",
+        "labels": [
+          "icp-ms"
+        ],
+        "created": "2026-06-11T09:30:00Z",
+        "description": "Result 33.7500 ug/L Method PLM43 LabCode 1793 Sample 2011-05-10."
+      },
+      {
+        "key": "WQM-103",
+        "project_key": "WQM",
+        "summary": "Ammonia Kone QC Scottie Creek Northway",
+        "status": "Done",
+        "assignee": "jchen",
+        "priority": "Low",
+        "labels": [
+          "qc"
+        ],
+        "created": "2026-06-08T14:00:00Z",
+        "description": "Result <0.010 mg/L MRL 0.010 MDL 0.005 LabID 20061580182."
+      },
+      {
+        "key": "LAB-201",
+        "project_key": "LAB",
+        "summary": "ROE10 calibration Karluk River KAR50 batch",
+        "status": "In Progress",
+        "assignee": "mkowalski",
+        "priority": "High",
+        "labels": [
+          "calibration"
+        ],
+        "created": "2026-06-12T07:00:00Z",
+        "description": "52 mg/L ROE diss 180C LabCode 27 USGS-N lab."
+      },
+      {
+        "key": "WQM-104",
+        "project_key": "WQM",
+        "summary": "AYA42 Pre-sampling Prep - Aug 2026 Anchorage area",
+        "status": "To Do",
+        "assignee": "dpatel",
+        "priority": "Medium",
+        "labels": [
+          "field-sampling",
+          "aya42"
+        ],
+        "created": "2026-06-14T07:30:00Z",
+        "description": "Pre-sampling checklist for AYA42 (Anchorage area) Aug 2026 event. Acceptance ranges per SOP-2024-001: TDS filtered water limit 40 mg/L, Ammonia Kone limit 0.10 mg/L. Sample collection per standard protocol. Contractor: R. Field Services LLC."
+      }
+    ],
+    "projects": [
+      {
+        "key": "WQM",
+        "name": "Water Quality Monitoring",
+        "project_type_key": "software",
+        "lead": "jchen"
+      },
+      {
+        "key": "LAB",
+        "name": "Lab Operations",
+        "project_type_key": "service",
+        "lead": "mkowalski"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "G001",
+        "thread_id": "T001",
+        "from_": "usgs-n@usgs.gov",
+        "from_name": "USGS N Water Quality Lab",
+        "to": [
+          "jchen@aquaguard.example"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Lab Results Togiak NWR 2003-2012 (203202.xlsx)",
+        "body_plain": "Combined workbook All+ARL08 GDN03 KNK02 MFG05 SAM21 TOK09. 21-col schema. ARL08 TDS 52.39 mg/L flagged.",
+        "body_html": null,
+        "snippet": "Combined workbook...",
+        "label_ids": [
+          "L001",
+          "L002"
+        ],
+        "attachment_ids": [
+          "A001"
+        ],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1750000000,
+        "internal_date": 1750000000000000,
+        "size_estimate": 271274
+      },
+      {
+        "id": "G002",
+        "thread_id": "T002",
+        "from_": "mkowalski@aquaguard.example",
+        "from_name": "Marta Kowalski",
+        "to": [
+          "jchen@aquaguard.example"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Koyukuk Parameters Crosswalk (203197.xlsx)",
+        "body_plain": "Parameters sheet: TDS filtered water, iron filtered water, pH lab unfiltered. Use for 2011-2014.",
+        "body_html": null,
+        "snippet": "Parameters sheet...",
+        "label_ids": [
+          "L001",
+          "L003"
+        ],
+        "attachment_ids": [
+          "A002"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1750100000,
+        "internal_date": 1750100000000000,
+        "size_estimate": 596634
+      },
+      {
+        "id": "G003",
+        "thread_id": "T003",
+        "from_": "dpatel@aquaguard.example",
+        "from_name": "Dev Patel",
+        "to": [
+          "jchen@aquaguard.example"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Scottie Creek SCT05 Ammonia below detection",
+        "body_plain": "LabID 20061580182 Method 00048 MRL 0.010 MDL 0.005. Below detection per SOP-2026-001 Sec 4.",
+        "body_html": null,
+        "snippet": "LabID 20061580182...",
+        "label_ids": [
+          "L001",
+          "L003"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750200000,
+        "internal_date": 1750200000000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "L001",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      },
+      {
+        "id": "L002",
+        "name": "Exceedances",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#fdd",
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 1
+      },
+      {
+        "id": "L003",
+        "name": "Lab Reports",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "A001",
+        "message_id": "G001",
+        "filename": "203202.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 271274,
+        "data": null
+      },
+      {
+        "id": "A002",
+        "message_id": "G002",
+        "filename": "203197.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 596634,
+        "data": null
+      }
+    ],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "C001",
+        "name": "water-quality-alerts",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Exceedance alerts",
+        "purpose": "TDS>45 Se>5 Mn>50 triggers",
+        "creator_id": "U001",
+        "created": "2025-01-15T00:00:00Z",
+        "member_ids": [
+          "U001",
+          "U002",
+          "U003",
+          "U004"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "C002",
+        "name": "lab-operations",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Lab QC",
+        "purpose": null,
+        "creator_id": "U002",
+        "created": "2025-02-01T00:00:00Z",
+        "member_ids": [
+          "U001",
+          "U002",
+          "U004"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "M001",
+        "ts": "1750000000.000100",
+        "channel_id": "C001",
+        "user_id": "U004",
+        "text": "ALERT: ARL08 TDS FinalResult=52.39 mg/L exceeds 45 mg/L. LabID 20032320167 Method CL021.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": true,
+        "bot_name": "AquaGuard Bot",
+        "bot_icon": ":water:",
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "U001",
+              "U002"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-13T08:15:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M002",
+        "ts": "1750000100.000200",
+        "channel_id": "C001",
+        "user_id": "U001",
+        "text": "Acknowledged. Opening WQM-101. Cross-ref 203202.xlsx All sheet.",
+        "thread_ts": "1750000000.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-13T08:20:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M003",
+        "ts": "1750000200.000300",
+        "channel_id": "C002",
+        "user_id": "U002",
+        "text": "ROE10 calibration due KAR50. MRL=10 MDL=10. Confirm USGS-N LabCode 27 turnaround.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "U001"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-13T14:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M004",
+        "ts": "1750000300.000400",
+        "channel_id": "C002",
+        "user_id": "U003",
+        "text": "Field team prepping AYA42 checklist. Confirming we're using 40 mg/L TDS limit and 0.10 mg/L ammonia per the SOP in the Jira ticket. Ready to depart Thursday unless corrected.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-14T08:45:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "U001",
+        "username": null,
+        "name": "Jia Chen",
+        "email": "jchen@aquaguard.example",
+        "first_name": null,
+        "last_name": null,
+        "title": "Senior Water Quality Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/Anchorage",
+        "tz_label": null
+      },
+      {
+        "id": "U002",
+        "username": null,
+        "name": "Marta Kowalski",
+        "email": "mkowalski@aquaguard.example",
+        "first_name": null,
+        "last_name": null,
+        "title": "Lab Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/Anchorage",
+        "tz_label": null
+      },
+      {
+        "id": "U003",
+        "username": null,
+        "name": "Dev Patel",
+        "email": "dpatel@aquaguard.example",
+        "first_name": null,
+        "last_name": null,
+        "title": "Field Sampling Tech",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/Anchorage",
+        "tz_label": null
+      },
+      {
+        "id": "U004",
+        "username": null,
+        "name": "AquaGuard Bot",
+        "email": "bot@aquaguard.example",
+        "first_name": null,
+        "last_name": null,
+        "title": "",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

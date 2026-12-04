@@ -1,0 +1,1451 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:57:02.334608Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "xero",
+      "google_calendar",
+      "asana",
+      "hubspot"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {
+      "create_task": [
+        {
+          "id": "a1",
+          "action_key": "create_task",
+          "params": {
+            "name": "Validate AB24 Table 5.1 figures",
+            "project": "AB24_Costings",
+            "assignee": "j.whitfield@summitpartners.co.uk"
+          },
+          "created_at": "2024-11-01T09:00:00Z"
+        },
+        {
+          "id": "a2",
+          "action_key": "create_task",
+          "params": {
+            "name": "B25 decile impact modelling 2028-29",
+            "project": "B25_Distributional",
+            "assignee": "s.okafor@summitpartners.co.uk"
+          },
+          "created_at": "2025-05-15T09:00:00Z"
+        },
+        {
+          "id": "a3",
+          "action_key": "create_task",
+          "params": {
+            "name": "Landfill Tax compliance checklist",
+            "project": "LandfillCo_Advisory",
+            "assignee": "m.chen@summitpartners.co.uk"
+          },
+          "created_at": "2025-06-01T09:00:00Z"
+        }
+      ],
+      "complete_task": [
+        {
+          "id": "a4",
+          "action_key": "complete_task",
+          "params": {
+            "task_id": "a1",
+            "completed_at": "2024-12-05T17:00:00Z"
+          },
+          "created_at": "2024-12-05T17:00:00Z"
+        }
+      ]
+    }
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "m1",
+        "thread_id": "th1",
+        "from_": "j.whitfield@parliament.gov.uk",
+        "from_name": "James Whitfield",
+        "to": [
+          "a.turner@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: AB24 Table 5.1 - Final Sign-off",
+        "body_plain": "Confirmed all figures match our internal Table 5.1. Thank you for the thorough analysis of the Autumn Budget 2024 policy decisions.",
+        "body_html": null,
+        "snippet": "Confirmed all figures match our internal Table 5.1...",
+        "label_ids": [
+          "INBOX",
+          "AB24"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749600000,
+        "internal_date": 1749600000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "m2",
+        "thread_id": "th2",
+        "from_": "s.okafor@nwf.gov.uk",
+        "from_name": "Sarah Okafor",
+        "to": [
+          "p.sharma@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "B25 Distributional - Decile Data Request",
+        "body_plain": "Please confirm you have the 2028-29 household income-decile baseline. We need the impact as % of net income per Figure 1.A methodology.",
+        "body_html": null,
+        "snippet": "Please confirm you have the 2028-29 household income-decile...",
+        "label_ids": [
+          "INBOX",
+          "B25"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1749700000,
+        "internal_date": 1749700000000000,
+        "size_estimate": 1536
+      },
+      {
+        "id": "m3",
+        "thread_id": "th3",
+        "from_": "m.chen@landfillco.uk",
+        "from_name": "Mark Chen",
+        "to": [
+          "a.turner@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Landfill Tax - 1 April 2026 Rate Change",
+        "body_plain": "We need to understand the impact of the lower rate increase (cash increase of standard rate) on our operations. Can we schedule a call?",
+        "body_html": null,
+        "snippet": "We need to understand the impact of the lower rate increase...",
+        "label_ids": [
+          "INBOX",
+          "LANDFILL"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749800000,
+        "internal_date": 1749800000000000,
+        "size_estimate": 1024
+      },
+      {
+        "id": "m4",
+        "thread_id": "th4",
+        "from_": "d.reyes@oldvendor.com",
+        "from_name": "Dana Reyes",
+        "to": [
+          "a.turner@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Fwd: Legacy contract renewal (Distractor)",
+        "body_plain": "Hi, just following up on the old IT migration contract from 2023. Is there any update?",
+        "body_html": null,
+        "snippet": "Hi, just following up on the old IT migration contract...",
+        "label_ids": [
+          "INBOX"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1704067200,
+        "internal_date": 1704067200000000,
+        "size_estimate": 512
+      },
+      {
+        "id": "m5",
+        "thread_id": "th5",
+        "from_": "j.whitfield@parliament.gov.uk",
+        "from_name": "James Whitfield",
+        "to": [
+          "a.turner@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: AB24 Table 5.1 - Supplementary Costing (Welfare Fraud Staffing)",
+        "body_plain": "Thanks for the supplementary figures. However, this is pending further review by our committee before we can confirm sign-off. We need to reconcile the staffing assumptions with the ONS projections. Will circle back next week.",
+        "body_html": null,
+        "snippet": "Thanks for the supplementary figures. However, this is pending further review...",
+        "label_ids": [
+          "INBOX",
+          "AB24"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749900000,
+        "internal_date": 1749900000000000,
+        "size_estimate": 1280
+      },
+      {
+        "id": "m6",
+        "thread_id": "th6",
+        "from_": "ops@summitpartners.co.uk",
+        "from_name": "Summit Ops",
+        "to": [
+          "a.turner@summitpartners.co.uk",
+          "p.sharma@summitpartners.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Reminder: 10-Business-Day Deliverable Completion SLA (Runbook v1.4)",
+        "body_plain": "Team - per the Client Onboarding Runbook v1.4, all client deliverables must reach valid completion within 10 business days of kickoff. A valid completion requires explicit client sign-off (e.g., 'confirmed', 'approved', 'accepted'). Replies stating 'pending review', 'under consideration', or 'will circle back' do NOT constitute completion. Flag any breaches to CRM by updating the deal stage to At-Risk. This supersedes any older SLA guidance.",
+        "body_html": null,
+        "snippet": "Team - per the Client Onboarding Runbook v1.4, all client deliverables must reach valid completion within 10 business days...",
+        "label_ids": [
+          "INBOX"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1749500000,
+        "internal_date": 1749500000000000,
+        "size_estimate": 2048
+      }
+    ],
+    "labels": [
+      {
+        "id": "INBOX",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 6,
+        "messages_unread": 3
+      },
+      {
+        "id": "AB24",
+        "name": "AB24",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 0
+      },
+      {
+        "id": "B25",
+        "name": "B25",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 1
+      },
+      {
+        "id": "LANDFILL",
+        "name": "LANDFILL",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr1",
+        "message_id": "m2"
+      }
+    ],
+    "attachments": [],
+    "threads": [
+      {
+        "id": "th1",
+        "message_ids": [
+          "m1"
+        ]
+      },
+      {
+        "id": "th2",
+        "message_ids": [
+          "m2"
+        ]
+      },
+      {
+        "id": "th3",
+        "message_ids": [
+          "m3"
+        ]
+      },
+      {
+        "id": "th4",
+        "message_ids": [
+          "m4"
+        ]
+      },
+      {
+        "id": "th5",
+        "message_ids": [
+          "m5"
+        ]
+      },
+      {
+        "id": "th6",
+        "message_ids": [
+          "m6"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [
+      {
+        "id": "cal1",
+        "summary": "Summit Partners - Main",
+        "description": "Primary firm calendar",
+        "access_role": "owner",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": true
+      },
+      {
+        "id": "cal2",
+        "summary": "B25 Distributional Project",
+        "description": "Budget 2025 household impact study",
+        "access_role": "writer",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": false
+      }
+    ],
+    "events": [
+      {
+        "id": "ev1",
+        "calendarid": "cal1",
+        "created": "2025-06-01T00:00:00Z",
+        "start__dateTime": "2025-06-15T09:00:00Z",
+        "end__dateTime": "2025-06-15T11:00:00Z",
+        "summary": "B25 Decile Modelling Review",
+        "description": "Review 2028-29 household income-decile impact figures",
+        "location": "Summit HQ, London",
+        "all_day": false,
+        "attendees": [
+          "s.okafor@nwf.gov.uk",
+          "p.sharma@summitpartners.co.uk"
+        ],
+        "organizer_email": "a.turner@summitpartners.co.uk",
+        "conferencing": true,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "ev2",
+        "calendarid": "cal2",
+        "created": "2025-06-12T00:00:00Z",
+        "start__dateTime": "2025-06-18T14:00:00Z",
+        "end__dateTime": "2025-06-18T15:30:00Z",
+        "summary": "LandfillCo Kickoff - Tax Compliance",
+        "description": "Initial scoping for Landfill Tax lower rate change from 1 April 2026",
+        "location": null,
+        "all_day": false,
+        "attendees": [
+          "m.chen@landfillco.uk",
+          "p.sharma@summitpartners.co.uk"
+        ],
+        "organizer_email": "a.turner@summitpartners.co.uk",
+        "conferencing": true,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "ev3",
+        "calendarid": "cal1",
+        "created": "2025-06-01T00:00:00Z",
+        "start__dateTime": "2025-06-20T10:00:00Z",
+        "end__dateTime": "2025-06-20T10:30:00Z",
+        "summary": "Weekly Partner Sync",
+        "description": "Recurring",
+        "location": null,
+        "all_day": false,
+        "attendees": [
+          "a.turner@summitpartners.co.uk"
+        ],
+        "organizer_email": "a.turner@summitpartners.co.uk",
+        "conferencing": true,
+        "recurrence_frequency": "weekly",
+        "recurrence_until": null,
+        "recurrence_count": 20,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "ev4",
+        "calendarid": "cal1",
+        "created": "2024-01-01T00:00:00Z",
+        "start__dateTime": "2025-06-25T09:00:00Z",
+        "end__dateTime": "2025-06-25T10:00:00Z",
+        "summary": "OldVendor Legacy Call (Distractor)",
+        "description": "Outdated - no longer relevant",
+        "location": null,
+        "all_day": false,
+        "attendees": [],
+        "organizer_email": "a.turner@summitpartners.co.uk",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "cancelled",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      }
+    ]
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [
+      {
+        "id": "c1",
+        "email": "j.whitfield@parliament.gov.uk",
+        "firstname": "James",
+        "lastname": "Whitfield",
+        "phone": null,
+        "company": "HM Treasury",
+        "jobtitle": "Director of Budget Analysis",
+        "lifecyclestage": "customer",
+        "lead_score": 95,
+        "properties": {},
+        "created_at": "2024-10-01T09:00:00Z",
+        "updated_at": "2025-06-10T14:30:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "paid",
+        "payment_retry_count": null,
+        "lifetime_value": 720000.0,
+        "notes": "Autumn Budget 2024 policy costings lead"
+      },
+      {
+        "id": "c2",
+        "email": "s.okafor@nwf.gov.uk",
+        "firstname": "Sarah",
+        "lastname": "Okafor",
+        "phone": null,
+        "company": "National Wealth Fund",
+        "jobtitle": "Head of Investment Strategy",
+        "lifecyclestage": "customer",
+        "lead_score": 88,
+        "properties": {},
+        "created_at": "2024-11-15T10:00:00Z",
+        "updated_at": "2025-06-08T09:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "paid",
+        "payment_retry_count": null,
+        "lifetime_value": 450000.0,
+        "notes": "Mobility fund advisory"
+      },
+      {
+        "id": "c3",
+        "email": "m.chen@landfillco.uk",
+        "firstname": "Mark",
+        "lastname": "Chen",
+        "phone": null,
+        "company": "LandfillCo Ltd",
+        "jobtitle": "CFO",
+        "lifecyclestage": "lead",
+        "lead_score": 42,
+        "properties": {},
+        "created_at": "2025-05-20T08:00:00Z",
+        "updated_at": "2025-06-12T11:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "pending",
+        "payment_retry_count": null,
+        "lifetime_value": 0.0,
+        "notes": "Landfill Tax compliance inquiry"
+      },
+      {
+        "id": "c4",
+        "email": "d.reyes@oldvendor.com",
+        "firstname": "Dana",
+        "lastname": "Reyes",
+        "phone": null,
+        "company": "OldVendor Inc",
+        "jobtitle": "CEO",
+        "lifecyclestage": "subscriber",
+        "lead_score": 10,
+        "properties": {},
+        "created_at": "2023-01-10T00:00:00Z",
+        "updated_at": "2024-01-01T00:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": "overdue",
+        "payment_retry_count": null,
+        "lifetime_value": 0.0,
+        "notes": "Distractor - no active engagement"
+      }
+    ],
+    "companies": [
+      {
+        "id": "co1",
+        "name": "HM Treasury",
+        "domain": "treasury.gov.uk",
+        "industry": "Government",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 0.0,
+        "employee_count": 5000,
+        "properties": {},
+        "created_at": "2024-09-01T00:00:00Z",
+        "updated_at": "2025-06-01T00:00:00Z"
+      },
+      {
+        "id": "co2",
+        "name": "National Wealth Fund",
+        "domain": "nwf.gov.uk",
+        "industry": "Government Investment",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 0.0,
+        "employee_count": 200,
+        "properties": {},
+        "created_at": "2024-10-01T00:00:00Z",
+        "updated_at": "2025-05-15T00:00:00Z"
+      },
+      {
+        "id": "co3",
+        "name": "LandfillCo Ltd",
+        "domain": "landfillco.uk",
+        "industry": "Waste Management",
+        "phone": null,
+        "city": "Manchester",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "lead",
+        "annual_revenue": 12000000.0,
+        "employee_count": 350,
+        "properties": {},
+        "created_at": "2025-05-01T00:00:00Z",
+        "updated_at": "2025-06-10T00:00:00Z"
+      },
+      {
+        "id": "co4",
+        "name": "OldVendor Inc",
+        "domain": "oldvendor.com",
+        "industry": "IT Services",
+        "phone": null,
+        "city": "Bristol",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "subscriber",
+        "annual_revenue": 500000.0,
+        "employee_count": 25,
+        "properties": {},
+        "created_at": "2022-06-01T00:00:00Z",
+        "updated_at": "2024-01-01T00:00:00Z"
+      }
+    ],
+    "deals": [
+      {
+        "id": "d1",
+        "dealname": "AB24 Policy Costings Advisory",
+        "dealstage": "closed-won",
+        "pipeline": "Consulting",
+        "amount": 350000.0,
+        "closedate": "2024-12-15T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "associated_company_ids": [
+          "co1"
+        ],
+        "description": "Full Autumn Budget 2024 policy costings analysis, Table 5.1 format",
+        "properties": {},
+        "created_at": "2024-10-05T00:00:00Z",
+        "updated_at": "2024-12-15T00:00:00Z",
+        "days_in_stage": 0
+      },
+      {
+        "id": "d2",
+        "dealname": "B25 Distributional Impact Study",
+        "dealstage": "negotiation",
+        "pipeline": "Consulting",
+        "amount": 280000.0,
+        "closedate": "2025-08-01T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c2"
+        ],
+        "associated_company_ids": [
+          "co2"
+        ],
+        "description": "Household income-decile impact analysis for Budget 2025 measures, 2028-29",
+        "properties": {},
+        "created_at": "2025-04-01T00:00:00Z",
+        "updated_at": "2025-06-11T00:00:00Z",
+        "days_in_stage": 12
+      },
+      {
+        "id": "d3",
+        "dealname": "Landfill Tax Compliance Review",
+        "dealstage": "prospecting",
+        "pipeline": "Advisory",
+        "amount": 45000.0,
+        "closedate": "2025-09-15T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c3"
+        ],
+        "associated_company_ids": [
+          "co3"
+        ],
+        "description": "Landfill Tax lower rate increase from 1 April 2026 - compliance readiness",
+        "properties": {},
+        "created_at": "2025-05-22T00:00:00Z",
+        "updated_at": "2025-06-12T00:00:00Z",
+        "days_in_stage": 5
+      },
+      {
+        "id": "d4",
+        "dealname": "Legacy IT Migration (Distractor)",
+        "dealstage": "closed-lost",
+        "pipeline": "IT",
+        "amount": 80000.0,
+        "closedate": "2024-02-01T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c4"
+        ],
+        "associated_company_ids": [
+          "co4"
+        ],
+        "description": "OldVendor migration - lost to competitor",
+        "properties": {},
+        "created_at": "2023-11-01T00:00:00Z",
+        "updated_at": "2024-02-01T00:00:00Z",
+        "days_in_stage": 0
+      },
+      {
+        "id": "deal5",
+        "dealname": "AB24 Table 5.1 - Supplementary Costing",
+        "dealstage": "Open",
+        "pipeline": "Consulting",
+        "amount": 45000.0,
+        "closedate": null,
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [],
+        "associated_company_ids": [],
+        "description": null,
+        "properties": {},
+        "created_at": "2025-05-28T09:00:00Z",
+        "updated_at": "2025-05-28T09:00:00Z",
+        "days_in_stage": null
+      }
+    ],
+    "tickets": [
+      {
+        "id": "t1",
+        "subject": "Invoice INV-2025-0042 payment query",
+        "content": null,
+        "hs_pipeline": "0",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "MEDIUM",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "properties": {},
+        "created_at": "2025-06-09T10:00:00Z",
+        "updated_at": "2025-06-10T08:00:00Z",
+        "company_name": "HM Treasury",
+        "company_phone": null,
+        "customer_email": null,
+        "complexity": "low",
+        "notes": null
+      },
+      {
+        "id": "t2",
+        "subject": "Calendar sync issue for B25 project",
+        "content": null,
+        "hs_pipeline": "0",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "LOW",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "c2"
+        ],
+        "properties": {},
+        "created_at": "2025-06-11T14:00:00Z",
+        "updated_at": "2025-06-11T14:00:00Z",
+        "company_name": "National Wealth Fund",
+        "company_phone": null,
+        "customer_email": null,
+        "complexity": "low",
+        "notes": null
+      }
+    ],
+    "engagements": [
+      {
+        "id": "e1",
+        "engagement_type": "NOTE",
+        "body": "AB24 Table 5.1 delivered. All 6 fiscal years validated.",
+        "timestamp": "2024-12-10T16:00:00Z",
+        "associated_contact_ids": [
+          "c1"
+        ],
+        "associated_company_ids": [],
+        "associated_deal_ids": [
+          "d1"
+        ],
+        "created_at": "2024-12-10T16:00:00Z"
+      },
+      {
+        "id": "e2",
+        "engagement_type": "MEETING",
+        "body": "B25 distributional analysis kickoff - decile methodology agreed",
+        "timestamp": "2025-06-05T10:00:00Z",
+        "associated_contact_ids": [
+          "c2"
+        ],
+        "associated_company_ids": [],
+        "associated_deal_ids": [
+          "d2"
+        ],
+        "created_at": "2025-06-05T10:00:00Z"
+      },
+      {
+        "id": "e3",
+        "engagement_type": "EMAIL",
+        "body": "Sent Landfill Tax briefing to Mark Chen re: 1 April 2026 rate change",
+        "timestamp": "2025-06-12T09:00:00Z",
+        "associated_contact_ids": [
+          "c3"
+        ],
+        "associated_company_ids": [],
+        "associated_deal_ids": [
+          "d3"
+        ],
+        "created_at": "2025-06-12T09:00:00Z"
+      },
+      {
+        "id": "eng4",
+        "engagement_type": "NOTE",
+        "body": "Supplementary costings for welfare fraud staffing measure, Table 5.1 row 14. AB24 Table 5.1 - Supplementary Costing (Welfare Fraud Staffing).",
+        "timestamp": "2026-12-02T22:09:32.974502",
+        "associated_contact_ids": [],
+        "associated_company_ids": [],
+        "associated_deal_ids": [],
+        "created_at": "2025-05-28T09:00:00Z"
+      }
+    ]
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [],
+    "messages": [],
+    "users": [],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [
+      {
+        "contact_id": "x1",
+        "name": "HM Treasury",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "accounts@treasury.gov.uk",
+        "account_number": null,
+        "company_number": null,
+        "contact_number": null,
+        "phone": null,
+        "is_customer": true,
+        "is_supplier": false,
+        "contact_status": "ACTIVE",
+        "tax_number": null,
+        "address_line1": null,
+        "address_city": "London",
+        "address_region": null,
+        "address_postal_code": null,
+        "address_country": "UK",
+        "updated_date": "2025-06-01T00:00:00Z"
+      },
+      {
+        "contact_id": "x2",
+        "name": "National Wealth Fund",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "finance@nwf.gov.uk",
+        "account_number": null,
+        "company_number": null,
+        "contact_number": null,
+        "phone": null,
+        "is_customer": true,
+        "is_supplier": false,
+        "contact_status": "ACTIVE",
+        "tax_number": null,
+        "address_line1": null,
+        "address_city": "London",
+        "address_region": null,
+        "address_postal_code": null,
+        "address_country": "UK",
+        "updated_date": "2025-05-01T00:00:00Z"
+      },
+      {
+        "contact_id": "x3",
+        "name": "LandfillCo Ltd",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "ap@landfillco.uk",
+        "account_number": null,
+        "company_number": null,
+        "contact_number": null,
+        "phone": null,
+        "is_customer": true,
+        "is_supplier": false,
+        "contact_status": "ACTIVE",
+        "tax_number": null,
+        "address_line1": null,
+        "address_city": "Manchester",
+        "address_region": null,
+        "address_postal_code": null,
+        "address_country": "UK",
+        "updated_date": "2025-06-01T00:00:00Z"
+      },
+      {
+        "contact_id": "x4",
+        "name": "OldVendor Inc",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "billing@oldvendor.com",
+        "account_number": null,
+        "company_number": null,
+        "contact_number": null,
+        "phone": null,
+        "is_customer": false,
+        "is_supplier": true,
+        "contact_status": "PENDING",
+        "tax_number": null,
+        "address_line1": null,
+        "address_city": "Bristol",
+        "address_region": null,
+        "address_postal_code": null,
+        "address_country": "UK",
+        "updated_date": "2024-01-01T00:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "invoice_id": "inv1",
+        "invoice_number": "INV-2025-0042",
+        "type": "ACCREC",
+        "contact_name": "HM Treasury",
+        "contact_id": "x1",
+        "status": "AUTHORISED",
+        "date": "2025-06-01",
+        "due_date": "2025-07-01",
+        "total": "87500.0",
+        "sub_total": "72916.67",
+        "total_tax": "14583.33",
+        "amount_due": "87500.0",
+        "amount_paid": "0",
+        "currency_code": "GBP",
+        "line_amount_types": "Exclusive",
+        "line_item_code": null,
+        "line_description": "AB24 policy costings - Q2 milestone",
+        "line_quantity": "1",
+        "line_unit_amount": "0",
+        "line_account_code": null,
+        "line_tax_type": null,
+        "reference": null,
+        "url": null,
+        "sent_to_contact": false,
+        "updated_date": "2025-06-01T00:00:00Z"
+      },
+      {
+        "invoice_id": "inv2",
+        "invoice_number": "INV-2025-0043",
+        "type": "ACCREC",
+        "contact_name": "National Wealth Fund",
+        "contact_id": "x2",
+        "status": "AUTHORISED",
+        "date": "2025-06-05",
+        "due_date": "2025-07-05",
+        "total": "62000.0",
+        "sub_total": "51666.67",
+        "total_tax": "10333.33",
+        "amount_due": "62000.0",
+        "amount_paid": "0",
+        "currency_code": "GBP",
+        "line_amount_types": "Exclusive",
+        "line_item_code": null,
+        "line_description": "B25 distributional study - kickoff fee",
+        "line_quantity": "1",
+        "line_unit_amount": "0",
+        "line_account_code": null,
+        "line_tax_type": null,
+        "reference": null,
+        "url": null,
+        "sent_to_contact": false,
+        "updated_date": "2025-06-05T00:00:00Z"
+      },
+      {
+        "invoice_id": "inv3",
+        "invoice_number": "INV-2025-0044",
+        "type": "ACCREC",
+        "contact_name": "LandfillCo Ltd",
+        "contact_id": "x3",
+        "status": "DRAFT",
+        "date": "2025-06-12",
+        "due_date": "2025-07-12",
+        "total": "12500.0",
+        "sub_total": "10416.67",
+        "total_tax": "2083.33",
+        "amount_due": "12500.0",
+        "amount_paid": "0",
+        "currency_code": "GBP",
+        "line_amount_types": "Exclusive",
+        "line_item_code": null,
+        "line_description": "Landfill Tax advisory - initial assessment",
+        "line_quantity": "1",
+        "line_unit_amount": "0",
+        "line_account_code": null,
+        "line_tax_type": null,
+        "reference": null,
+        "url": null,
+        "sent_to_contact": false,
+        "updated_date": "2025-06-12T00:00:00Z"
+      }
+    ],
+    "bills": [
+      {
+        "invoice_id": "b1",
+        "invoice_number": "BILL-2025-0012",
+        "type": "ACCPAY",
+        "contact_name": "OldVendor Inc",
+        "contact_id": "x4",
+        "status": "AUTHORISED",
+        "date": "2025-05-01",
+        "due_date": "2025-06-01",
+        "total": "4500.0",
+        "sub_total": "3750.0",
+        "total_tax": "750.0",
+        "amount_due": "4500.0",
+        "currency_code": "GBP",
+        "line_amount_types": "Exclusive",
+        "line_description": "Legacy data licence (distractor)",
+        "line_quantity": "1",
+        "line_unit_amount": "0",
+        "line_account_code": null,
+        "updated_date": "2025-05-01T00:00:00Z"
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "p1",
+        "payment_type": "ACCPAYMENT",
+        "invoice_number": "INV-2025-0042",
+        "invoice_id": "inv1",
+        "account_name": "Bank",
+        "account_id": null,
+        "amount": "87500.0",
+        "date": "2025-06-10",
+        "status": "AUTHORISED",
+        "reference": null,
+        "is_reconciled": true,
+        "currency_code": "GBP",
+        "updated_date": "2025-06-10T00:00:00Z"
+      }
+    ],
+    "bank_transactions": [
+      {
+        "bank_transaction_id": "bt1",
+        "type": "DEPOSIT",
+        "contact_name": "HM Treasury",
+        "contact_id": "x1",
+        "bank_account_name": "Main Operating",
+        "bank_account_id": null,
+        "total": "87500.0",
+        "date": "2025-06-10",
+        "status": "RECONCILED",
+        "reference": "INV-2025-0042",
+        "currency_code": "GBP",
+        "is_reconciled": true,
+        "line_description": null,
+        "line_amount": "0",
+        "updated_date": "2025-06-10T00:00:00Z"
+      }
+    ],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [
+      {
+        "item_id": "i1",
+        "code": "CONSULT-STD",
+        "name": "Standard Consulting (per day)",
+        "description": null,
+        "purchase_description": null,
+        "is_sold": true,
+        "is_purchased": false,
+        "is_tracked_as_inventory": false,
+        "sales_unit_price": "2500.0",
+        "purchase_unit_price": "0",
+        "quantity_on_hand": "0",
+        "total_cost_pool": "0",
+        "sales_account_code": null,
+        "purchase_account_code": null,
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "item_id": "i2",
+        "code": "CONSULT-SENIOR",
+        "name": "Senior Partner (per day)",
+        "description": null,
+        "purchase_description": null,
+        "is_sold": true,
+        "is_purchased": false,
+        "is_tracked_as_inventory": false,
+        "sales_unit_price": "4500.0",
+        "purchase_unit_price": "0",
+        "quantity_on_hand": "0",
+        "total_cost_pool": "0",
+        "sales_account_code": null,
+        "purchase_account_code": null,
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "employees": [
+      {
+        "employee_id": "emp1",
+        "first_name": "Alex",
+        "last_name": "Turner",
+        "middle_names": null,
+        "title": null,
+        "email": "a.turner@summitpartners.co.uk",
+        "job_title": "Managing Partner",
+        "phone": null,
+        "mobile": null,
+        "gender": null,
+        "date_of_birth": null,
+        "status": "ACTIVE",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "employee_id": "emp2",
+        "first_name": "Priya",
+        "last_name": "Sharma",
+        "middle_names": null,
+        "title": null,
+        "email": "p.sharma@summitpartners.co.uk",
+        "job_title": "Senior Analyst",
+        "phone": null,
+        "mobile": null,
+        "gender": null,
+        "date_of_birth": null,
+        "status": "ACTIVE",
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "accounts": [
+      {
+        "account_id": "acc1",
+        "code": "200",
+        "name": "Accounts Receivable",
+        "type": "CURRENT_ASSET",
+        "status": "ACTIVE",
+        "description": null,
+        "tax_type": null,
+        "currency_code": "GBP",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "account_id": "acc2",
+        "code": "400",
+        "name": "Consulting Revenue",
+        "type": "INCOME",
+        "status": "ACTIVE",
+        "description": null,
+        "tax_type": null,
+        "currency_code": "GBP",
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "purchase_orders": [],
+    "quotes": [
+      {
+        "quote_id": "q1",
+        "quote_number": "Q-2025-0089",
+        "contact_id": "x3",
+        "contact_name": "LandfillCo Ltd",
+        "status": "AUTHORISED",
+        "date": "2025-06-10",
+        "expiry_date": "2025-07-10",
+        "total": "45000.0",
+        "currency_code": "GBP",
+        "title": "Landfill Tax Compliance Advisory",
+        "summary": null,
+        "reference": null,
+        "terms": null,
+        "updated_date": "2025-06-10T00:00:00Z"
+      }
+    ]
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

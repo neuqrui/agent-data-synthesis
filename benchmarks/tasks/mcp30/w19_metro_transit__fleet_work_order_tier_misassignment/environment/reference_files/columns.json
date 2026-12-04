@@ -1,0 +1,43 @@
+{
+  "spreadsheet_id": "ss1",
+  "worksheet_id": "ws1",
+  "format_version": "v2",
+  "columns": [
+    {
+      "name": "Date",
+      "type": "date",
+      "format": "YYYY-MM-DD"
+    },
+    {
+      "name": "Fiscal Year",
+      "type": "string",
+      "format": "FY YYYY"
+    },
+    {
+      "name": "Core Bus",
+      "type": "integer",
+      "unit": "percent"
+    },
+    {
+      "name": "Metro",
+      "type": "integer",
+      "unit": "percent"
+    },
+    {
+      "name": "Light Rail",
+      "type": "integer",
+      "unit": "percent"
+    },
+    {
+      "name": "MARC",
+      "type": "integer",
+      "unit": "percent"
+    },
+    {
+      "name": "Mobility/Taxi Access",
+      "type": "integer",
+      "unit": "percent"
+    }
+  ],
+  "notes": "v2 format: integer percentages (85 = 85%). v1 (deprecated): decimal fractions (0.85 = 85%)."
+}

@@ -1,0 +1,5 @@
+name = "w11_cobalt_hr__docusign_workspace_template_envelope_mapping_audit"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w11_cobalt_hr"
+docker_image = "office-mcp-synth:1"

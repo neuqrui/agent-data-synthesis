@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "07d7fccd8d14d4aa9b5b-07d7fccd8d14d4aa9b5b"
+source = "screened-public-files"
+template = "d3_investment_financial_advisory.md"
+seed = "07d7fccd8d14d4aa9b5b"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

@@ -1,0 +1,369 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "A01_file",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "Deliverable workbook exists with the exact pinned filename and is a valid xlsx.",
+      "path": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "min_bytes": 5000,
+      "valid_format": true
+    },
+    {
+      "id": "A02_ef_shape",
+      "type": "table_shape",
+      "weight": 3,
+      "description": "Extracted_Figures holds exactly the 43 G1 body rows with the 13 source columns plus Caveat.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "exact_rows": 43,
+      "required_columns": [
+        "Question",
+        "Response Breakdown",
+        "Change between July to Sept 2024 and July to Sept 2025",
+        "July to Sept 2025 Percentage",
+        "Lower estimate of July to Sept 2025 percentage",
+        "Upper estimate of July to Sept 2025 percentage",
+        "July to Sept 2025 Count",
+        "July to Sept 2025 Base",
+        "July to Sept 2024 Percentage",
+        "Lower estimate of July to Sept 2024 percentage",
+        "Upper estimate of July to Sept 2024 percentage",
+        "July to Sept 2024 Count",
+        "July to Sept 2024 Base",
+        "Caveat"
+      ]
+    },
+    {
+      "id": "A03_headline_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Headline holiday row carried with published weighted values and bases.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Question": "Taken a holiday in England in the last 12 months" },
+      "expected": {
+        "Change between July to Sept 2024 and July to Sept 2025": "No Change",
+        "July to Sept 2025 Percentage": 61.6150684296798,
+        "July to Sept 2025 Count": 6347,
+        "July to Sept 2025 Base": 9842,
+        "July to Sept 2024 Percentage": 60.8340373658694,
+        "July to Sept 2024 Count": 5587,
+        "July to Sept 2024 Base": 8778,
+        "Caveat": "-"
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A04_place_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Place-stayed row carries its own (different) base, not the headline base.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "City or large town" },
+      "expected": {
+        "July to Sept 2025 Percentage": 23.9746047885875,
+        "July to Sept 2025 Count": 1559,
+        "July to Sept 2025 Base": 6303,
+        "July to Sept 2024 Percentage": 23.8079314879635,
+        "July to Sept 2024 Count": 1325,
+        "July to Sept 2024 Base": 5536
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A05_increase_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "The single Increase row (1 to 2 nights) carried with both years' values.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "1 to 2 nights" },
+      "expected": {
+        "Change between July to Sept 2024 and July to Sept 2025": "Increase",
+        "July to Sept 2025 Percentage": 37.2659075771604,
+        "July to Sept 2025 Base": 6336,
+        "July to Sept 2024 Percentage": 33.783985113071,
+        "July to Sept 2024 Base": 5571
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A06_note1_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Note 1 transport row carried with 2025 values and the Note 1 caveat.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "Car", "Question": "Mode of transport used to get to holiday in England [Note 1]" },
+      "expected": {
+        "July to Sept 2025 Percentage": 80.9243365701517,
+        "July to Sept 2025 Count": 5144,
+        "July to Sept 2025 Base": 6325,
+        "Caveat": "Note 1: new question in 2025/26, no 2024 comparison"
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A07_cultural_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Cross-modal cultural-site visit block carried for both years.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "Total" },
+      "expected": {
+        "July to Sept 2025 Percentage": 43.4962268595435,
+        "July to Sept 2025 Count": 2892,
+        "July to Sept 2025 Base": 6331,
+        "July to Sept 2024 Percentage": 44.4803056717945,
+        "July to Sept 2024 Count": 2551,
+        "July to Sept 2024 Base": 5569
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A08_barrier_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Top barrier row carried with both years' values and the barriers base.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "I cannot afford it" },
+      "expected": {
+        "July to Sept 2025 Percentage": 35.3194255793952,
+        "July to Sept 2025 Base": 3019,
+        "July to Sept 2024 Percentage": 35.8948471016867,
+        "July to Sept 2024 Base": 2590
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A09_coastal_row",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Largest point-mover among No Change rows (traditional coastal town) carried for both years.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Response Breakdown": "Traditional coastal or seaside town" },
+      "expected": {
+        "July to Sept 2025 Percentage": 33.0485871677683,
+        "July to Sept 2024 Percentage": 31.1417639741021
+      },
+      "abs_tol": 0.005
+    },
+    {
+      "id": "A10_caveat_count",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "description": "Exactly 18 rows carry the Note 1 caveat (the two transport blocks).",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "op": "count_where",
+      "where": { "Caveat": "Note 1: new question in 2025/26, no 2024 comparison" },
+      "expected": 18
+    },
+    {
+      "id": "A11_increase_count",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "description": "Exactly one row is labelled Increase in the carried Change column.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "op": "count_where",
+      "where": { "Change between July to Sept 2024 and July to Sept 2025": "Increase" },
+      "expected": 1
+    },
+    {
+      "id": "A12_nochange_count",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "description": "Exactly 24 rows are labelled No Change (18 Note 1 rows carry no label).",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "op": "count_where",
+      "where": { "Change between July to Sept 2024 and July to Sept 2025": "No Change" },
+      "expected": 24
+    },
+    {
+      "id": "A13_cc_shape",
+      "type": "table_shape",
+      "weight": 3,
+      "description": "Computed_Checks holds one row per extracted row with the ten check columns.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "exact_rows": 43,
+      "required_columns": [
+        "Question",
+        "Response Breakdown",
+        "CI ordering 2025",
+        "CI ordering 2024",
+        "Unweighted rate 2025 (count / base x 100)",
+        "Match unweighted vs published 2025",
+        "Unweighted rate 2024 (count / base x 100)",
+        "Match unweighted vs published 2024",
+        "Label vs interval check",
+        "Note vs null check"
+      ]
+    },
+    {
+      "id": "A14_ci25_all_pass",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "description": "CI ordering (lower <= point <= upper) passes on all 43 rows for 2025.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "CI ordering 2025": "Pass" },
+      "expected": 43
+    },
+    {
+      "id": "A15_ci24_pass",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "description": "CI ordering passes on all 25 comparable 2024 rows (18 are N/A).",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "CI ordering 2024": "Pass" },
+      "expected": 25
+    },
+    {
+      "id": "A16_nomatch25",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "description": "Unweighted count/base does not reproduce the published weighted percentage on 42 of 43 rows.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "Match unweighted vs published 2025": "No Match" },
+      "expected": 42
+    },
+    {
+      "id": "A17_match25",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "description": "Exactly one incidental unweighted-vs-published match in 2025.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "Match unweighted vs published 2025": "Match" },
+      "expected": 1
+    },
+    {
+      "id": "A18_label_match",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "description": "Change label agrees with the 95% CI overlap test on all 25 comparable rows.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "Label vs interval check": "Match" },
+      "expected": 25
+    },
+    {
+      "id": "A19_label_nc",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "description": "The 18 Note 1 rows are treated as not comparable in the label check.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "Label vs interval check": "Not comparable" },
+      "expected": 18
+    },
+    {
+      "id": "A20_note_null",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "description": "Note marker and null 2024 columns agree on all 43 rows.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "op": "count_where",
+      "where": { "Note vs null check": "Match" },
+      "expected": 43
+    },
+    {
+      "id": "A21_formulas",
+      "type": "xlsx_formula_present",
+      "weight": 2,
+      "description": "Unweighted rates are live formulas, not pasted values.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Computed_Checks",
+      "min_formula_cells": 43
+    },
+    {
+      "id": "A22_findings_patterns",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Findings name the missing digital table, the weighted/unweighted distinction, and Note 1.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "patterns": ["G2", "weighted", "unweighted", "Note 1"]
+    },
+    {
+      "id": "A23_headline_2024",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Findings cite the 2024 headline participation rate.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "value": 60.83,
+      "abs_tol": 0.1,
+      "near_keywords": ["2024"]
+    },
+    {
+      "id": "A24_shorter_trips",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Findings quantify the only significant movement (1 to 2 nights, +3.48pp).",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "value": 3.48,
+      "abs_tol": 0.05,
+      "near_keywords": ["nights"]
+    },
+    {
+      "id": "A25_cultural_rate",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Findings cite the 2025 cultural-site visit rate.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "value": 43.5,
+      "abs_tol": 0.1,
+      "near_keywords": ["cultural"]
+    },
+    {
+      "id": "A26_top_barrier",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Findings cite the 2025 top barrier rate.",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "value": 35.32,
+      "abs_tol": 0.1,
+      "near_keywords": ["afford"]
+    },
+    {
+      "id": "A27_cross_file_headline",
+      "type": "cross_file_reconciles",
+      "weight": 2,
+      "description": "The headline figure quoted in the findings ties to the extracted 2025 percentage.",
+      "doc_file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "table_file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "where": { "Question": "Taken a holiday in England in the last 12 months" },
+      "column": "July to Sept 2025 Percentage",
+      "abs_tol": 0.1,
+      "near_keywords": ["holiday"]
+    },
+    {
+      "id": "A28_no_recompute_columns",
+      "type": "table_column_absent",
+      "weight": 1,
+      "description": "No recomputed or corrected percentage columns were introduced (fidelity guard).",
+      "file": "G1_Tourism_Release_Audit_Q2_2025-26.xlsx",
+      "sheet": "Extracted_Figures",
+      "patterns": ["recomputed", "corrected", "adjusted"]
+    }
+  ]
+}

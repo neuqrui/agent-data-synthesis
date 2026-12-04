@@ -1,0 +1,250 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "F1",
+      "type": "file_exists",
+      "weight": 1,
+      "path": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "min_bytes": 2000,
+      "description": "The sign-off memo (docx) exists and is a valid Office document"
+    },
+    {
+      "id": "F2",
+      "type": "file_exists",
+      "weight": 1,
+      "path": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "min_bytes": 500,
+      "description": "The machine-checkable audit CSV exists and parses"
+    },
+    {
+      "id": "S1",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "sections": ["Purpose and scope", "Data quality audit table", "Sign-off judgments", "Sign-off"],
+      "description": "Memo carries the numbered section structure in order (purpose/scope, audit table, per-table judgments, sign-off block)"
+    },
+    {
+      "id": "S2",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": [
+        "01-covid-vaccination-2023-11-02.ods",
+        "02-vaccination-response-rates-2023-11-02.ods",
+        "03-visiting-absences-2023-11-02.ods",
+        "Table 2",
+        "Table 3",
+        "Table 4",
+        "week ending 15 October 2023",
+        "2 November 2023"
+      ],
+      "description": "Memo names the three source files, the three staff tables, the week and the publication date"
+    },
+    {
+      "id": "S3",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["mandation", "note 1", "response rate", "suppressed", "underestimated"],
+      "description": "Memo engages the three data-quality conditions: mandation window (note 1), response rate, suppression, and the booster underestimation caveat"
+    },
+    {
+      "id": "S4",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["Data Quality Team", "Adult Social Care Statistics", "8 November 2023", "not for publication"],
+      "description": "Sign-off block carries author, team, date and internal-use status"
+    },
+    {
+      "id": "M1",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["85.8", "88.8", "46.6"],
+      "description": "All three full-primary-course coverage figures appear (all staff 85.8, directly employed 88.8, agency 46.6)"
+    },
+    {
+      "id": "M2",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["4.2", "4.5", "0.8"],
+      "description": "All three autumn-booster coverage figures appear (all staff 4.2, directly employed 4.5, agency 0.8) - the agency booster is published, not suppressed"
+    },
+    {
+      "id": "M3",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["3.7"],
+      "description": "Flu coverage figure 3.7% appears"
+    },
+    {
+      "id": "M4",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["508,843", "472,358", "36,485"],
+      "description": "All three staff population counts appear (all staff, directly employed, agency)"
+    },
+    {
+      "id": "M5",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["99.6", "97.3"],
+      "description": "The two care-home response rates appear (full primary course 99.6, booster/flu 97.3)"
+    },
+    {
+      "id": "M6",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["81.7"],
+      "description": "The 1 October booster response rate 81.7% appears, evidencing the response-rate climb into the mandation window"
+    },
+    {
+      "id": "T1",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "exact_rows": 9,
+      "required_columns": ["Source table", "Staff group", "Vaccine", "Published value (%)", "Staff population", "Response rate condition", "Suppression status", "Mandation window", "Quotable", "Rationale"],
+      "description": "Audit CSV has exactly 9 rows (3 staff groups x 3 vaccines) and the ten required columns"
+    },
+    {
+      "id": "T2",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 2", "Staff group": "All staff", "Vaccine": "Full primary course"},
+      "expected": {"Published value (%)": "85.8", "Staff population": "508,843"},
+      "description": "All-staff full primary course row ties to the published figures"
+    },
+    {
+      "id": "T3",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 2", "Staff group": "All staff", "Vaccine": "Autumn booster"},
+      "expected": {"Published value (%)": "4.2", "Staff population": "508,843"},
+      "description": "All-staff autumn booster row ties to the published figures"
+    },
+    {
+      "id": "T4",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 2", "Staff group": "All staff", "Vaccine": "Flu"},
+      "expected": {"Published value (%)": "3.7", "Staff population": "508,843"},
+      "description": "All-staff flu row ties to the published figures"
+    },
+    {
+      "id": "T5",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 3", "Staff group": "Directly employed", "Vaccine": "Full primary course"},
+      "expected": {"Published value (%)": "88.8", "Staff population": "472,358"},
+      "description": "Directly employed full primary course row ties to the published figures"
+    },
+    {
+      "id": "T6",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 3", "Staff group": "Directly employed", "Vaccine": "Autumn booster"},
+      "expected": {"Published value (%)": "4.5", "Staff population": "472,358"},
+      "description": "Directly employed autumn booster row ties to the published figures"
+    },
+    {
+      "id": "T7",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 3", "Staff group": "Directly employed", "Vaccine": "Flu"},
+      "expected": {"Published value (%)": "3.7", "Staff population": "472,358"},
+      "description": "Directly employed flu row ties to the published figures"
+    },
+    {
+      "id": "T8",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 4", "Staff group": "Agency", "Vaccine": "Full primary course"},
+      "expected": {"Published value (%)": "46.6", "Staff population": "36,485"},
+      "description": "Agency full primary course row ties to the published figures"
+    },
+    {
+      "id": "T9",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 4", "Staff group": "Agency", "Vaccine": "Autumn booster"},
+      "expected": {"Published value (%)": "0.8", "Staff population": "36,485"},
+      "description": "Agency autumn booster row carries the published 0.8% (not suppressed at national level for 15/10/2023)"
+    },
+    {
+      "id": "T10",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "where": {"Source table": "Table 4", "Staff group": "Agency", "Vaccine": "Flu"},
+      "expected": {"Published value (%)": "3.7", "Staff population": "36,485"},
+      "description": "Agency flu row carries the published 3.7% (not suppressed at national level for 15/10/2023)"
+    },
+    {
+      "id": "A1",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "op": "count_where",
+      "column": "Quotable",
+      "where": {"Quotable": "Yes with caveat"},
+      "expected": 7,
+      "description": "Exactly seven figures are quotable with caveat (booster and flu for all three staff groups, plus agency full primary course which inherits the provider-level response caveat)"
+    },
+    {
+      "id": "A2",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "op": "count_where",
+      "column": "Quotable",
+      "where": {"Quotable": "Yes"},
+      "expected": 2,
+      "description": "Exactly two figures are quotable as published (full primary course for all staff and directly employed staff)"
+    },
+    {
+      "id": "A3",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_audit_2023-11-08.csv",
+      "op": "count_where",
+      "column": "Quotable",
+      "where": {"Quotable": "No - figure not published"},
+      "expected": 0,
+      "description": "No figure is not-published: all nine national figures for the week ending 15 October 2023 are published (suppression is a local-authority-level / first-week phenomenon, not present in the national sign-off rows)"
+    },
+    {
+      "id": "N1",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["46.6% of 508", "4.2% of 472", "4.5% of 508", "agency staff response rate of 99.6% applies to agency"],
+      "description": "Negative guard: no cross-contamination of figures across staff groups or false agency-specific response-rate claim"
+    },
+    {
+      "id": "N2",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "care_home_staff_vaccination_signoff_2023-11-08.docx",
+      "patterns": ["trend analysis", "trajectory", "week-on-week increase"],
+      "description": "Negative guard: memo stays on the single cross-section, no trend commentary"
+    }
+  ]
+}

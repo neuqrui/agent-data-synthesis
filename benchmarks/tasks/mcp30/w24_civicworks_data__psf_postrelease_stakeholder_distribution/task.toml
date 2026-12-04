@@ -1,0 +1,5 @@
+name = "w24_civicworks_data__psf_postrelease_stakeholder_distribution"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w24_civicworks_data"
+docker_image = "office-mcp-synth:1"

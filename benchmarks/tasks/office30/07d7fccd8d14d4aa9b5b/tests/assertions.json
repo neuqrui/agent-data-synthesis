@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "f1",
+      "type": "file_exists",
+      "path": "dcms_sic_reference.csv",
+      "min_bytes": 2000,
+      "description": "SIC reference table exists and is non-trivial"
+    },
+    {
+      "id": "f2",
+      "type": "file_exists",
+      "path": "dcms_annual_gva.csv",
+      "min_bytes": 1000,
+      "description": "Normalized annual GVA series exists"
+    },
+    {
+      "id": "f3",
+      "type": "file_exists",
+      "path": "dcms_metrics.csv",
+      "min_bytes": 800,
+      "description": "Derived metrics file exists"
+    },
+    {
+      "id": "f4",
+      "type": "file_exists",
+      "path": "dcms_comparability_notes.md",
+      "min_bytes": 1500,
+      "description": "Comparability notes exist"
+    },
+    {
+      "id": "sic_shape",
+      "type": "table_shape",
+      "file": "dcms_sic_reference.csv",
+      "exact_rows": 52,
+      "required_columns": ["sector", "subsector", "sic07_code", "sic07_description", "shared_with_other_sector"],
+      "description": "SIC reference has 52 rows (51 mapping + Civil Society) and the required columns"
+    },
+    {
+      "id": "sic_ci_7021",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Creative Industries", "subsector": "Advertising and marketing", "sic07_code": "7021"},
+      "expected": {"sic07_description": "Public relations and communication activities", "shared_with_other_sector": "no"},
+      "description": "CI Advertising 7021 row present, not shared"
+    },
+    {
+      "id": "sic_ci_5911",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Creative Industries", "subsector": "Film, TV, video, radio and photography", "sic07_code": "5911"},
+      "expected": {"shared_with_other_sector": "yes"},
+      "description": "Shared code 5911 kept under Creative Industries and flagged yes"
+    },
+    {
+      "id": "sic_cs_5911",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Cultural Sector", "subsector": "Film, TV and Music", "sic07_code": "5911"},
+      "expected": {"shared_with_other_sector": "yes"},
+      "description": "Shared code 5911 also kept under Cultural Sector (not collapsed)"
+    },
+    {
+      "id": "sic_ci_3212",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Creative Industries", "subsector": "Crafts", "sic07_code": "3212"},
+      "expected": {"sic07_description": "Manufacture of jewellery and related articles", "shared_with_other_sector": "yes"},
+      "description": "CI Crafts 3212 row present and flagged shared"
+    },
+    {
+      "id": "sic_cs_3212",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Cultural Sector", "subsector": "Crafts", "sic07_code": "3212"},
+      "expected": {"shared_with_other_sector": "yes"},
+      "description": "Cultural Sector Crafts 3212 row present (disambiguated from CI Crafts)"
+    },
+    {
+      "id": "sic_cs_4763",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Cultural Sector", "subsector": "Film, TV and Music", "sic07_code": "4763"},
+      "expected": {"sic07_description": "Retail sale of music and video recordings in specialised stores", "shared_with_other_sector": "no"},
+      "description": "Retail code 4763 carried under Cultural Sector as published"
+    },
+    {
+      "id": "sic_civil_society",
+      "type": "table_row_matches",
+      "file": "dcms_sic_reference.csv",
+      "where": {"sector": "Civil Society"},
+      "expected": {"subsector": "", "sic07_code": ""},
+      "description": "Civil Society represented as a single non-SIC row with empty subsector and code"
+    },
+    {
+      "id": "sic_shared_count",
+      "type": "table_column_aggregate",
+      "file": "dcms_sic_reference.csv",
+      "op": "count_where",
+      "where": {"shared_with_other_sector": "yes"},
+      "expected": 32,
+      "description": "16 shared SIC codes x 2 sectors = 32 rows flagged shared"
+    },
+    {
+      "id": "gva_shape",
+      "type": "table_shape",
+      "file": "dcms_annual_gva.csv",
+      "exact_rows": 25,
+      "required_columns": ["series", "type", "parent_sector", "gva_2019", "gva_2020", "gva_2021", "gva_2022", "gva_2023_r"],
+      "description": "GVA series has 25 rows (7 sectors + 18 subsectors) and required columns incl. gva_2023_r"
+    },
+    {
+      "id": "gva_ci",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Creative Industries", "type": "sector"},
+      "expected": {"gva_2019": 111257, "gva_2020": 103496, "gva_2021": 113616, "gva_2022": 124526, "gva_2023_r": 124297},
+      "description": "Creative Industries sector values tie to source Table 2"
+    },
+    {
+      "id": "gva_civil_society",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Civil Society", "type": "sector"},
+      "expected": {"gva_2019": 20721, "gva_2020": 18148, "gva_2021": 20738, "gva_2022": 22322, "gva_2023_r": 22894},
+      "description": "Civil Society sector values tie to source Table 2"
+    },
+    {
+      "id": "gva_all_dcms",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "All DCMS (excl Tourism)", "type": "sector"},
+      "expected": {"gva_2019": 156140, "gva_2020": 140293, "gva_2021": 154943, "gva_2022": 169152, "gva_2023_r": 169650},
+      "description": "All DCMS (excl Tourism) series name normalised (no note marker) and values tie to source"
+    },
+    {
+      "id": "gva_uk",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "UK", "type": "sector"},
+      "expected": {"gva_2019": 2146797, "gva_2020": 1932851, "gva_2021": 2095636, "gva_2022": 2187941, "gva_2023_r": 2195275},
+      "description": "UK series values tie to source Table 2"
+    },
+    {
+      "id": "gva_gambling",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Gambling", "type": "sector"},
+      "expected": {"gva_2019": 6235, "gva_2020": 4840, "gva_2021": 4925, "gva_2022": 4906, "gva_2023_r": 4696},
+      "description": "Gambling sector values tie to source Table 2"
+    },
+    {
+      "id": "gva_cs_crafts",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Crafts", "parent_sector": "Cultural Sector"},
+      "expected": {"type": "subsector", "gva_2019": 381, "gva_2020": 397, "gva_2021": 396, "gva_2022": 367, "gva_2023_r": 386},
+      "description": "Cultural Sector Crafts (source 'Crafts2') renamed and disambiguated by parent sector, values tie to source"
+    },
+    {
+      "id": "gva_ci_crafts",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Crafts", "parent_sector": "Creative Industries"},
+      "expected": {"type": "subsector", "gva_2019": 381, "gva_2020": 397, "gva_2021": 396, "gva_2022": 367, "gva_2023_r": 386},
+      "description": "Creative Industries Crafts row present and disambiguated by parent sector"
+    },
+    {
+      "id": "gva_filmtv",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Film, TV, radio and photography", "parent_sector": "Creative Industries"},
+      "expected": {"gva_2019": 20110, "gva_2020": 17754, "gva_2021": 19918, "gva_2022": 20771, "gva_2023_r": 20463},
+      "description": "CI Film/TV subsector values tie to source Table 2"
+    },
+    {
+      "id": "gva_historic_sites",
+      "type": "table_row_matches",
+      "file": "dcms_annual_gva.csv",
+      "where": {"series": "Operation of historical sites and similar visitor attractions", "parent_sector": "Cultural Sector"},
+      "expected": {"gva_2019": 653, "gva_2020": 511, "gva_2021": 625, "gva_2022": 703, "gva_2023_r": 764},
+      "description": "Cultural Sector historical-sites subsector values tie to source Table 2"
+    },
+    {
+      "id": "met_shape",
+      "type": "table_shape",
+      "file": "dcms_metrics.csv",
+      "exact_rows": 24,
+      "required_columns": ["series", "parent_sector", "cagr_2019_2023_pct", "change_2020_vs_2019_pct", "change_2023_vs_2022_pct", "share_of_all_dcms_2023_pct", "share_of_uk_2023_pct"],
+      "description": "Metrics file has 24 rows (6 headline + 18 subsectors) and the required columns"
+    },
+    {
+      "id": "met_ci",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "Creative Industries"},
+      "expected": {"cagr_2019_2023_pct": 2.8, "change_2020_vs_2019_pct": -7.0, "change_2023_vs_2022_pct": -0.2, "share_of_all_dcms_2023_pct": 73.3, "share_of_uk_2023_pct": 5.7},
+      "abs_tol": 0.1,
+      "description": "Creative Industries derived metrics correct (CAGR, YoY changes, shares)"
+    },
+    {
+      "id": "met_civil_society",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "Civil Society"},
+      "expected": {"cagr_2019_2023_pct": 2.5, "change_2020_vs_2019_pct": -12.4, "change_2023_vs_2022_pct": 2.6, "share_of_all_dcms_2023_pct": 13.5, "share_of_uk_2023_pct": 1.0},
+      "abs_tol": 0.1,
+      "description": "Civil Society derived metrics correct"
+    },
+    {
+      "id": "met_gambling",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "Gambling"},
+      "expected": {"cagr_2019_2023_pct": -6.8, "change_2020_vs_2019_pct": -22.4, "change_2023_vs_2022_pct": -4.3, "share_of_all_dcms_2023_pct": 2.8, "share_of_uk_2023_pct": 0.2},
+      "abs_tol": 0.1,
+      "description": "Gambling derived metrics correct (only headline series in decline over the full period)"
+    },
+    {
+      "id": "met_sport",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "Sport"},
+      "expected": {"cagr_2019_2023_pct": 0.0, "change_2020_vs_2019_pct": -24.6, "change_2023_vs_2022_pct": 3.1, "share_of_all_dcms_2023_pct": 10.9, "share_of_uk_2023_pct": 0.8},
+      "abs_tol": 0.1,
+      "description": "Sport derived metrics correct"
+    },
+    {
+      "id": "met_all_dcms",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "All DCMS (excl Tourism)"},
+      "expected": {"cagr_2019_2023_pct": 2.1, "change_2020_vs_2019_pct": -10.1, "change_2023_vs_2022_pct": 0.3, "share_of_all_dcms_2023_pct": 100.0, "share_of_uk_2023_pct": 7.7},
+      "abs_tol": 0.1,
+      "description": "All DCMS derived metrics correct (share of itself 100)"
+    },
+    {
+      "id": "met_arts",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "Arts", "parent_sector": "Cultural Sector"},
+      "expected": {"cagr_2019_2023_pct": 5.2, "change_2020_vs_2019_pct": -32.5, "change_2023_vs_2022_pct": 13.5, "share_of_all_dcms_2023_pct": 6.3, "share_of_uk_2023_pct": 0.5},
+      "abs_tol": 0.1,
+      "description": "Cultural Sector Arts subsector metrics correct"
+    },
+    {
+      "id": "met_it",
+      "type": "table_row_matches",
+      "file": "dcms_metrics.csv",
+      "where": {"series": "IT, software and computer services", "parent_sector": "Creative Industries"},
+      "expected": {"cagr_2019_2023_pct": 4.4, "change_2020_vs_2019_pct": 0.0, "change_2023_vs_2022_pct": -1.1, "share_of_all_dcms_2023_pct": 31.2, "share_of_uk_2023_pct": 2.4},
+      "abs_tol": 0.1,
+      "description": "CI IT/software subsector metrics correct"
+    },
+    {
+      "id": "notes_patterns",
+      "type": "doc_contains_all",
+      "file": "dcms_comparability_notes.md",
+      "patterns": ["2022 chained volume prices", "not directly comparable", "Tourism", "provisional", "revised", "overlap", "rounding", "NPISH", "4763", "2019 prices"],
+      "description": "Notes cover price basis, Tourism exclusion, provisional status, overlap, rounding, NPISH, 4763 flag"
+    },
+    {
+      "id": "notes_overlap_metric",
+      "type": "doc_contains_metric",
+      "file": "dcms_comparability_notes.md",
+      "value": 36322,
+      "near_keywords": ["2023"],
+      "window": 160,
+      "description": "Notes state the 2023 sector-overlap amount (sum of five named sectors minus All DCMS)"
+    },
+    {
+      "id": "notes_residual_ci_2019",
+      "type": "doc_contains_metric",
+      "file": "dcms_comparability_notes.md",
+      "value": -130,
+      "near_keywords": ["2019"],
+      "window": 160,
+      "description": "Notes document the Creative Industries 2019 tie-out residual (-130)"
+    },
+    {
+      "id": "notes_residual_cs_2023",
+      "type": "doc_contains_metric",
+      "file": "dcms_comparability_notes.md",
+      "value": 23,
+      "near_keywords": ["2023", "Cultural"],
+      "window": 160,
+      "description": "Notes document the Cultural Sector 2023 tie-out residual (+23)"
+    },
+    {
+      "id": "notes_residual_ci_2020",
+      "type": "doc_contains_metric",
+      "file": "dcms_comparability_notes.md",
+      "value": 42,
+      "near_keywords": ["2020"],
+      "window": 160,
+      "description": "Notes document the Creative Industries 2020 tie-out residual (+42)"
+    },
+    {
+      "id": "reconcile_all_dcms",
+      "type": "cross_file_reconciles",
+      "doc_file": "dcms_comparability_notes.md",
+      "table_file": "dcms_annual_gva.csv",
+      "where": {"series": "All DCMS (excl Tourism)"},
+      "column": "gva_2023_r",
+      "near_keywords": ["2023"],
+      "window": 160,
+      "description": "All DCMS 2023 level cited in the notes reconciles with the GVA table"
+    },
+    {
+      "id": "neg_crafts2",
+      "type": "doc_not_contains",
+      "file": "dcms_*.csv",
+      "patterns": ["Crafts2"],
+      "case_sensitive": true,
+      "description": "Authoring residue 'Crafts2' must not survive into the data CSVs (the Cultural Sector Crafts subsector must be renamed to Crafts)"
+    }
+  ]
+}

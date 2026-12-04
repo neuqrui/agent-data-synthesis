@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.75, "rubric": 0.25 },
+  "assertions": [
+    {
+      "id": "sql-exists",
+      "type": "file_exists",
+      "path": "lng_station_pull.sql",
+      "min_bytes": 200,
+      "weight": 1,
+      "description": "Reference PostGIS query file present with the exact contract name."
+    },
+    {
+      "id": "md-exists",
+      "type": "file_exists",
+      "path": "lng_station_lineage.md",
+      "min_bytes": 2000,
+      "weight": 1,
+      "description": "Markdown lineage document present with the exact contract name."
+    },
+    {
+      "id": "sql-core",
+      "type": "doc_contains_all",
+      "file": "lng_station_pull.sql",
+      "patterns": ["md_af_station", "the_geom", "ST_X", "ST_Y", "fuel_type_code", "LNG", "43631", "63663"],
+      "weight": 3,
+      "description": "Query targets the registered table, derives coordinates from the geometry via ST_ functions, filters on fuel_type_code = LNG and both station ids as plain integers."
+    },
+    {
+      "id": "sql-no-overfetch",
+      "type": "doc_not_contains",
+      "file": "lng_station_pull.sql",
+      "patterns": ["SELECT *"],
+      "weight": 1,
+      "description": "Query selects the populated fields explicitly rather than over-fetching all 40 columns."
+    },
+    {
+      "id": "md-fieldnames-populated",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["the_geom", "objectid", "fuel_type_code", "station_name", "street_address", "intersection_directions", "city", "state", "zip", "station_phone", "status_code", "expected_date", "groups_with_access_code", "access_days_time", "cards_accepted", "geocode_status", "latitude", "longitude", "date_last_confirmed", "id", "updated_at", "owner_type_code", "ng_vehicle_class"],
+      "weight": 2,
+      "description": "Field table carries the database field names of all 23 populated columns."
+    },
+    {
+      "id": "md-fieldnames-null",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["plus4", "bd_blends", "ng_fill_type_code", "ng_psi", "ev_level1_evse_num", "ev_level2_evse_num", "ev_dc_fast_count", "ev_other_info", "ev_network", "ev_network_web", "federal_agency_id", "federal_agency_name", "open_date", "hydrogen_status_link", "lpg_primary", "e85_blender_pump", "ev_connector_types"],
+      "weight": 2,
+      "description": "Field table carries the database field names of all 17 all-null columns."
+    },
+    {
+      "id": "md-displaynames",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["Station ID", "Alternative Fuel Type", "CNG PSI Pressures", "NG Vehicle Class", "Date Expected to Open", "Groups with Access", "Accuracy Level of Station Coordinates"],
+      "weight": 1,
+      "description": "Field table also carries the dictionary display names (the CSV/XML keying difference is the document's spine)."
+    },
+    {
+      "id": "md-entities",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["Clean Energy - Northeast Flying J #784", "Clean Energy - Hagerstown Pilot #179", "row-75ev.x5sw.aryr", "row-wm2n.vgcg.iyit", "00000000-0000-0000-8408-17538CD1B2D3", "00000000-0000-0000-A59D-530836421580", "p79m-kxb9"],
+      "weight": 3,
+      "description": "Both station names, both Socrata row _id and _uuid pairs, and the view id survive into the document."
+    },
+    {
+      "id": "md-epochs",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["1481760000", "1465948800", "1452124800"],
+      "weight": 2,
+      "description": "The XML epoch encodings are named in the date-normalization mapping."
+    },
+    {
+      "id": "md-canonical-dates",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["2016-12-15", "2016-06-15", "2016-01-07", "2016-06-20", "2016-01-13"],
+      "weight": 2,
+      "description": "Decoded canonical dates for expected_date (both rows), date_last_confirmed, and updated_at (both rows) are present."
+    },
+    {
+      "id": "md-coverage-23-of-40",
+      "type": "doc_contains_metric",
+      "file": "lng_station_lineage.md",
+      "value": 23,
+      "near_keywords": ["40"],
+      "window": 120,
+      "weight": 2,
+      "description": "Populated-vs-null coverage reported as 23 of 40 columns."
+    },
+    {
+      "id": "md-expected-rowcount",
+      "type": "doc_contains_metric",
+      "file": "lng_station_lineage.md",
+      "value": 2,
+      "near_keywords": ["row"],
+      "window": 120,
+      "weight": 1,
+      "description": "How-to-run section states the expected row count of the reference query."
+    },
+    {
+      "id": "md-coded-values",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["planned", "heavy-duty", "200-8"],
+      "weight": 2,
+      "description": "Coded values interpreted: status P = planned, ng_vehicle_class HD = heavy-duty, geocode_status 200-8."
+    },
+    {
+      "id": "md-howtorun",
+      "type": "doc_contains_all",
+      "file": "lng_station_lineage.md",
+      "patterns": ["psql", "lng_station_pull.sql"],
+      "weight": 1,
+      "description": "How-to-run names the tool (psql) and the companion query file."
+    },
+    {
+      "id": "md-no-placeholders",
+      "type": "doc_not_contains",
+      "file": "lng_station_lineage.md",
+      "patterns": ["TODO", "FIXME", "TBD"],
+      "weight": 1,
+      "description": "No placeholder residue in the delivered document."
+    }
+  ]
+}

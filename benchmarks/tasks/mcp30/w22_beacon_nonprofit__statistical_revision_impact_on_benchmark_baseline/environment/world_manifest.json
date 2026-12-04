@@ -1,0 +1,29 @@
+{
+  "world_id": "w22_beacon_nonprofit",
+  "company_name": "Beacon Community Grants Foundation",
+  "industry": "Non-Profit & Public Grantmaking",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "airtable",
+          "google_sheets",
+          "quickbooks",
+          "gmail",
+          "slack"
+        ],
+        "distractor_app": "zendesk",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

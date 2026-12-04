@@ -1,0 +1,1192 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T18:00:47.249382Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "xero",
+      "docusign",
+      "gmail",
+      "google_calendar",
+      "notion"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "na-001",
+          "action_key": "create_page",
+          "params": {
+            "title": "Budget 2025 Policy Costings Summary",
+            "parent_id": "page-hv-root",
+            "properties": {
+              "type": "select",
+              "value": "Active"
+            }
+          },
+          "created_at": "2025-11-04T10:00:00Z"
+        },
+        {
+          "id": "na-002",
+          "action_key": "create_page",
+          "params": {
+            "title": "Landfill Tax Rate Change - Client Brief",
+            "parent_id": "page-hv-root",
+            "properties": {
+              "type": "select",
+              "value": "Draft"
+            }
+          },
+          "created_at": "2025-11-11T09:00:00Z"
+        }
+      ],
+      "update_page": [
+        {
+          "id": "na-003",
+          "action_key": "update_page",
+          "params": {
+            "page_id": "page-hv-0412",
+            "properties": {
+              "status": "In Progress",
+              "deadline": "2025-12-15"
+            }
+          },
+          "created_at": "2025-11-12T14:00:00Z"
+        }
+      ]
+    }
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [
+      {
+        "id": "env-001",
+        "created_date_time": "2025-11-03T09:00:00Z",
+        "last_modified_date_time": "2025-11-05T14:30:00Z",
+        "envelope_id": "env-001",
+        "status": "completed",
+        "sent_date_time": "2025-11-03T09:05:00Z",
+        "delivered_date_time": "2025-11-03T09:10:00Z",
+        "completed_date_time": "2025-11-05T14:30:00Z",
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": "2025-11-05T14:30:00Z",
+        "description": "Mutual NDA for RO fund advisory",
+        "email_subject": "NDA - Meridian Energy Ltd",
+        "email_blurb": "Sign mutual NDA for RO advisory.",
+        "template_id": "tpl-001",
+        "sender": {
+          "user_name": "Sarah Vance",
+          "user_id": "usr-sv",
+          "email": "svance@harborvance.law"
+        },
+        "signers": [
+          {
+            "recipient_id": "r1",
+            "name": "James Meridian",
+            "email": "jmeridian@meridianenergy.com",
+            "status": "completed",
+            "routing_order": "1",
+            "role_name": "Client Signatory"
+          }
+        ],
+        "cc_recipients": [
+          {
+            "recipient_id": "r2",
+            "name": "Tom Harbor",
+            "email": "tharbor@harborvance.law",
+            "routing_order": "2"
+          }
+        ],
+        "custom_fields": {
+          "matter_ref": "HV-2025-0412"
+        },
+        "documents": [
+          {
+            "document_id": "doc-001",
+            "name": "NDA_Meridian.pdf",
+            "document_type": "pdf",
+            "order": "1",
+            "pages": "4"
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": false,
+        "allow_view_history": true
+      },
+      {
+        "id": "env-002",
+        "created_date_time": "2025-11-10T11:00:00Z",
+        "last_modified_date_time": "2025-11-10T11:00:00Z",
+        "envelope_id": "env-002",
+        "status": "sent",
+        "sent_date_time": "2025-11-10T11:02:00Z",
+        "delivered_date_time": "2025-11-10T11:05:00Z",
+        "completed_date_time": null,
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": "2025-11-10T11:05:00Z",
+        "description": "Landfill Tax lower-rate increase advisory",
+        "email_subject": "Engagement - Landfill Tax Compliance",
+        "email_blurb": "Review and sign.",
+        "template_id": "tpl-002",
+        "sender": {
+          "user_name": "Sarah Vance",
+          "user_id": "usr-sv",
+          "email": "svance@harborvance.law"
+        },
+        "signers": [
+          {
+            "recipient_id": "r3",
+            "name": "Diana Kowalski",
+            "email": "dkowalski@greenwaste.co.uk",
+            "status": "sent",
+            "routing_order": "1",
+            "role_name": "Client Signatory"
+          }
+        ],
+        "cc_recipients": [],
+        "custom_fields": {
+          "matter_ref": "HV-2025-0418"
+        },
+        "documents": [
+          {
+            "document_id": "doc-002",
+            "name": "Engagement_LandfillTax.pdf",
+            "document_type": "pdf",
+            "order": "1",
+            "pages": "8"
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": true,
+        "allow_view_history": true
+      },
+      {
+        "id": "env-003",
+        "created_date_time": "2025-10-20T08:00:00Z",
+        "last_modified_date_time": "2025-10-22T16:00:00Z",
+        "envelope_id": "env-003",
+        "status": "voided",
+        "sent_date_time": "2025-10-20T08:01:00Z",
+        "delivered_date_time": "2025-10-20T08:03:00Z",
+        "completed_date_time": null,
+        "voided_date_time": "2025-10-22T16:00:00Z",
+        "voided_reason": "Client withdrew",
+        "declined_date_time": null,
+        "status_changed_date_time": "2025-10-22T16:00:00Z",
+        "description": "Voided retainer",
+        "email_subject": "Retainer - Fuel Duty Impact",
+        "email_blurb": "Voided.",
+        "template_id": null,
+        "sender": {
+          "user_name": "Tom Harbor",
+          "user_id": "usr-th",
+          "email": "tharbor@harborvance.law"
+        },
+        "signers": [],
+        "cc_recipients": [],
+        "custom_fields": {
+          "matter_ref": "HV-2025-0399"
+        },
+        "documents": [],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": false,
+        "allow_markup": false,
+        "allow_view_history": true
+      }
+    ],
+    "templates": [
+      {
+        "id": "tpl-001",
+        "created_date_time": "2024-01-15T10:00:00Z",
+        "last_modified_date_time": "2025-06-01T09:00:00Z",
+        "template_id": "tpl-001",
+        "name": "Mutual NDA - Standard",
+        "description": "Standard mutual NDA",
+        "email_subject": "Please sign: Mutual NDA",
+        "email_blurb": "Attached NDA for review.",
+        "folder_id": "fld-1",
+        "folder_name": "Templates",
+        "owner": {
+          "user_name": "Sarah Vance",
+          "user_id": "usr-sv",
+          "email": "svance@harborvance.law"
+        },
+        "documents": [
+          {
+            "document_id": "tdoc-1",
+            "name": "NDA_Template.pdf",
+            "order": "1"
+          }
+        ],
+        "recipients": [
+          {
+            "recipient_id": "tr1",
+            "role_name": "Client Signatory",
+            "name": null,
+            "email": null,
+            "routing_order": "1"
+          }
+        ],
+        "page_count": "4",
+        "shared": true,
+        "is_active": true,
+        "last_used": "2025-11-03T09:00:00Z",
+        "fields": [],
+        "uri": null,
+        "folder_uri": null
+      },
+      {
+        "id": "tpl-002",
+        "created_date_time": "2024-03-01T10:00:00Z",
+        "last_modified_date_time": "2025-09-15T14:00:00Z",
+        "template_id": "tpl-002",
+        "name": "Engagement Letter - Regulatory Advisory",
+        "description": "Standard engagement letter",
+        "email_subject": "Engagement Letter",
+        "email_blurb": "Please review and sign.",
+        "folder_id": "fld-1",
+        "folder_name": "Templates",
+        "owner": {
+          "user_name": "Tom Harbor",
+          "user_id": "usr-th",
+          "email": "tharbor@harborvance.law"
+        },
+        "documents": [
+          {
+            "document_id": "tdoc-2",
+            "name": "Engagement_Letter.pdf",
+            "order": "1"
+          }
+        ],
+        "recipients": [
+          {
+            "recipient_id": "tr2",
+            "role_name": "Client Signatory",
+            "name": null,
+            "email": null,
+            "routing_order": "1"
+          }
+        ],
+        "page_count": "8",
+        "shared": true,
+        "is_active": true,
+        "last_used": "2025-11-10T11:00:00Z",
+        "fields": [],
+        "uri": null,
+        "folder_uri": null
+      }
+    ],
+    "workspaces": [
+      {
+        "id": "ws-001",
+        "created_date_time": "2025-11-01T08:00:00Z",
+        "last_modified_date_time": "2025-11-12T10:00:00Z",
+        "workspace_id": "ws-001",
+        "name": "Budget 2025 Advisory",
+        "description": "Budget 2025 policy costings advisory",
+        "status": "active",
+        "members": [
+          {
+            "user_id": "usr-sv",
+            "user_name": "Sarah Vance",
+            "email": "svance@harborvance.law",
+            "role": "owner"
+          },
+          {
+            "user_id": "usr-th",
+            "user_name": "Tom Harbor",
+            "email": "tharbor@harborvance.law",
+            "role": "editor"
+          }
+        ],
+        "documents": [
+          {
+            "document_id": "wdoc-1",
+            "name": "Budget2025_Policy_Costings.pdf",
+            "file_type": "pdf"
+          },
+          {
+            "document_id": "wdoc-2",
+            "name": "Table_4_1_Budget2025.xlsx",
+            "file_type": "xlsx"
+          }
+        ],
+        "envelope_ids": [
+          "env-001",
+          "env-002"
+        ],
+        "owner_user_id": "usr-sv",
+        "owner_user_name": "Sarah Vance",
+        "uri": null
+      }
+    ],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "msg-001",
+        "thread_id": "thr-001",
+        "from_": "jmeridian@meridianenergy.com",
+        "from_name": "James Meridian",
+        "to": [
+          "svance@harborvance.law"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: RO Fund Advisory - NDA Signed",
+        "body_plain": "Hi Sarah, NDA signed and returned. Please proceed with the RO fund 75% Exchequer advisory. Regards, James",
+        "body_html": null,
+        "snippet": "NDA signed and returned",
+        "label_ids": [
+          "lbl-1",
+          "lbl-2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1762350000,
+        "internal_date": 1762350000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "msg-002",
+        "thread_id": "thr-002",
+        "from_": "dkowalski@greenwaste.co.uk",
+        "from_name": "Diana Kowalski",
+        "to": [
+          "svance@harborvance.law",
+          "tharbor@harborvance.law"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Landfill Tax lower rate increase - urgent query",
+        "body_plain": "We need clarification on the 1 April 2026 lower rate increase. Our waste volumes are 12,000 tonnes/yr. Please advise on compliance timeline.",
+        "body_html": null,
+        "snippet": "Landfill Tax lower rate increase",
+        "label_ids": [
+          "lbl-1",
+          "lbl-3"
+        ],
+        "attachment_ids": [
+          "att-001"
+        ],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1762868400,
+        "internal_date": 1762868400000000,
+        "size_estimate": 5120
+      },
+      {
+        "id": "msg-003",
+        "thread_id": "thr-003",
+        "from_": "tharbor@harborvance.law",
+        "from_name": "Tom Harbor",
+        "to": [
+          "svance@harborvance.law"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Internal: Budget 2025 costings review",
+        "body_plain": "Sarah, I have reviewed Table 4.1. The Renewables Obligation measure shows 1,200m in 2025-26 rising to 1,850m by 2030-31. Landfill Tax lower rate increase is 45m p.a. from 2026-27. Let us discuss at Monday standup.",
+        "body_html": null,
+        "snippet": "Budget 2025 costings review",
+        "label_ids": [
+          "lbl-4"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1762954800,
+        "internal_date": 1762954800000000,
+        "size_estimate": 1536
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl-1",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-2",
+        "name": "Meridian Energy",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#0d2145",
+        "text_color": "#ffffff",
+        "messages_total": 1,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl-3",
+        "name": "GreenWaste",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#0f703a",
+        "text_color": "#ffffff",
+        "messages_total": 1,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-4",
+        "name": "Internal",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#432070",
+        "text_color": "#ffffff",
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [
+      {
+        "id": "draft-001",
+        "message_id": "msg-002"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att-001",
+        "message_id": "msg-002",
+        "filename": "GreenWaste_volumes_2025.pdf",
+        "mime_type": "application/pdf",
+        "size": 198938,
+        "data": null
+      }
+    ],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [
+      {
+        "id": "cal-001",
+        "summary": "Harbor & Vance - Team",
+        "description": "Firm-wide calendar",
+        "access_role": "owner",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": true
+      },
+      {
+        "id": "cal-002",
+        "summary": "Client Meetings",
+        "description": "External client meetings",
+        "access_role": "owner",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": false
+      }
+    ],
+    "events": [
+      {
+        "id": "evt-001",
+        "calendarid": "cal-002",
+        "created": "2025-11-12T08:00:00Z",
+        "start__dateTime": "2025-11-14T10:00:00Z",
+        "end__dateTime": "2025-11-14T11:00:00Z",
+        "summary": "Landfill Tax Briefing - GreenWaste",
+        "description": "Discuss 1 Apr 2026 lower rate increase impact on 12,000t/yr volumes",
+        "location": "Client site, Manchester",
+        "all_day": false,
+        "attendees": [
+          "dkowalski@greenwaste.co.uk",
+          "tharbor@harborvance.law"
+        ],
+        "organizer_email": "svance@harborvance.law",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "5",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "popup"
+        ],
+        "reminders_minutes": 15,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-002",
+        "calendarid": "cal-001",
+        "created": "2025-11-12T09:00:00Z",
+        "start__dateTime": "2025-11-17T09:00:00Z",
+        "end__dateTime": "2025-11-17T09:30:00Z",
+        "summary": "Monday Standup - Budget 2025 Review",
+        "description": "Review Table 4.1 costings and RO fund advisory progress",
+        "location": "Conference Room A",
+        "all_day": false,
+        "attendees": [
+          "svance@harborvance.law",
+          "tharbor@harborvance.law"
+        ],
+        "organizer_email": "svance@harborvance.law",
+        "conferencing": true,
+        "recurrence_frequency": "weekly",
+        "recurrence_until": "2026-03-31T00:00:00",
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "1",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "popup"
+        ],
+        "reminders_minutes": 10,
+        "recurring": true,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-003",
+        "calendarid": "cal-002",
+        "created": "2025-11-13T10:00:00Z",
+        "start__dateTime": "2025-11-20T14:00:00Z",
+        "end__dateTime": "2025-11-20T15:30:00Z",
+        "summary": "RO Fund Advisory - Meridian Energy",
+        "description": "Present 75% Exchequer funding model for domestic RO share",
+        "location": "Harbor & Vance, London",
+        "all_day": false,
+        "attendees": [
+          "jmeridian@meridianenergy.com",
+          "svance@harborvance.law"
+        ],
+        "organizer_email": "svance@harborvance.law",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "tentative",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "3",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "popup"
+        ],
+        "reminders_minutes": 30,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      }
+    ]
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [],
+    "messages": [],
+    "users": [],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [
+      {
+        "contact_id": "c-001",
+        "name": "Meridian Energy Ltd",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "accounts@meridianenergy.com",
+        "account_number": null,
+        "company_number": "09876543",
+        "contact_number": "020 7946 0001",
+        "phone": null,
+        "is_customer": true,
+        "is_supplier": false,
+        "contact_status": "ACTIVE",
+        "tax_number": "GB123456789",
+        "address_line1": "12 Energy Way",
+        "address_city": "London",
+        "address_region": "Greater London",
+        "address_postal_code": "SW1A 1AA",
+        "address_country": "United Kingdom",
+        "updated_date": "2025-11-03T09:00:00Z"
+      },
+      {
+        "contact_id": "c-002",
+        "name": "GreenWaste Solutions",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "finance@greenwaste.co.uk",
+        "account_number": null,
+        "company_number": "08765432",
+        "contact_number": "0161 496 0002",
+        "phone": null,
+        "is_customer": true,
+        "is_supplier": false,
+        "contact_status": "ACTIVE",
+        "tax_number": "GB987654321",
+        "address_line1": "45 Industrial Park",
+        "address_city": "Manchester",
+        "address_region": "Greater Manchester",
+        "address_postal_code": "M1 2AB",
+        "address_country": "United Kingdom",
+        "updated_date": "2025-11-10T11:00:00Z"
+      },
+      {
+        "contact_id": "c-003",
+        "name": "HMRC",
+        "first_name": null,
+        "last_name": null,
+        "email_address": null,
+        "account_number": null,
+        "company_number": null,
+        "contact_number": null,
+        "phone": null,
+        "is_customer": false,
+        "is_supplier": true,
+        "contact_status": "ACTIVE",
+        "tax_number": null,
+        "address_line1": "HMRC PO Box 10000",
+        "address_city": "Isleworth",
+        "address_region": "London",
+        "address_postal_code": "TW7 9AS",
+        "address_country": "United Kingdom",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "contact_id": "c-004",
+        "name": "Meridian Energy Holdings",
+        "first_name": null,
+        "last_name": null,
+        "email_address": "info@meridianholdings.com",
+        "account_number": null,
+        "company_number": "09999999",
+        "contact_number": null,
+        "phone": null,
+        "is_customer": false,
+        "is_supplier": false,
+        "contact_status": "INACTIVE",
+        "tax_number": null,
+        "address_line1": "99 Old Street",
+        "address_city": "London",
+        "address_region": "Greater London",
+        "address_postal_code": "EC1V 9QQ",
+        "address_country": "United Kingdom",
+        "updated_date": "2024-06-01T00:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "invoice_id": "inv-001",
+        "invoice_number": "INV-2025-0142",
+        "type": "ACCREC",
+        "contact_name": "Meridian Energy Ltd",
+        "contact_id": "c-001",
+        "status": "PAID",
+        "date": "2025-11-05",
+        "due_date": "2025-12-05",
+        "total": "12500.0",
+        "sub_total": "10416.67",
+        "total_tax": "2083.33",
+        "amount_due": "0.0",
+        "amount_paid": "12500.0",
+        "currency_code": "GBP",
+        "line_amount_types": "TAX_INCLUSIVE",
+        "line_item_code": "SVC-RO",
+        "line_description": "Renewables Obligation advisory 25 hrs",
+        "line_quantity": "25",
+        "line_unit_amount": "500.0",
+        "line_account_code": "400",
+        "line_tax_type": "OUTPUT_TAX",
+        "reference": "HV-2025-0412",
+        "url": null,
+        "sent_to_contact": true,
+        "updated_date": "2025-11-20T10:00:00Z"
+      },
+      {
+        "invoice_id": "inv-002",
+        "invoice_number": "INV-2025-0148",
+        "type": "ACCREC",
+        "contact_name": "GreenWaste Solutions",
+        "contact_id": "c-002",
+        "status": "DUE",
+        "date": "2025-11-12",
+        "due_date": "2025-12-12",
+        "total": "8750.0",
+        "sub_total": "7291.67",
+        "total_tax": "1458.33",
+        "amount_due": "8750.0",
+        "amount_paid": "0.0",
+        "currency_code": "GBP",
+        "line_amount_types": "TAX_INCLUSIVE",
+        "line_item_code": "SVC-LT",
+        "line_description": "Landfill Tax compliance advisory 17.5 hrs",
+        "line_quantity": "17.5",
+        "line_unit_amount": "500.0",
+        "line_account_code": "400",
+        "line_tax_type": "OUTPUT_TAX",
+        "reference": "HV-2025-0418",
+        "url": null,
+        "sent_to_contact": true,
+        "updated_date": "2025-11-12T11:00:00Z"
+      }
+    ],
+    "bills": [
+      {
+        "invoice_id": "bill-001",
+        "invoice_number": "BILL-2025-0033",
+        "type": "ACCPAY",
+        "contact_name": "HMRC",
+        "contact_id": "c-003",
+        "status": "DUE",
+        "date": "2025-11-15",
+        "due_date": "2025-12-15",
+        "total": "4200.0",
+        "sub_total": "3500.0",
+        "total_tax": "700.0",
+        "amount_due": "4200.0",
+        "currency_code": "GBP",
+        "line_amount_types": "TAX_INCLUSIVE",
+        "line_description": "VAT payment Q4 2025",
+        "line_quantity": "1",
+        "line_unit_amount": "3500.0",
+        "line_account_code": "220",
+        "updated_date": "2025-11-15T09:00:00Z"
+      }
+    ],
+    "payments": [
+      {
+        "payment_id": "pay-001",
+        "payment_type": "ACCRECPAYMENT",
+        "invoice_number": "INV-2025-0148",
+        "invoice_id": null,
+        "account_name": null,
+        "account_id": "acc-001",
+        "amount": "8750.00",
+        "date": "2025-11-20",
+        "status": "AUTHORISED",
+        "reference": "GreenWaste payment - full amount received",
+        "is_reconciled": false,
+        "currency_code": "USD",
+        "updated_date": "2026-12-02T21:10:38.122018"
+      }
+    ],
+    "bank_transactions": [
+      {
+        "bank_transaction_id": "bt-001",
+        "type": "SPEND",
+        "contact_name": null,
+        "contact_id": "c-002",
+        "bank_account_name": null,
+        "bank_account_id": "acc-001",
+        "total": "8750.00",
+        "date": "2025-11-20",
+        "status": "AUTHORISED",
+        "reference": "GreenWaste Solutions INV-2025-0148",
+        "currency_code": "USD",
+        "is_reconciled": false,
+        "line_description": "Invoice INV-2025-0148 settlement",
+        "line_amount": "8750.00",
+        "updated_date": "2026-12-02T21:10:38.122025"
+      }
+    ],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [
+      {
+        "item_id": "itm-001",
+        "code": "SVC-RO",
+        "name": "RO Advisory (per hour)",
+        "description": "Renewables Obligation regulatory advisory",
+        "purchase_description": null,
+        "is_sold": true,
+        "is_purchased": false,
+        "is_tracked_as_inventory": false,
+        "sales_unit_price": "500.0",
+        "purchase_unit_price": "0.0",
+        "quantity_on_hand": "0",
+        "total_cost_pool": "0.0",
+        "sales_account_code": "400",
+        "purchase_account_code": null,
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "item_id": "itm-002",
+        "code": "SVC-LT",
+        "name": "Landfill Tax Advisory (per hour)",
+        "description": "Landfill Tax compliance and rate-change advisory",
+        "purchase_description": null,
+        "is_sold": true,
+        "is_purchased": false,
+        "is_tracked_as_inventory": false,
+        "sales_unit_price": "500.0",
+        "purchase_unit_price": "0.0",
+        "quantity_on_hand": "0",
+        "total_cost_pool": "0.0",
+        "sales_account_code": "400",
+        "purchase_account_code": null,
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "employees": [
+      {
+        "employee_id": "emp-001",
+        "first_name": "Sarah",
+        "last_name": "Vance",
+        "middle_names": null,
+        "title": "Ms",
+        "email": "svance@harborvance.law",
+        "job_title": "Managing Partner",
+        "phone": "020 7946 1000",
+        "mobile": null,
+        "gender": "F",
+        "date_of_birth": "1978-03-15",
+        "status": "ACTIVE",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "employee_id": "emp-002",
+        "first_name": "Tom",
+        "last_name": "Harbor",
+        "middle_names": null,
+        "title": "Mr",
+        "email": "tharbor@harborvance.law",
+        "job_title": "Senior Associate",
+        "phone": "020 7946 1001",
+        "mobile": null,
+        "gender": "M",
+        "date_of_birth": "1985-07-22",
+        "status": "ACTIVE",
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "accounts": [
+      {
+        "account_id": "acc-bank-1",
+        "code": "200",
+        "name": "Main Operating",
+        "type": "BANK",
+        "status": "ACTIVE",
+        "description": "Primary operating account",
+        "tax_type": null,
+        "currency_code": "GBP",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "account_id": "acc-rev-1",
+        "code": "400",
+        "name": "Professional Fees",
+        "type": "INCOME",
+        "status": "ACTIVE",
+        "description": "Legal advisory revenue",
+        "tax_type": "OUTPUT_TAX",
+        "currency_code": "GBP",
+        "updated_date": "2025-01-01T00:00:00Z"
+      },
+      {
+        "account_id": "acc-exp-1",
+        "code": "220",
+        "name": "VAT Payable",
+        "type": "LIABILITY",
+        "status": "ACTIVE",
+        "description": "VAT liability",
+        "tax_type": null,
+        "currency_code": "GBP",
+        "updated_date": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "purchase_orders": [],
+    "quotes": [
+      {
+        "quote_id": "q-001",
+        "quote_number": "Q-2025-0089",
+        "contact_id": "c-002",
+        "contact_name": "GreenWaste Solutions",
+        "status": "ACCEPTED",
+        "date": "2025-11-08",
+        "expiry_date": "2025-12-08",
+        "total": "8750.0",
+        "currency_code": "GBP",
+        "title": "Landfill Tax Advisory",
+        "summary": "17.5 hrs at 500 GBP/hr",
+        "reference": "HV-2025-0418",
+        "terms": "Net 30",
+        "updated_date": "2025-11-08T10:00:00Z"
+      }
+    ]
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

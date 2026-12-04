@@ -1,0 +1,5 @@
+name = "w19_metro_transit__fleet_work_order_tier_misassignment"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w19_metro_transit"
+docker_image = "office-mcp-synth:1"

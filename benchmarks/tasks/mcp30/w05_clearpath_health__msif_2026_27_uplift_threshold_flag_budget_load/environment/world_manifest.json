@@ -1,0 +1,29 @@
+{
+  "world_id": "w05_clearpath_health",
+  "company_name": "ClearPath Regional Clinics",
+  "industry": "Healthcare Operations & Clinics",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "bamboohr",
+          "zendesk",
+          "confluence",
+          "google_calendar",
+          "gmail"
+        ],
+        "distractor_app": "mailchimp",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "world_id": "w13_helios_pharma",
+  "company_name": "Helios Clinical Research Ops",
+  "industry": "Biotech & Clinical Trials",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "confluence",
+          "jira",
+          "google_drive",
+          "gmail",
+          "slack"
+        ],
+        "distractor_app": "hubspot",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

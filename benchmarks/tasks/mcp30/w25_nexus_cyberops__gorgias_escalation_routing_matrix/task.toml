@@ -1,0 +1,5 @@
+name = "w25_nexus_cyberops__gorgias_escalation_routing_matrix"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w25_nexus_cyberops"
+docker_image = "office-mcp-synth:1"

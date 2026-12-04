@@ -1,0 +1,1009 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:29:13.725569Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "notion",
+      "slack",
+      "google_calendar",
+      "google_sheets",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {
+      "create_cte_program_record": [
+        {
+          "id": "notion_22c95f1552f04572ac0d85af01948b1f",
+          "action_key": "create_cte_program_record",
+          "params": {
+            "school_dbn": "02M135",
+            "school_name": "The Urban Assembly School for Emergency Management",
+            "program_name": "Security and Protective Services, Other",
+            "industry_cluster": "Law and Public Safety",
+            "nysed_approval": "Non-Approved",
+            "enrolled_grades": "9,10,11",
+            "enrolled_count": 251
+          },
+          "created_at": "2026-06-14T10:00:00Z"
+        },
+        {
+          "id": "notion_7ae78c733c6c4921a2f0c2b0da90ca3e",
+          "action_key": "create_cte_program_record",
+          "params": {
+            "school_dbn": "02M507",
+            "school_name": "Urban Assembly Gateway School for Technology",
+            "program_name": "Computer Installation and Networking",
+            "industry_cluster": "Information Technology",
+            "nysed_approval": "Approved",
+            "enrolled_grades": "9,10,11,12",
+            "enrolled_count": 187
+          },
+          "created_at": "2026-06-14T10:05:00Z"
+        },
+        {
+          "id": "notion_cecd98d7327f4f8fb94b01e98fc0daea",
+          "action_key": "create_cte_program_record",
+          "params": {
+            "school_dbn": "17K705",
+            "school_name": "Hillcrest High School",
+            "program_name": "Advanced Manufacturing",
+            "industry_cluster": "Manufacturing",
+            "nysed_approval": "Approved",
+            "enrolled_grades": "10,11,12",
+            "enrolled_count": 94
+          },
+          "created_at": "2026-06-14T10:10:00Z"
+        }
+      ],
+      "update_enrollment": [
+        {
+          "id": "notion_48d9a136b3dd41cc8db4b7af3364ce11",
+          "action_key": "update_enrollment",
+          "params": {
+            "school_dbn": "01M015",
+            "school_name": "P.S. 015 Roberto Clemente",
+            "total_enrollment": 193,
+            "grades_3k_5": 193,
+            "grades_6_8": 0,
+            "grades_9_12": 0,
+            "pct_hispanic": 52.8,
+            "pct_swd": 22.3
+          },
+          "created_at": "2026-06-14T11:00:00Z"
+        }
+      ]
+    }
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "msg-001",
+        "thread_id": "thr-001",
+        "from_": "nysed@nysed.gov",
+        "from_name": "NYSED CTE Office",
+        "to": [
+          "dean.chen@brightleaf.edu"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "CTE Approval Update - 118 Schools / 282 Programs",
+        "body_plain": "Dear Dean Chen, 282 CTE programs across 118 schools reviewed. Programs <150 students remain Non-Approved. Urban Assembly Emergency Mgmt (02M135) Security program (251 students) pending final sign-off. Gateway Tech (02M507) Computer Installation (187) qualifies for Approved.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl-cte"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750000000,
+        "internal_date": 1750000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "msg-002",
+        "thread_id": "thr-002",
+        "from_": "finance@brightleaf.edu",
+        "from_name": "BrightLeaf Finance",
+        "to": [
+          "provost@brightleaf.edu",
+          "dean.chen@brightleaf.edu"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "SBSG 2026-27 October Allocations - £371 Rate",
+        "body_plain": "October 2026 SBSG ready. Rate: £371/eligible place × ACA. Components A(base)/B(growth)/C(special). NMSS at flat £371. Estate snapshot 15/09/2026. LA summary: Maintained + Academies + SURPs.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl-grants"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750100000,
+        "internal_date": 1750100000,
+        "size_estimate": 4096
+      },
+      {
+        "id": "msg-003",
+        "thread_id": "thr-003",
+        "from_": "salesforce-bot@external.com",
+        "from_name": "Salesforce Sync",
+        "to": [
+          "dean.chen@brightleaf.edu"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "CRM Lead Import - 47 Prospects (DISTRACTOR)",
+        "body_plain": "Automated CRM sync: 47 new leads. NOT related to CTE or SBSG operations.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl-spam"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750200000,
+        "internal_date": 1750200000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl-cte",
+        "name": "CTE-Approvals",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 12,
+        "messages_unread": 3
+      },
+      {
+        "id": "lbl-grants",
+        "name": "SBSG-Grants",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 8,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-spam",
+        "name": "Spam",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 45,
+        "messages_unread": 2
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "att-001",
+        "message_id": "msg-002",
+        "filename": "SBSG_2026_October_allocations.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 3417340,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "thr-001",
+        "message_ids": [
+          "msg-001"
+        ]
+      },
+      {
+        "id": "thr-002",
+        "message_ids": [
+          "msg-002"
+        ]
+      },
+      {
+        "id": "thr-003",
+        "message_ids": [
+          "msg-003"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [
+      {
+        "id": "cal-academic",
+        "summary": "BrightLeaf Academic Calendar",
+        "description": "CTE reviews, enrollment deadlines, grant cycles",
+        "access_role": "writer",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "America/New_York",
+        "primary": true
+      },
+      {
+        "id": "cal-sbsg",
+        "summary": "SBSG Grant Cycle 2026-27",
+        "description": "October 2026 allocation milestones",
+        "access_role": "reader",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": false
+      }
+    ],
+    "events": [
+      {
+        "id": "evt-cte-q3",
+        "calendarid": "cal-academic",
+        "created": null,
+        "start__dateTime": "2026-09-15T09:00:00Z",
+        "end__dateTime": "2026-09-15T12:00:00Z",
+        "summary": "CTE Program Approval Review Q3",
+        "description": "Review 282 CTE programs / 118 schools. Threshold: 150 enrolled min for Approved.",
+        "location": "Room 204, Admin Bldg",
+        "all_day": false,
+        "attendees": [
+          "dean.chen@brightleaf.edu",
+          "provost@brightleaf.edu"
+        ],
+        "organizer_email": "dean.chen@brightleaf.edu",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-sbsg-alloc",
+        "calendarid": "cal-sbsg",
+        "created": null,
+        "start__dateTime": "2026-10-01T08:00:00Z",
+        "end__dateTime": "2026-10-01T10:00:00Z",
+        "summary": "SBSG October 2026 Allocation Release",
+        "description": "£371/place × ACA. Estate snapshot 15/09/2026. Components A/B/C.",
+        "location": null,
+        "all_day": false,
+        "attendees": [
+          "finance@brightleaf.edu"
+        ],
+        "organizer_email": "finance@brightleaf.edu",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-legacy",
+        "calendarid": "cal-academic",
+        "created": null,
+        "start__dateTime": "2025-09-15T09:00:00Z",
+        "end__dateTime": "2025-09-15T11:00:00Z",
+        "summary": "Legacy CTE Review (SUPERSEDED - 100-student threshold)",
+        "description": "DO NOT USE. Old 100-student threshold no longer applies.",
+        "location": null,
+        "all_day": false,
+        "attendees": [],
+        "organizer_email": null,
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "cancelled",
+        "visibility": "private",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      }
+    ]
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss-cte-2026",
+        "title": "CTE Program Registry 2026-27",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "School DBN",
+          "School Name",
+          "CTE Program Name",
+          "Industry Cluster",
+          "Industry Partners",
+          "NYSED Approval",
+          "Enrolled Grades",
+          "Enrolled Count",
+          "Review Status"
+        ]
+      },
+      {
+        "id": "ss-sbsg-2026",
+        "title": "SBSG 2026-27 LA Allocations",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "LA Code",
+          "LA Name",
+          "Total Allocation",
+          "Maintained",
+          "Academies",
+          "SURPs",
+          "Rate GBP",
+          "ACA"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws-cte",
+        "spreadsheet_id": "ss-cte-2026",
+        "title": "CTE Programs",
+        "headers": [
+          "School DBN",
+          "School Name",
+          "CTE Program Name",
+          "Industry Cluster",
+          "Industry Partners",
+          "NYSED Approval",
+          "Enrolled Grades",
+          "Enrolled Count",
+          "Review Status"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "ws-sbsg",
+        "spreadsheet_id": "ss-sbsg-2026",
+        "title": "LA Summary",
+        "headers": [
+          "LA Code",
+          "LA Name",
+          "Total Allocation",
+          "Maintained",
+          "Academies",
+          "SURPs",
+          "Rate GBP",
+          "ACA"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "ccb3c56c1d484ba4afac8bde26e9428d",
+        "spreadsheet_id": "ss-cte-2026",
+        "worksheet_id": "ws-cte",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "4f474e12fdce4fc8a778cff21a481aeb",
+        "spreadsheet_id": "ss-cte-2026",
+        "worksheet_id": "ws-cte",
+        "row_id": 2,
+        "cells": {
+          "School DBN": "02M135",
+          "School Name": "The Urban Assembly School for Emergency Management",
+          "CTE Program Name": "Security and Protective Services, Other",
+          "Industry Cluster": "Law and Public Safety",
+          "Industry Partners": 0,
+          "NYSED Approval": "Non-Approved",
+          "Enrolled Grades": "9,10,11",
+          "Enrolled Count": 251,
+          "Review Status": ""
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "8961b5ccf49f4848990ade47a9bfb80d",
+        "spreadsheet_id": "ss-cte-2026",
+        "worksheet_id": "ws-cte",
+        "row_id": 3,
+        "cells": {
+          "School DBN": "02M507",
+          "School Name": "Urban Assembly Gateway School for Technology",
+          "CTE Program Name": "Computer Installation and Networking",
+          "Industry Cluster": "Information Technology",
+          "Industry Partners": 3,
+          "NYSED Approval": "Approved",
+          "Enrolled Grades": "9,10,11,12",
+          "Enrolled Count": 187,
+          "Review Status": ""
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "0951024f10bd4604b7f6564e965e3f4c",
+        "spreadsheet_id": "ss-cte-2026",
+        "worksheet_id": "ws-cte",
+        "row_id": 4,
+        "cells": {
+          "School DBN": "17K705",
+          "School Name": "Hillcrest High School",
+          "CTE Program Name": "Advanced Manufacturing",
+          "Industry Cluster": "Manufacturing",
+          "Industry Partners": 1,
+          "NYSED Approval": "Approved",
+          "Enrolled Grades": "10,11,12",
+          "Enrolled Count": 94,
+          "Review Status": ""
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "1f51cb3289ae4f28ba0da9c56ae79725",
+        "spreadsheet_id": "ss-sbsg-2026",
+        "worksheet_id": "ws-sbsg",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "89c891f352d547a0935cac37189fef1f",
+        "spreadsheet_id": "ss-sbsg-2026",
+        "worksheet_id": "ws-sbsg",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch-cte",
+        "name": "cte-program-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "CTE tracking: 282 programs, 118 schools, 105 unique",
+        "purpose": "Coordinate CTE approvals & enrollment",
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u-001",
+          "u-002",
+          "u-003"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch-sbsg",
+        "name": "sbsg-grant-cycle",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "SBSG 2026-27: £371 rate, ACA, Components A/B/C",
+        "purpose": "Grant allocation coordination",
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u-001",
+          "u-004"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "ch-crm",
+        "name": "salesforce-crm-sync",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "CRM integration (DISTRACTOR - not CTE/SBSG)",
+        "purpose": "Distractor",
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u-005"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": null,
+        "ts": "1750001000.000100",
+        "channel_id": "ch-cte",
+        "user_id": "u-001",
+        "text": "CTE approval threshold is 150 enrolled min. 02M135 Security (251) and 02M507 Computer Install (187) both qualify for Approved. Hillcrest (17K705) Advanced Mfg at 94 is Tier 3 - needs remediation.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750001100.000200",
+        "channel_id": "ch-cte",
+        "user_id": "u-002",
+        "text": "Registry confirmed: 282 rows, 118 unique schools, 105 unique programs. Clusters: Law/Public Safety, IT, Health, Manufacturing, Arts.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750001200.000300",
+        "channel_id": "ch-sbsg",
+        "user_id": "u-004",
+        "text": "SBSG Oct release: £371/place × ACA. Components A/B/C. NMSS flat £371 no ACA. FSM6≥40% triggers 15% Component C uplift. Estate: 15/09/2026.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750001300.000400",
+        "channel_id": "ch-crm",
+        "user_id": "u-005",
+        "text": "CRM sync: 47 leads imported. Ignore for CTE/SBSG.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "CRM Bot",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u-001",
+        "username": null,
+        "name": "Dr. Chen Wei",
+        "email": "dean.chen@brightleaf.edu",
+        "first_name": null,
+        "last_name": null,
+        "title": "Dean of CTE Programs",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/New_York",
+        "tz_label": null
+      },
+      {
+        "id": "u-002",
+        "username": null,
+        "name": "Maria Santos",
+        "email": "m.santos@brightleaf.edu",
+        "first_name": null,
+        "last_name": null,
+        "title": "CTE Data Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/New_York",
+        "tz_label": null
+      },
+      {
+        "id": "u-003",
+        "username": null,
+        "name": "James Okafor",
+        "email": "j.okafor@brightleaf.edu",
+        "first_name": null,
+        "last_name": null,
+        "title": "Program Coordinator",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/New_York",
+        "tz_label": null
+      },
+      {
+        "id": "u-004",
+        "username": null,
+        "name": "Sarah Lindqvist",
+        "email": "finance@brightleaf.edu",
+        "first_name": null,
+        "last_name": null,
+        "title": "Grants Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "u-005",
+        "username": null,
+        "name": "CRM Bot",
+        "email": "crm-bot@brightleaf.edu",
+        "first_name": null,
+        "last_name": null,
+        "title": "Salesforce Integration",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

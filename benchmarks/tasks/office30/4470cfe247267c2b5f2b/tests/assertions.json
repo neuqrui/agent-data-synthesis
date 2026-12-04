@@ -1,0 +1,571 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "file-exists",
+      "type": "file_exists",
+      "weight": 1,
+      "path": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "min_bytes": 5000,
+      "valid_format": true,
+      "description": "Deliverable workbook exists with the mandated filename and is a valid xlsx."
+    },
+    {
+      "id": "grid-shape",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "min_rows": 60,
+      "required_columns": ["Section", "Field ref", "Field", "Value", "Public record"],
+      "description": "Tab 1 'IN01 grid' exists with the required columns and a substantive number of field rows."
+    },
+    {
+      "id": "a1-name",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A1" },
+      "expected": { "Value": "HALCYON FIELD EQUIPMENT" },
+      "description": "A1 company name matches the mandate exactly."
+    },
+    {
+      "id": "a4-type",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A4" },
+      "expected": { "Value": "Private limited by guarantee" },
+      "description": "A4 company type is private limited by guarantee — the routing fact for the whole form."
+    },
+    {
+      "id": "a3-exemption",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A3" },
+      "expected": { "Value": "Ticked" },
+      "description": "A3 name-ending exemption ticked (eligibility verified against A4)."
+    },
+    {
+      "id": "a2-not-ticked",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A2" },
+      "expected": { "Value": "Not ticked" },
+      "description": "A2 restricted-words box not ticked — no sensitive or restricted words in the name."
+    },
+    {
+      "id": "a6-scotland",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A6" },
+      "expected": { "Value": "Scotland" },
+      "description": "A6 situation of registered office is Scotland."
+    },
+    {
+      "id": "a7-address",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A7" },
+      "expected": { "Value": "4 Faskine Court, 11 Faskine Road, Glasgow, G12 8QT, United Kingdom" },
+      "description": "A7 registered office address matches the mandate and is a Scottish address."
+    },
+    {
+      "id": "a8-articles",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A8" },
+      "expected": { "Value": "Option 1 — Private limited by guarantee" },
+      "description": "A8 articles: Option 1 model articles, private limited by guarantee box."
+    },
+    {
+      "id": "a9-not-completed",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A9" },
+      "expected": { "Value": "Not ticked" },
+      "description": "A9 restricted articles box not ticked."
+    },
+    {
+      "id": "a10-email",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A10" },
+      "expected": { "Value": "secretary@halcyonfield.co.uk", "Public record": "No" },
+      "description": "A10 registered email correct and flagged as not on the public record."
+    },
+    {
+      "id": "sic-1",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A5", "Field": "SIC code 1" },
+      "expected": { "Value": "26510" },
+      "description": "First SIC code from the mandate."
+    },
+    {
+      "id": "sic-2",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "A5", "Field": "SIC code 2" },
+      "expected": { "Value": "46520" },
+      "description": "Second SIC code from the mandate."
+    },
+    {
+      "id": "dob-split-present",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["Month and year of birth", "Date of birth (full)"],
+      "description": "The DOB split is present: month/year-only rows at D1/I1 and full-date rows at D3/I3."
+    },
+    {
+      "id": "d1-ellison",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 1)", "Field": "Surname" },
+      "expected": { "Value": "ELLISON" },
+      "description": "Director 1 surname ELLISON in the first D-block."
+    },
+    {
+      "id": "d1-ellison-dob-mo",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 1)", "Field": "Month and year of birth" },
+      "expected": { "Value": "03/1974", "Public record": "Yes" },
+      "description": "Director 1 DOB month/year split at D1 (month and year only, public record)."
+    },
+    {
+      "id": "d3-ellison-dob-full",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D3 (Director 1)", "Field": "Date of birth (full)" },
+      "expected": { "Value": "14 March 1974", "Public record": "No" },
+      "description": "Director 1 full DOB at D3, day suppressed from the public record."
+    },
+    {
+      "id": "d5-ellison-code",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D5 (Director 1)", "Field": "Companies House personal code" },
+      "expected": { "Value": "AB23-CD45-6789", "Public record": "No" },
+      "description": "Director 1 personal code carried across, suppressed from the public record."
+    },
+    {
+      "id": "d6-ellison-match",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D6 (Director 1)" },
+      "expected": { "Value": "Matches verified name" },
+      "description": "Director 1 D6: name matches verified name, no reason box ticked."
+    },
+    {
+      "id": "d1-macrae",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 2)", "Field": "Surname" },
+      "expected": { "Value": "MACRAE" },
+      "description": "Director 2 surname entered as MACRAE (submitted spelling, not the verified MacRae)."
+    },
+    {
+      "id": "d1-macrae-dob-mo",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 2)", "Field": "Month and year of birth" },
+      "expected": { "Value": "09/1981" },
+      "description": "Director 2 DOB month/year at D1."
+    },
+    {
+      "id": "d5-macrae-code",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D5 (Director 2)", "Field": "Companies House personal code" },
+      "expected": { "Value": "GH56-JK78-9012" },
+      "description": "Director 2 personal code carried across."
+    },
+    {
+      "id": "d6-macrae-preferred",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D6 (Director 2)" },
+      "expected": { "Value": "Does not match — Preferred name" },
+      "description": "Director 2 D6: mismatch answered with the 'Preferred name' reason."
+    },
+    {
+      "id": "d1-rathor-continuation",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 3)", "Field": "Surname" },
+      "expected": { "Value": "RATHOR" },
+      "description": "Third director present in a third D-block (the sec-d continuation block)."
+    },
+    {
+      "id": "d1-rathor-dob-mo",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D1 (Director 3)", "Field": "Month and year of birth" },
+      "expected": { "Value": "01/1990" },
+      "description": "Director 3 DOB month/year at D1, carried across the page break."
+    },
+    {
+      "id": "d3-rathor-dob-full",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D3 (Director 3)", "Field": "Date of birth (full)" },
+      "expected": { "Value": "05 January 1990" },
+      "description": "Director 3 full DOB at D3, carried across the page break."
+    },
+    {
+      "id": "d5-rathor-code",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D5 (Director 3)", "Field": "Companies House personal code" },
+      "expected": { "Value": "LM90-NP12-3456" },
+      "description": "Director 3 personal code carried across the page break."
+    },
+    {
+      "id": "d4-rathor-residential",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "D4 (Director 3)", "Field": "Usual residential address" },
+      "expected": { "Value": "22 Corstorphine Road, Edinburgh, EH12 6DP, United Kingdom", "Public record": "No" },
+      "description": "Director 3 usual residential address present and off the public record."
+    },
+    {
+      "id": "g1-sub1-amount",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "G1 (Subscriber 1)", "Field": "Amount guaranteed" },
+      "expected": { "Value": "GBP 100" },
+      "description": "G1 guarantee amount for subscriber 1."
+    },
+    {
+      "id": "g1-sub2-name",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "G1 (Subscriber 2)", "Field": "Surname" },
+      "expected": { "Value": "MACRAE" },
+      "description": "G1 subscriber 2 is IAN MACRAE."
+    },
+    {
+      "id": "g1-sub3-name",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "G1 (Subscriber 3)", "Field": "Surname" },
+      "expected": { "Value": "RATHOR" },
+      "description": "G1 subscriber 3 is PRIYA RATHOR."
+    },
+    {
+      "id": "h1-ticked",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "H1" },
+      "expected": { "Value": "Ticked" },
+      "description": "H1 statement of initial significant control ticked."
+    },
+    {
+      "id": "i1-psc-name",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "I1", "Field": "Surname" },
+      "expected": { "Value": "MACRAE" },
+      "description": "I1 PSC surname MACRAE (same person as Director 2)."
+    },
+    {
+      "id": "i6-psc-preferred",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "I6" },
+      "expected": { "Value": "Does not match — Preferred name" },
+      "description": "I6 PSC name mismatch answered consistently with D6 ('Preferred name')."
+    },
+    {
+      "id": "i8-firm-control",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "I8" },
+      "expected": { "Value": "Ticked" },
+      "description": "I8 firm-based control section ticked (control via Halcyon Partnerships)."
+    },
+    {
+      "id": "i8-box-significant-influence",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["significant influence or control over the company"],
+      "description": "The specific I8 box ticked is the significant-influence-or-control box — the only tickable one for a guarantee company, which has no issued shares for a percentage band."
+    },
+    {
+      "id": "i7-i9-not-completed",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["Direct control — not completed", "Control via trust — not completed"],
+      "description": "I7 (direct) and I9 (trust) control sections are recorded as not completed — firm-based control used instead."
+    },
+    {
+      "id": "i5-code-blank",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["EX-04"],
+      "description": "The I5 PSC personal code row cross-references the missing-value exception (EX-04) instead of carrying an invented code."
+    },
+    {
+      "id": "p1-auth-1",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "P1", "Field": "Subscriber authentication 1" },
+      "expected": { "Value": "RUTH ELLISON" },
+      "description": "P1 statement of compliance authenticated by subscriber 1."
+    },
+    {
+      "id": "p1-auth-2",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "P1", "Field": "Subscriber authentication 2" },
+      "expected": { "Value": "IAN MACRAE" },
+      "description": "P1 authenticated by subscriber 2."
+    },
+    {
+      "id": "p1-auth-3",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "P1", "Field": "Subscriber authentication 3" },
+      "expected": { "Value": "PRIYA RATHOR" },
+      "description": "P1 authenticated by subscriber 3 — every subscriber authenticates."
+    },
+    {
+      "id": "presenter-name",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["Morag Firth"],
+      "description": "Presenter information carried from the mandate."
+    },
+    {
+      "id": "where-to-send-cardiff",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "Where to send" },
+      "expected": { "Value": "Companies House, Crown Way, Cardiff, CF14 3UZ" },
+      "description": "Routing: despite the Scottish registered office, the form goes to the Cardiff main office."
+    },
+    {
+      "id": "filing-date",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "IN01 grid",
+      "where": { "Field ref": "Filing date" },
+      "expected": { "Value": "2 December 2026" },
+      "description": "Filing date from the mandate."
+    },
+    {
+      "id": "fee",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["GBP 76"],
+      "description": "The incorporation fee from the mandate is in the grid."
+    },
+    {
+      "id": "no-part3",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["Part 3", "F1", "F2", "F3"],
+      "description": "Part 3 (statement of capital, F1-F3) is absent — a guarantee company has no share capital."
+    },
+    {
+      "id": "no-invented-code",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["placeholder", "TBD", "to be confirmed", "unknown", "not provided"],
+      "description": "No placeholder or invented value stands in for the missing PSC personal code."
+    },
+    {
+      "id": "firm-named",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["Halcyon Partnerships", "significant influence or control"],
+      "description": "The controlling firm is named and the nature of the control it carries is recorded."
+    },
+    {
+      "id": "dob-full-dates-present",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["14 March 1974", "27 September 1981", "05 January 1990"],
+      "description": "All three full dates of birth (with day) are carried at D3/I3, distinct from the month/year-only values at D1/I1."
+    },
+    {
+      "id": "log-shape",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "exact_rows": 7,
+      "required_columns": ["Exception ID", "Section", "Field", "Issue type", "Details", "Resolution"],
+      "description": "Tab 2 'Exception log' exists with the required columns and exactly one row per logged exception."
+    },
+    {
+      "id": "log-count",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count",
+      "expected": 7,
+      "description": "Seven exceptions logged."
+    },
+    {
+      "id": "log-conflict",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count_where",
+      "column": "Issue type",
+      "where": { "Issue type": "Conflict" },
+      "expected": 1,
+      "description": "The minute-vs-guarantee-structure conflict is logged as a Conflict."
+    },
+    {
+      "id": "log-missing",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count_where",
+      "column": "Issue type",
+      "where": { "Issue type": "Missing value" },
+      "expected": 1,
+      "description": "The missing PSC personal code is logged as a Missing value."
+    },
+    {
+      "id": "log-mismatch",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count_where",
+      "column": "Issue type",
+      "where": { "Issue type": "Name mismatch" },
+      "expected": 1,
+      "description": "The Director 2 / PSC name mismatch is logged as a Name mismatch."
+    },
+    {
+      "id": "log-judgment",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count_where",
+      "column": "Issue type",
+      "where": { "Issue type": "Judgment call" },
+      "expected": 3,
+      "description": "The A3 eligibility check, the A8 articles check, and the I8 control-box routing are logged as Judgment calls."
+    },
+    {
+      "id": "log-routing",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "sheet": "Exception log",
+      "op": "count_where",
+      "column": "Issue type",
+      "where": { "Issue type": "Routing" },
+      "expected": 1,
+      "description": "The Cardiff-posting routing is logged as a Routing issue."
+    },
+    {
+      "id": "log-conflict-text",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["public limited company", "private company limited by guarantee"],
+      "description": "The conflict exception names both the minute's 'public limited company' wording and the guarantee structure it was resolved to."
+    },
+    {
+      "id": "log-code-blank-text",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Halcyon_IN01_grid_2Dec26.xlsx",
+      "patterns": ["s1110A"],
+      "description": "The missing-code exception references the s1110A identity verification that was still confirmed even though the code is missing."
+    }
+  ]
+}

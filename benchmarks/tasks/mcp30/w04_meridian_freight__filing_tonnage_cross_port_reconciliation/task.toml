@@ -1,0 +1,5 @@
+name = "w04_meridian_freight__filing_tonnage_cross_port_reconciliation"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w04_meridian_freight"
+docker_image = "office-mcp-synth:1"

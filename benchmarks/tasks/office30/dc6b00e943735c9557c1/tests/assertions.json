@@ -1,0 +1,150 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.7, "rubric": 0.3 },
+  "assertions": [
+    {
+      "id": "agreement_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "The adapted, populated agreement is saved under the required filename as a valid docx.",
+      "path": "01-Industry_placement_agreement_template_.docx",
+      "min_bytes": 20000,
+      "valid_format": true
+    },
+    {
+      "id": "transmittal_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "The transmittal note is saved under the required filename as a valid docx.",
+      "path": "Transmittal_note_Jordan_Reid.docx",
+      "min_bytes": 1500,
+      "valid_format": true
+    },
+    {
+      "id": "agreement_entities",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "The agreement names the resolved employer legal name, the student, and the college.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["Bramwell Property Services Ltd", "Jordan Reid", "Westfield Sixth Form College"]
+    },
+    {
+      "id": "agreement_dates",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The placement dates (17 August to 25 October 2026) are present in the agreement.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["17/08/2026", "25/10/2026"]
+    },
+    {
+      "id": "agreement_weekly_hours",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The agreement states a weekly-hours figure (32) in the working-pattern field.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "value": 32,
+      "near_keywords": ["hours per week"]
+    },
+    {
+      "id": "agreement_total_hours",
+      "type": "doc_contains_metric",
+      "weight": 3,
+      "description": "The agreement states the total placement hours (320), which clears the 315-hour minimum.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "value": 320,
+      "near_keywords": ["hours"]
+    },
+    {
+      "id": "agreement_local_clauses",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "The college's local terms are added: safeguarding, disciplinary process, and the Manage T Level results service record-keeping duty.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["Safeguarding", "Disciplinary", "Manage T Level results service"]
+    },
+    {
+      "id": "agreement_tq_reference",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The TQ reference cell is filled with a TQ code (TQ followed by three digits), not left blank.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["TQ\\d{3}"],
+      "regex": true
+    },
+    {
+      "id": "agreement_signatories",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "The execution block names the provider signatory (coordinator) and the employer signatory with positions.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["Helen Okafor", "Daniel Marsh", "T Level Industry Placement Coordinator", "Site Services Manager"]
+    },
+    {
+      "id": "agreement_skill_areas",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "The learning goals reference the progress-indicator technical-skill vocabulary (technical understanding, confidence).",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["technical understanding", "confidence"]
+    },
+    {
+      "id": "transmittal_entities",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The transmittal note names the employer legal name, the student, and the coordinator signatory.",
+      "file": "Transmittal_note_Jordan_Reid.docx",
+      "patterns": ["Bramwell Property Services Ltd", "Jordan Reid", "Helen Okafor"]
+    },
+    {
+      "id": "transmittal_315_minimum",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The transmittal references the 315-hour minimum completion requirement.",
+      "file": "Transmittal_note_Jordan_Reid.docx",
+      "value": 315,
+      "near_keywords": ["minimum"]
+    },
+    {
+      "id": "transmittal_total_hours",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The transmittal states the total placement hours (320) that clear the minimum.",
+      "file": "Transmittal_note_Jordan_Reid.docx",
+      "value": 320,
+      "near_keywords": ["hours"]
+    },
+    {
+      "id": "transmittal_gate_and_authority",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The transmittal makes the employer-name authority call explicit and references the final-review technical gate (Good/Excellent).",
+      "file": "Transmittal_note_Jordan_Reid.docx",
+      "patterns": ["Good", "Excellent", "due diligence"]
+    },
+    {
+      "id": "agreement_section_order",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "description": "The agreement preserves the DfE section order and inserts the local terms before the signature blocks.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "sections": [
+        "Parties to this agreement",
+        "Industry placement description",
+        "role profile",
+        "Student roles and responsibilities",
+        "Safeguarding",
+        "signed on behalf of the provider",
+        "signed on behalf of the employer"
+      ]
+    },
+    {
+      "id": "agreement_name_consistency",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "Negative guard: the agreement does not use the bare (non-Ltd) employer name; the authority call is applied consistently.",
+      "file": "01-Industry_placement_agreement_template_.docx",
+      "patterns": ["Bramwell Property Services(?!\\s+Ltd)"],
+      "regex": true
+    }
+  ]
+}

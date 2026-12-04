@@ -1,0 +1,5 @@
+name = "w15_atlas_manufacturing__ppn022_cdn_gap_escalation_sequence"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w15_atlas_manufacturing"
+docker_image = "office-mcp-synth:1"

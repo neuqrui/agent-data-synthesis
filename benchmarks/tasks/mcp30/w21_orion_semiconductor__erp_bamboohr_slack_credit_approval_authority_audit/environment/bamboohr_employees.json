@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "first_name": "Adaeze",
+    "last_name": "Okafor",
+    "email": "a.okafor@orionsemi.com",
+    "department": "Finance & Procurement",
+    "title": "VP Finance",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "first_name": "Min-Ji",
+    "last_name": "Lee",
+    "email": "m.lee@orionsemi.com",
+    "department": "Trade Compliance",
+    "title": "Trade Compliance Manager",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "first_name": "Yuki",
+    "last_name": "Tanaka",
+    "email": "y.tanaka@orionsemi.com",
+    "department": "Foundry Ops",
+    "title": "Foundry Ops Director",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "first_name": "Wei",
+    "last_name": "Chen",
+    "email": "w.chen@orionsemi.com",
+    "department": "Design Engineering",
+    "title": "Principal Design Engineer",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "first_name": "Sam",
+    "last_name": "Analyst",
+    "email": "s.analyst@orionsemi.com",
+    "department": "Finance & Procurement",
+    "title": "Senior Financial Analyst",
+    "status": "active"
+  }
+]

@@ -1,0 +1,1015 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:42:02.395917Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "recruitee",
+      "docusign",
+      "bamboohr",
+      "google_calendar",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [
+      {
+        "id": "ENV-001",
+        "created_date_time": "2026-06-01T10:00:00Z",
+        "last_modified_date_time": "2026-06-05T14:30:00Z",
+        "envelope_id": "a1b2c3d4",
+        "status": "completed",
+        "sent_date_time": "2026-06-01T10:05:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": "2026-06-05T14:30:00Z",
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "Offer for Senior Recruiter, Maryland LWDA",
+        "email_subject": "Offer Letter - Senior Recruiter (MD)",
+        "email_blurb": null,
+        "template_id": null,
+        "sender": {
+          "user_name": "Sarah Chen",
+          "user_id": "USR-001",
+          "email": "s.chen@cobalttalent.com"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "Marcus Webb",
+            "email": "m.webb@candidate.com",
+            "status": "completed",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [],
+        "custom_fields": {
+          "annual_salary": "76130",
+          "soc_code": "13-1141"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "offer_letter_senior_recruiter.md",
+            "document_type": "text",
+            "order": "1",
+            "pages": null
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": false,
+        "allow_view_history": true
+      },
+      {
+        "id": "ENV-002",
+        "created_date_time": "2026-06-12T09:00:00Z",
+        "last_modified_date_time": "2026-06-12T09:00:00Z",
+        "envelope_id": "e5f6g7h8",
+        "status": "sent",
+        "sent_date_time": "2026-06-12T09:02:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": null,
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "NDA for analytics contractor (CT market)",
+        "email_subject": "NDA - Workforce Analytics Team",
+        "email_blurb": null,
+        "template_id": null,
+        "sender": {
+          "user_name": "Sarah Chen",
+          "user_id": "USR-001",
+          "email": "s.chen@cobalttalent.com"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "Priya Nair",
+            "email": "p.nair@contractor.io",
+            "status": "sent",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [
+          {
+            "recipient_id": "2",
+            "name": "Legal",
+            "email": "legal@cobalttalent.com",
+            "routing_order": "2"
+          }
+        ],
+        "custom_fields": {
+          "market_ref": "CT_1631510_25.76"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "nda_workforce_analytics.md",
+            "document_type": "text",
+            "order": "1",
+            "pages": null
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": false,
+        "allow_markup": false,
+        "allow_view_history": true
+      },
+      {
+        "id": "ENV-003",
+        "created_date_time": "2026-06-08T15:00:00Z",
+        "last_modified_date_time": "2026-06-09T08:00:00Z",
+        "envelope_id": "i9j0k1l2",
+        "status": "voided",
+        "sent_date_time": "2026-06-08T15:05:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": null,
+        "voided_date_time": "2026-06-09T08:00:00Z",
+        "voided_reason": "Salary below 25th percentile threshold per policy HR-SAL-2026",
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "VOIDED: used outdated CT benchmark 53560 instead of updated 58050",
+        "email_subject": "Offer - Data Analyst (DRAFT WRONG SALARY)",
+        "email_blurb": null,
+        "template_id": null,
+        "sender": {
+          "user_name": "Dana Okafor",
+          "user_id": "USR-002",
+          "email": "d.okafor@cobalttalent.com"
+        },
+        "signers": [],
+        "cc_recipients": [],
+        "custom_fields": {
+          "error": "used_2023_benchmark"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "offer_data_analyst_draft.md",
+            "document_type": "text",
+            "order": "1",
+            "pages": null
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": false,
+        "allow_view_history": true
+      },
+      {
+        "id": "ENV-004",
+        "created_date_time": "2026-06-14T11:00:00Z",
+        "last_modified_date_time": "2026-06-14T11:00:00Z",
+        "envelope_id": "m3n4o5p6",
+        "status": "completed",
+        "sent_date_time": "2026-06-14T11:05:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": "2026-06-14T16:00:00Z",
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "Offer for Senior HR Business Partner, Maryland LWDA - approved under HR-SAL-2024",
+        "email_subject": "Offer Letter - Senior HR Business Partner (MD)",
+        "email_blurb": null,
+        "template_id": null,
+        "sender": {
+          "user_name": "Dana Okafor",
+          "user_id": "USR-002",
+          "email": "d.okafor@cobalttalent.com"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "James Park",
+            "email": "j.park@candidate.com",
+            "status": "completed",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [],
+        "custom_fields": {
+          "annual_salary": "135000",
+          "soc_code": "13-1141",
+          "approval_policy": "HR-SAL-2024",
+          "approval_note": "Approved at 90th percentile per 2024 policy tier T3"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "offer_senior_hr_bp.md",
+            "document_type": "text",
+            "order": "1",
+            "pages": null
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": false,
+        "allow_view_history": true
+      }
+    ],
+    "templates": [
+      {
+        "id": "TPL-001",
+        "created_date_time": "2026-01-15T00:00:00Z",
+        "last_modified_date_time": "2026-04-01T00:00:00Z",
+        "template_id": "tpl_abc123",
+        "name": "Standard Offer Letter - US",
+        "description": "Active template 2026 revision",
+        "email_subject": "Your Offer from Cobalt Talent",
+        "email_blurb": null,
+        "folder_id": null,
+        "folder_name": null,
+        "owner": {
+          "user_name": "Sarah Chen",
+          "user_id": "USR-001",
+          "email": "s.chen@cobalttalent.com"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "offer_template_2026.md",
+            "order": "1"
+          }
+        ],
+        "recipients": [
+          {
+            "recipient_id": "1",
+            "role_name": "Candidate",
+            "name": null,
+            "email": null,
+            "routing_order": "1"
+          },
+          {
+            "recipient_id": "2",
+            "role_name": "HR Copy",
+            "name": null,
+            "email": null,
+            "routing_order": "2"
+          }
+        ],
+        "page_count": "3",
+        "shared": true,
+        "is_active": true,
+        "last_used": null,
+        "fields": [],
+        "uri": null,
+        "folder_uri": null
+      },
+      {
+        "id": "TPL-002",
+        "created_date_time": "2025-09-01T00:00:00Z",
+        "last_modified_date_time": "2026-02-10T00:00:00Z",
+        "template_id": "tpl_def456",
+        "name": "NDA - Contractor Engagement",
+        "description": "Standard NDA for external contractors",
+        "email_subject": "NDA for Review",
+        "email_blurb": null,
+        "folder_id": null,
+        "folder_name": null,
+        "owner": {
+          "user_name": "Legal Team",
+          "user_id": "USR-003",
+          "email": "legal@cobalttalent.com"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "nda_template.md",
+            "order": "1"
+          }
+        ],
+        "recipients": [
+          {
+            "recipient_id": "1",
+            "role_name": "Contractor",
+            "name": null,
+            "email": null,
+            "routing_order": "1"
+          }
+        ],
+        "page_count": "2",
+        "shared": true,
+        "is_active": true,
+        "last_used": null,
+        "fields": [],
+        "uri": null,
+        "folder_uri": null
+      }
+    ],
+    "workspaces": [
+      {
+        "id": "WS-001",
+        "created_date_time": "2026-01-01T00:00:00Z",
+        "last_modified_date_time": "2026-06-14T00:00:00Z",
+        "workspace_id": "ws_hr_offers",
+        "name": "HR Offers 2026",
+        "description": "All active and completed offer envelopes",
+        "status": "active",
+        "members": [
+          {
+            "user_id": "USR-001",
+            "user_name": "Sarah Chen",
+            "email": "s.chen@cobalttalent.com",
+            "role": "owner"
+          },
+          {
+            "user_id": "USR-002",
+            "user_name": "Dana Okafor",
+            "email": "d.okafor@cobalttalent.com",
+            "role": "editor"
+          }
+        ],
+        "documents": [],
+        "envelope_ids": [
+          "ENV-001",
+          "ENV-002",
+          "ENV-003"
+        ],
+        "owner_user_id": "USR-001",
+        "owner_user_name": "Sarah Chen",
+        "uri": null
+      }
+    ],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "msg-001",
+        "thread_id": "thr-001",
+        "from_": "s.chen@cobalttalent.com",
+        "from_name": "Sarah Chen",
+        "to": [
+          "d.okafor@cobalttalent.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: MD Salary Benchmark Update - 2024 Data",
+        "body_plain": "Dana, the 2024 Maryland OES data is live. Total: 2746300 employed, $36.60/hr mean ($76130 annual). HR Managers (13-1141) show $96050 experienced annual. Update comp bands before Webb offer. Note: ~70% of 4.1m UK small businesses without employees are not VAT-registered - relevant for intl contractor onboarding.",
+        "body_html": null,
+        "snippet": "Dana, the 2024 Maryland OES data is live...",
+        "label_ids": [
+          "lbl_comp"
+        ],
+        "attachment_ids": [
+          "att-001"
+        ],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1750003200,
+        "internal_date": 1750003200000000,
+        "size_estimate": 4200
+      },
+      {
+        "id": "msg-002",
+        "thread_id": "thr-001",
+        "from_": "d.okafor@cobalttalent.com",
+        "from_name": "Dana Okafor",
+        "to": [
+          "s.chen@cobalttalent.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: MD Salary Benchmark Update - 2024 Data",
+        "body_plain": "Got it. Updated comp matrix. The C suppression markers in CT dataset (303 N/A, 41 >115.00 caps) mean we cannot use those rows for percentile calcs. Flagging in wiki KB.",
+        "body_html": null,
+        "snippet": "Got it. Updated comp matrix...",
+        "label_ids": [
+          "lbl_comp"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750006800,
+        "internal_date": 1750006800000000,
+        "size_estimate": 1800
+      },
+      {
+        "id": "msg-003",
+        "thread_id": "thr-002",
+        "from_": "m.webb@candidate.com",
+        "from_name": "Marcus Webb",
+        "to": [
+          "s.chen@cobalttalent.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Offer Acceptance - Senior Recruiter",
+        "body_plain": "Hi Sarah, I accept the Senior Recruiter position. The $76130 annual base aligns with Maryland market mean. Starting July 1.",
+        "body_html": null,
+        "snippet": "Hi Sarah, I accept...",
+        "label_ids": [
+          "lbl_offers"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750010400,
+        "internal_date": 1750010400000000,
+        "size_estimate": 900
+      },
+      {
+        "id": "msg-004",
+        "thread_id": "thr-003",
+        "from_": "quickbooks@notifications.com",
+        "from_name": "QuickBooks",
+        "to": [
+          "s.chen@cobalttalent.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Your QuickBooks invoice #4421 is due",
+        "body_plain": "Invoice #4421 for $2340.00 is due in 5 days. Automated reminder from QuickBooks Online.",
+        "body_html": null,
+        "snippet": "Invoice #4421 for $2340.00 is due...",
+        "label_ids": [
+          "lbl_spam"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750014000,
+        "internal_date": 1750014000000000,
+        "size_estimate": 600
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl_comp",
+        "name": "Compensation",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#0d2145",
+        "text_color": "#ffffff",
+        "messages_total": 2,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_offers",
+        "name": "Offers",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#2d572c",
+        "text_color": "#ffffff",
+        "messages_total": 1,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_spam",
+        "name": "SPAM",
+        "label_type": "system",
+        "message_list_visibility": "hide",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dft-001",
+        "message_id": "msg-005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att-001",
+        "message_id": "msg-001",
+        "filename": "MD_OES_2024_summary.csv",
+        "mime_type": "text/csv",
+        "size": 1651576,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "thr-001",
+        "message_ids": [
+          "msg-001",
+          "msg-002"
+        ]
+      },
+      {
+        "id": "thr-002",
+        "message_ids": [
+          "msg-003"
+        ]
+      },
+      {
+        "id": "thr-003",
+        "message_ids": [
+          "msg-004"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [
+      {
+        "id": "cal_primary",
+        "summary": "Cobalt HR - Primary",
+        "description": "Main HR operations calendar",
+        "access_role": "owner",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "America/New_York",
+        "primary": true
+      },
+      {
+        "id": "cal_interviews",
+        "summary": "Interviews - Recruiting",
+        "description": "All candidate interview slots",
+        "access_role": "writer",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "America/New_York",
+        "primary": false
+      }
+    ],
+    "events": [
+      {
+        "id": "evt-001",
+        "calendarid": "cal_interviews",
+        "created": "2026-06-10T08:00:00Z",
+        "start__dateTime": "2026-06-16T10:00:00Z",
+        "end__dateTime": "2026-06-16T11:00:00Z",
+        "summary": "Panel Interview - Senior Recruiter (MD)",
+        "description": "Market ref: MD 2746300 employed, $36.60/hr mean",
+        "location": "Conference Room B",
+        "all_day": false,
+        "attendees": [
+          "s.chen@cobalttalent.com",
+          "d.okafor@cobalttalent.com"
+        ],
+        "organizer_email": "s.chen@cobalttalent.com",
+        "conferencing": true,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-002",
+        "calendarid": "cal_primary",
+        "created": "2026-06-11T09:00:00Z",
+        "start__dateTime": "2026-06-18T14:00:00Z",
+        "end__dateTime": "2026-06-18T15:30:00Z",
+        "summary": "Workforce Planning Review - Q3",
+        "description": "Review SOC 13-1141 pipeline. CT: 1631510 employed, $25.76/hr",
+        "location": "Boardroom",
+        "all_day": false,
+        "attendees": [
+          "s.chen@cobalttalent.com",
+          "d.okafor@cobalttalent.com",
+          "vp.ops@cobalttalent.com"
+        ],
+        "organizer_email": "s.chen@cobalttalent.com",
+        "conferencing": false,
+        "recurrence_frequency": "monthly",
+        "recurrence_until": null,
+        "recurrence_count": 6,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": true,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-003",
+        "calendarid": "cal_interviews",
+        "created": "2026-06-13T10:00:00Z",
+        "start__dateTime": "2026-06-17T09:00:00Z",
+        "end__dateTime": "2026-06-17T09:45:00Z",
+        "summary": "Screening Call - Data Analyst (CT)",
+        "description": "Verify salary vs CT 25th percentile $37237/yr",
+        "location": "Zoom",
+        "all_day": false,
+        "attendees": [
+          "d.okafor@cobalttalent.com"
+        ],
+        "organizer_email": "d.okafor@cobalttalent.com",
+        "conferencing": true,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "tentative",
+        "visibility": "default",
+        "transparency": null,
+        "colorId": null,
+        "reminders__useDefault": true,
+        "reminders_methods": [],
+        "reminders_minutes": null,
+        "recurring": false,
+        "guestsCanModify": true,
+        "eventType": "default"
+      }
+    ]
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [],
+    "messages": [],
+    "users": [],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {
+      "get_employees": [
+        {
+          "id": "bamboohr_66ed9facd54f47e4b5003c978a418876",
+          "action_key": "get_employees",
+          "params": {
+            "filter": "active",
+            "limit": 50
+          },
+          "created_at": "2026-06-10T08:00:00Z"
+        },
+        {
+          "id": "bamboohr_8eeafe48e87a46cda82d7f7d3bef094e",
+          "action_key": "get_employees",
+          "params": {
+            "filter": "probation",
+            "limit": 10
+          },
+          "created_at": "2026-06-12T09:30:00Z"
+        }
+      ],
+      "get_compensation": [
+        {
+          "id": "bamboohr_0945bd9a9d2f43a4ab8396a682446f58",
+          "action_key": "get_compensation",
+          "params": {
+            "employee_id": "EMP-2024-0042",
+            "period": "2024"
+          },
+          "created_at": "2026-06-11T14:00:00Z"
+        }
+      ],
+      "create_employee": [
+        {
+          "id": "bamboohr_a44639f9a329477f890f168f7a7fbf27",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Dana",
+            "last_name": "Okafor",
+            "job_title": "HR Business Partner",
+            "soc_code": "13-1141",
+            "annual_salary": 96050
+          },
+          "created_at": "2026-06-13T10:15:00Z"
+        }
+      ]
+    }
+  },
+  "recruitee": {
+    "actions": {
+      "get_candidates": [
+        {
+          "id": "recruitee_01f9c2071cbe4b20a0ddb6800b8a5a3a",
+          "action_key": "get_candidates",
+          "params": {
+            "stage": "interview",
+            "limit": 20
+          },
+          "created_at": "2026-06-12T11:00:00Z"
+        },
+        {
+          "id": "recruitee_81e4fc7cacf04ed4966bd7fe3c366961",
+          "action_key": "get_candidates",
+          "params": {
+            "stage": "offer",
+            "limit": 5
+          },
+          "created_at": "2026-06-13T16:00:00Z"
+        }
+      ],
+      "get_jobs": [
+        {
+          "id": "recruitee_9f250abe93d6467393caa980c9d2db77",
+          "action_key": "get_jobs",
+          "params": {
+            "status": "open"
+          },
+          "created_at": "2026-06-10T07:00:00Z"
+        }
+      ],
+      "move_candidate": [
+        {
+          "id": "recruitee_430def6d98314fd08a9c07b4d2e7a5e7",
+          "action_key": "move_candidate",
+          "params": {
+            "candidate_id": "CAND-8812",
+            "to_stage": "offer",
+            "note": "MD market rate $76130 annual mean confirmed"
+          },
+          "created_at": "2026-06-14T09:45:00Z"
+        }
+      ]
+    }
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

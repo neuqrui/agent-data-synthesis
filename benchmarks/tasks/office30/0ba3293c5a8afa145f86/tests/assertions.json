@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.7, "rubric": 0.3 },
+  "assertions": [
+    {
+      "id": "docx_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "The quiz document TiVA_worked_example_quiz.docx exists and is a valid docx.",
+      "path": "TiVA_worked_example_quiz.docx",
+      "min_bytes": 1000,
+      "valid_format": true
+    },
+    {
+      "id": "docx_sections_order",
+      "type": "doc_sections_in_order",
+      "weight": 3,
+      "description": "The quiz is structured in the required order: worked examples, multiple choice, reconciliation, answer key, scoring guide.",
+      "file": "TiVA_worked_example_quiz.docx",
+      "sections": ["Part A", "Part B", "Part C", "Answer key", "Scoring guide"]
+    },
+    {
+      "id": "docx_core_content",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "The quiz carries the load-bearing figures and source anchors from the report: the £1,000 computer, both car chains, the Telecoms RCA, the EU27 Table 5-1 shares, and the named sources.",
+      "file": "TiVA_worked_example_quiz.docx",
+      "patterns": ["£1,000", "£600", "£400", "£4.25m", "£0.5m", "£1.5m", "2.17", "43.5", "37.0", "Chapter_5", "Table 5-1", "Table 5-3", "Section 5.5", "Cambridge Econometrics", "Department for International Trade", "Answer key", "Scoring guide"]
+    },
+    {
+      "id": "docx_recon_framing",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The reconciliation items frame the workbook as the data bed and require an authoritative-surface ruling.",
+      "file": "TiVA_worked_example_quiz.docx",
+      "patterns": ["workbook", "authoritative"]
+    },
+    {
+      "id": "docx_rca_telecoms",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The published 2015 Telecoms RCA index (2.17) is present and attributed to Telecoms.",
+      "file": "TiVA_worked_example_quiz.docx",
+      "value": 2.17,
+      "abs_tol": 0.005,
+      "near_keywords": ["Telecoms"]
+    },
+    {
+      "id": "no_messy_artifacts",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "The package stays in the clean parts: none of the workbook's rough-edge artifacts (zero-valued sector, the 'United Kiingdom' typo, the hyphenated 'Tele-communications', the mid-list 'Whole economy' row) appear.",
+      "file": "*",
+      "patterns": ["Private households with employed persons", "United Kiingdom", "Tele-communications", "Whole economy"]
+    },
+    {
+      "id": "no_scope_creep",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "The quiz stays in the conceptual core and does not drift into the policy-implications chapter or the Appendix B sector case studies (financial services, motor vehicles).",
+      "file": "*",
+      "patterns": ["financial services", "motor vehicles", "policy implications", "case study", "Appendix B"]
+    },
+    {
+      "id": "xlsx_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "The worked-solutions workbook TiVA_quiz_worked_solutions.xlsx exists and is a valid xlsx.",
+      "path": "TiVA_quiz_worked_solutions.xlsx",
+      "min_bytes": 1000,
+      "valid_format": true
+    },
+    {
+      "id": "xlsx_formula",
+      "type": "xlsx_formula_present",
+      "weight": 2,
+      "description": "The worked RCA calculation uses a live formula where the division is the point.",
+      "file": "TiVA_quiz_worked_solutions.xlsx",
+      "sheet": "Worked_RCA",
+      "min_formula_cells": 1
+    },
+    {
+      "id": "xlsx_full_precision",
+      "type": "doc_contains_metric",
+      "weight": 3,
+      "description": "THE reconciliation anchor: the workbook's full-precision 2015 Telecoms RCA value (2.1735581...) is present, i.e. the runner actually located it rather than copying the published 2.17.",
+      "file": "TiVA_quiz_worked_solutions.xlsx",
+      "value": 2.1735581,
+      "abs_tol": 0.001
+    },
+    {
+      "id": "xlsx_published_value",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "The published 2.17 value is present alongside the full-precision value.",
+      "file": "TiVA_quiz_worked_solutions.xlsx",
+      "value": 2.17,
+      "abs_tol": 0.005
+    },
+    {
+      "id": "xlsx_recon_table",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "The reconciliation table carries the EU27 Table 5-1 shares and the Telecoms RCA with the Chapter_5 workbook reference.",
+      "file": "TiVA_quiz_worked_solutions.xlsx",
+      "patterns": ["43.5", "37.0", "EU27", "Telecoms", "Chapter_5", "RCA"]
+    }
+  ]
+}

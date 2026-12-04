@@ -1,0 +1,5 @@
+name = "w14_vanguard_insure__q4_premium_installment_reconciliation"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w14_vanguard_insure"
+docker_image = "office-mcp-synth:1"

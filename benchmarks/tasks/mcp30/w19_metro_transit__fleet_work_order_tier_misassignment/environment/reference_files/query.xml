@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<query_results source="data_portal_api" generated="2025-06-10T08:00:00Z">
+  <row fiscal_year="FY 2011">
+    <core_bus>85</core_bus>
+    <metro>97</metro>
+    <light_rail>98</light_rail>
+    <marc>89</marc>
+    <mobility_taxi_access>89</mobility_taxi_access>
+  </row>
+  <row fiscal_year="FY 2012">
+    <core_bus>83</core_bus>
+    <metro>96</metro>
+    <light_rail>96</light_rail>
+    <marc>91</marc>
+    <mobility_taxi_access>88</mobility_taxi_access>
+  </row>
+  <row fiscal_year="FY 2013">
+    <core_bus>82</core_bus>
+    <metro>96</metro>
+    <light_rail>95</light_rail>
+    <marc>90</marc>
+    <mobility_taxi_access>87</mobility_taxi_access>
+  </row>
+  <row fiscal_year="FY 2014">
+    <core_bus>82</core_bus>
+    <metro>97</metro>
+    <light_rail>96</light_rail>
+    <marc>93</marc>
+    <mobility_taxi_access>89</mobility_taxi_access>
+  </row>
+  <row fiscal_year="FY 2015">
+    <core_bus>81</core_bus>
+    <metro>95</metro>
+    <light_rail>97</light_rail>
+    <marc>92</marc>
+    <mobility_taxi_access>88</mobility_taxi_access>
+  </row>
+</query_results>

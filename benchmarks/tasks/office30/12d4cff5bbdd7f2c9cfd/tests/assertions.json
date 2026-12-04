@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "memo_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "path": "Northgate restoration cover memo.docx",
+      "min_bytes": 1500,
+      "valid_format": true,
+      "description": "The client cover memo exists as the exact .docx filename specified in the prompt."
+    },
+    {
+      "id": "identity",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["Northgate Facilities Management LLP", "OC451829", "Priya Raghunathan", "LL RT01"],
+      "description": "The memo pins the LLP's exact name in full, its LLP number, the applicant (former member), and the form being filed."
+    },
+    {
+      "id": "name_alternative",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["Northgate Facilities Management (Leeds) LLP", "section 66"],
+      "description": "The memo enters the Section 4 alternative name and grounds it in the section 66 name conflict (the former name is unavailable)."
+    },
+    {
+      "id": "name_14day_followon",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["LL NM01", "14 days"],
+      "description": "The memo carries the 14-day name-change window and the LL NM01 follow-on form (the consequence if the alternative cannot be registered). Omitting this is the classic 'looks done but is wrong' failure."
+    },
+    {
+      "id": "fee_total",
+      "type": "doc_contains_metric",
+      "weight": 3,
+      "file": "Northgate restoration cover memo.docx",
+      "value": "1841",
+      "abs_tol": 1,
+      "description": "The memo gives the exact total to enclose (£341 base + £1,500 penalty = £1,841), not a flat £341."
+    },
+    {
+      "id": "base_fee",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "file": "Northgate restoration cover memo.docx",
+      "value": "341",
+      "abs_tol": 1,
+      "description": "The memo identifies the £341 administrative restoration fee on the form."
+    },
+    {
+      "id": "penalty_amount",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "file": "Northgate restoration cover memo.docx",
+      "value": "1500",
+      "abs_tol": 1,
+      "near_keywords": ["penalty"],
+      "description": "The memo states the outstanding late-filing penalty of £1,500 that is payable with the application."
+    },
+    {
+      "id": "dates",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["14 November 2024", "14 November 2030", "22 June 2026"],
+      "description": "The memo states the dissolution date (client-file date), the 6-year eligibility limit, and the application date, so the 6-year gate is run on the right footing."
+    },
+    {
+      "id": "enclosures",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["30 September 2024", "confirmation statement", "bona vacantia"],
+      "description": "The memo lists the applicable enclosures (accounts, confirmation statement) and addresses the bona vacantia item."
+    },
+    {
+      "id": "public_record",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["public record"],
+      "description": "The memo carries the reminder that everything on the form, including presenter/contact details, appears on the public record."
+    },
+    {
+      "id": "penalty_not_exempt",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "Northgate restoration cover memo.docx",
+      "patterns": ["penalty is exempt", "penalty is waived", "no late-filing penalty is payable"],
+      "description": "Negative guard: the memo must not conclude the £1,500 penalty is exempt or waived (the filing period ended before dissolution, so the exemption does not apply)."
+    }
+  ]
+}

@@ -1,0 +1,995 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:46:22.375285Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "wave",
+      "trello",
+      "freshdesk",
+      "gmail",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {
+      "card_create": [
+        {
+          "id": "a1",
+          "action_key": "card_create",
+          "params": {
+            "board": "Renovation Q3",
+            "list": "In Progress",
+            "card": "Teewood HVAC 0.36ac WUI",
+            "due": "2026-07-01"
+          },
+          "created_at": "2026-06-14T09:00:00Z"
+        },
+        {
+          "id": "a2",
+          "action_key": "card_create",
+          "params": {
+            "board": "Renovation Q3",
+            "list": "Backlog",
+            "card": "Drainage 935 parcels",
+            "due": "2026-08-15"
+          },
+          "created_at": "2026-06-12T14:00:00Z"
+        }
+      ],
+      "card_move": [
+        {
+          "id": "a3",
+          "action_key": "card_move",
+          "params": {
+            "board": "Lease Mgmt",
+            "list": "Renewal",
+            "card": "Travis 2378-parcel agreement",
+            "due": "2026-09-01"
+          },
+          "created_at": "2026-06-11T08:00:00Z"
+        }
+      ]
+    }
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "m1",
+        "thread_id": "th1",
+        "from_": "m.delgado@austin.gov",
+        "from_name": "Maria Delgado",
+        "to": [
+          "ops@stratafacilities.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "URGENT Teewood HVAC 4hr SLA",
+        "body_plain": "HVAC fail 4711 Teewood Dr 0.36ac WUI Cat3. 4hr SLA SOP-FAC-2026 s3.2 TCAD 2718.",
+        "body_html": null,
+        "snippet": "HVAC Teewood",
+        "label_ids": [
+          "l1",
+          "l2"
+        ],
+        "attachment_ids": [
+          "at1"
+        ],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1750000000,
+        "internal_date": 1750000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "m2",
+        "thread_id": "th2",
+        "from_": "j.okafor@traviscountytx.gov",
+        "from_name": "James Okafor",
+        "to": [
+          "ops@stratafacilities.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Drainage 959 parcels 90-day",
+        "body_plain": "959 Cat5 past 90-day. 4201 total. TRAVIS COUNTY DOCUMENT 2378.",
+        "body_html": null,
+        "snippet": "Drainage 959",
+        "label_ids": [
+          "l1",
+          "l2"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749500000,
+        "internal_date": 1749500000000,
+        "size_estimate": 1024
+      },
+      {
+        "id": "m3",
+        "thread_id": "th3",
+        "from_": "info@distractorcorp.com",
+        "from_name": "Distractor Corp",
+        "to": [
+          "ops@stratafacilities.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "NHS Baltimore inquiry",
+        "body_plain": "680 NHS segs. NOT Strata client.",
+        "body_html": null,
+        "snippet": "NHS inquiry",
+        "label_ids": [
+          "l1"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1748000000,
+        "internal_date": 1748000000000,
+        "size_estimate": 512
+      }
+    ],
+    "labels": [
+      {
+        "id": "l1",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 12,
+        "messages_unread": 3
+      },
+      {
+        "id": "l2",
+        "name": "Inspections",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#1a73e8",
+        "text_color": null,
+        "messages_total": 5,
+        "messages_unread": 2
+      }
+    ],
+    "drafts": [
+      {
+        "id": "d1",
+        "message_id": "m1"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "at1",
+        "message_id": "m1",
+        "filename": "teewood_hvac.pdf",
+        "mime_type": "application/pdf",
+        "size": 245760,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th1",
+        "message_ids": [
+          "m1"
+        ]
+      },
+      {
+        "id": "th2",
+        "message_ids": [
+          "m2"
+        ]
+      },
+      {
+        "id": "th3",
+        "message_ids": [
+          "m3"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch1",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Strata CFG ops",
+        "purpose": "All-hands",
+        "creator_id": "u1",
+        "created": "2024-01-01T00:00:00Z",
+        "member_ids": [
+          "u1",
+          "u2",
+          "u3"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch2",
+        "name": "facility-inspections",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "4201 parcel inspections",
+        "purpose": "Cat3/5 WUI",
+        "creator_id": "u1",
+        "created": "2024-02-01T00:00:00Z",
+        "member_ids": [
+          "u1",
+          "u2",
+          "u3"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": null,
+        "ts": "1750000100.000100",
+        "channel_id": "ch2",
+        "user_id": "u1",
+        "text": "Teewood Dr HVAC down. 0.36ac WUI Cat3. 4hr SLA clock started.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "u2"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-14T06:30:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750000200.000200",
+        "channel_id": "ch2",
+        "user_id": "u2",
+        "text": "959 Cat5 drainage parcels past 90-day. 4201 total. Sourcing TRAVIS COUNTY DOCUMENT.",
+        "thread_ts": "1750000100.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-14T06:35:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750000300.000300",
+        "channel_id": "ch1",
+        "user_id": "u3",
+        "text": "[BOT] Invoice INV-0055 $8500 pending for Travis County. Due 2026-07-10.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "StrataBot",
+        "bot_icon": ":robot:",
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-14T07:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u1",
+        "username": "mariad",
+        "name": "Maria Delgado",
+        "email": "m.delgado@austin.gov",
+        "first_name": "Maria",
+        "last_name": "Delgado",
+        "title": "Facilities Director",
+        "phone": "512-555-0101",
+        "status_text": "On-site Teewood",
+        "status_emoji": ":wrench:",
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/Chicago",
+        "tz_label": "CT"
+      },
+      {
+        "id": "u2",
+        "username": "jameso",
+        "name": "James Okafor",
+        "email": "j.okafor@traviscountytx.gov",
+        "first_name": "James",
+        "last_name": "Okafor",
+        "title": "GIS Analyst",
+        "phone": "512-555-0200",
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "America/Chicago",
+        "tz_label": "CT"
+      },
+      {
+        "id": "u3",
+        "username": "strata_bot",
+        "name": "StrataBot",
+        "email": null,
+        "first_name": null,
+        "last_name": null,
+        "title": null,
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [
+      {
+        "id": "t1",
+        "subject": "HVAC 4711 Teewood Dr Natural Area",
+        "description": "0.36ac WUI Cat3 SLA 4hr SOP-FAC-2026",
+        "status": 2,
+        "priority": 1,
+        "ticket_type": "incident",
+        "requester_id": "ct1",
+        "responder_id": null,
+        "group_id": "g1",
+        "company_id": "c1",
+        "tags": [
+          "emergency",
+          "wui"
+        ],
+        "notes": [
+          {
+            "id": "n1",
+            "body": "Crew at Teewood Dr TCAD 2718",
+            "private": false,
+            "created_at": "2026-06-14T07:00:00Z"
+          }
+        ],
+        "source": 1,
+        "created_at": "2026-06-14T06:30:00Z",
+        "updated_at": "2026-06-14T08:00:00Z"
+      },
+      {
+        "id": "t2",
+        "subject": "Drainage 959 parcels 90-day cycle",
+        "description": "Cat5 935 Drainage 4201 total",
+        "status": 3,
+        "priority": 2,
+        "ticket_type": "task",
+        "requester_id": "ct2",
+        "responder_id": null,
+        "group_id": "g2",
+        "company_id": "c2",
+        "tags": [
+          "drainage"
+        ],
+        "notes": [
+          {
+            "id": "n2",
+            "body": "959 Cat5 queued",
+            "private": true,
+            "created_at": "2026-06-10T10:00:00Z"
+          }
+        ],
+        "source": 1,
+        "created_at": "2026-06-10T09:00:00Z",
+        "updated_at": "2026-06-13T16:00:00Z"
+      },
+      {
+        "id": "t3",
+        "subject": "NHS 10-350 Baltimore query",
+        "description": "NOT Strata managed",
+        "status": 4,
+        "priority": 3,
+        "ticket_type": "question",
+        "requester_id": "ct3",
+        "responder_id": null,
+        "group_id": "g3",
+        "company_id": "c3",
+        "tags": [
+          "distractor"
+        ],
+        "notes": [],
+        "source": 2,
+        "created_at": "2026-06-01T11:00:00Z",
+        "updated_at": "2026-06-02T10:00:00Z"
+      },
+      {
+        "id": "t4",
+        "subject": "WUI flag 0.01ac Cat-1 corridor parcel",
+        "description": "0.01ac WUI Cat1 corridor. No HVAC or structural issue. Routine WUI flag from GIS sync.",
+        "status": 2,
+        "priority": 1,
+        "ticket_type": "task",
+        "requester_id": "ct1",
+        "responder_id": null,
+        "group_id": "g1",
+        "company_id": "c1",
+        "tags": [
+          "wui",
+          "cat1"
+        ],
+        "notes": [],
+        "source": 1,
+        "created_at": "2026-06-14T09:15:00Z",
+        "updated_at": "2026-06-14T09:15:00Z"
+      }
+    ],
+    "contacts": [
+      {
+        "id": "ct1",
+        "name": "Maria Delgado",
+        "email": "m.delgado@austin.gov",
+        "phone": "512-555-0101",
+        "mobile": "512-555-0102",
+        "company_id": "c1",
+        "job_title": "Facilities Director",
+        "description": "WUI steward",
+        "tags": [
+          "wui"
+        ],
+        "created_at": "2024-02-01T08:00:00Z",
+        "updated_at": "2026-06-10T09:00:00Z"
+      },
+      {
+        "id": "ct2",
+        "name": "James Okafor",
+        "email": "j.okafor@traviscountytx.gov",
+        "phone": "512-555-0200",
+        "mobile": null,
+        "company_id": "c2",
+        "job_title": "GIS Analyst",
+        "description": "Cat5 959 parcels",
+        "tags": [
+          "gis"
+        ],
+        "created_at": "2024-04-15T10:00:00Z",
+        "updated_at": "2026-05-20T14:00:00Z"
+      },
+      {
+        "id": "ct3",
+        "name": "Distractor Corp",
+        "email": "info@distractorcorp.com",
+        "phone": null,
+        "mobile": null,
+        "company_id": "c3",
+        "job_title": "Mgr",
+        "description": "NOT Strata",
+        "tags": [
+          "distractor"
+        ],
+        "created_at": "2025-06-01T08:00:00Z",
+        "updated_at": "2025-06-01T08:00:00Z"
+      }
+    ],
+    "companies": [
+      {
+        "id": "c1",
+        "name": "Austin Parks & Recreation",
+        "description": "4201 parcels; GIS Cat3=2051",
+        "domain": "austin.gov",
+        "domains": [
+          "austin.gov"
+        ],
+        "note": "4711 Teewood Dr 0.36ac WUI",
+        "created_at": "2024-01-15T08:00:00Z",
+        "updated_at": "2026-06-01T12:00:00Z"
+      },
+      {
+        "id": "c2",
+        "name": "Travis County Facilities",
+        "description": "TRAVIS COUNTY DOCUMENT 2378; Drainage 935",
+        "domain": "traviscountytx.gov",
+        "domains": [
+          "traviscountytx.gov"
+        ],
+        "note": null,
+        "created_at": "2024-03-20T09:00:00Z",
+        "updated_at": "2026-05-15T10:00:00Z"
+      },
+      {
+        "id": "c3",
+        "name": "Baltimore Roads Dept",
+        "description": "NHS Code 10 350 segs. NOT Strata client.",
+        "domain": "baltimorecity.gov",
+        "domains": [
+          "baltimorecity.gov"
+        ],
+        "note": "distractor",
+        "created_at": "2025-01-10T07:00:00Z",
+        "updated_at": "2026-04-01T11:00:00Z"
+      }
+    ],
+    "notes": [
+      {
+        "id": "n1",
+        "body": "Crew at Teewood Dr TCAD 2718 0.36ac In WUI",
+        "private": false,
+        "created_at": "2026-06-14T07:00:00Z"
+      },
+      {
+        "id": "n2",
+        "body": "959 Cat5 queued 4201 total null_geom=0",
+        "private": true,
+        "created_at": "2026-06-10T10:00:00Z"
+      }
+    ]
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [
+      {
+        "id": "wc1",
+        "name": "Austin Parks & Recreation",
+        "email": "billing@austin.gov",
+        "first_name": null,
+        "last_name": null,
+        "account_number": "APR-001",
+        "phone_number": "512-555-0100",
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": "austin.gov",
+        "address1": "4711 Teewood Dr",
+        "address2": null,
+        "city": "Austin",
+        "province": "TX",
+        "postal_code": "78745",
+        "country": "US",
+        "currency_code": "USD",
+        "active": true,
+        "date_created": "2024-01-15T00:00:00Z",
+        "date_modified": "2026-06-01T00:00:00Z"
+      },
+      {
+        "id": "wc2",
+        "name": "Travis County Facilities",
+        "email": "ap@traviscountytx.gov",
+        "first_name": null,
+        "last_name": null,
+        "account_number": "TCF-002",
+        "phone_number": "512-555-0200",
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": "traviscountytx.gov",
+        "address1": "10100 Bee Caves Rd",
+        "address2": null,
+        "city": "Austin",
+        "province": "TX",
+        "postal_code": "78733",
+        "country": "US",
+        "currency_code": "USD",
+        "active": true,
+        "date_created": "2024-03-20T00:00:00Z",
+        "date_modified": "2026-05-15T00:00:00Z"
+      },
+      {
+        "id": "wc3",
+        "name": "Distractor Property Mgmt",
+        "email": "ap@distractorpm.com",
+        "first_name": null,
+        "last_name": null,
+        "account_number": "DPM-999",
+        "phone_number": null,
+        "mobile_number": null,
+        "fax_number": null,
+        "toll_free_number": null,
+        "website": null,
+        "address1": "123 Fake St",
+        "address2": null,
+        "city": "Baltimore",
+        "province": "MD",
+        "postal_code": "21201",
+        "country": "US",
+        "currency_code": "USD",
+        "active": false,
+        "date_created": "2025-01-10T00:00:00Z",
+        "date_modified": "2025-01-10T00:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "wi1",
+        "invoice_number": "INV-0042",
+        "customer_id": "wc1",
+        "business_id": "biz1",
+        "status": "paid",
+        "invoice_date": "2026-05-01",
+        "due_date": "2026-06-01",
+        "invoice_total": "4500.0",
+        "invoice_amount_due": "0.0",
+        "invoice_amount_paid": "4500.0",
+        "invoice_tax_total": "360.0",
+        "currency_code": "USD",
+        "memo": "Q2 3.6ac WUI Teewood",
+        "footer": "Strata CFG",
+        "subhead": null,
+        "po_so_number": "APR-088",
+        "items": [
+          {
+            "product_id": "wp1",
+            "description": "3.6ac",
+            "price": "1250.0",
+            "quantity": "3.6"
+          }
+        ],
+        "date_created": "2026-05-01T00:00:00Z",
+        "date_modified": "2026-06-01T00:00:00Z"
+      },
+      {
+        "id": "wi2",
+        "invoice_number": "INV-0055",
+        "customer_id": "wc2",
+        "business_id": "biz1",
+        "status": "pending",
+        "invoice_date": "2026-06-10",
+        "due_date": "2026-07-10",
+        "invoice_total": "8500.0",
+        "invoice_amount_due": "8500.0",
+        "invoice_amount_paid": "0.0",
+        "invoice_tax_total": "680.0",
+        "currency_code": "USD",
+        "memo": "GIS audit 4201 rec",
+        "footer": "Strata CFG",
+        "subhead": null,
+        "po_so_number": "TCF-112",
+        "items": [
+          {
+            "product_id": "wp2",
+            "description": "Full audit",
+            "price": "8500.0",
+            "quantity": "1"
+          }
+        ],
+        "date_created": "2026-06-10T00:00:00Z",
+        "date_modified": "2026-06-10T00:00:00Z"
+      }
+    ],
+    "products": [
+      {
+        "id": "wp1",
+        "name": "Maint Per Acre",
+        "description": "Cat3/5 WUI",
+        "unit_price": "1250.0",
+        "is_sold": true,
+        "is_bought": false,
+        "is_archived": false,
+        "income_account": "Maint Rev",
+        "expense_account": null,
+        "business_id": "biz1",
+        "created_at": "2024-01-01T00:00:00Z",
+        "modified_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "wp2",
+        "name": "GIS Audit",
+        "description": "4201-record",
+        "unit_price": "8500.0",
+        "is_sold": true,
+        "is_bought": false,
+        "is_archived": false,
+        "income_account": "Consult Rev",
+        "expense_account": null,
+        "business_id": "biz1",
+        "created_at": "2024-01-01T00:00:00Z",
+        "modified_at": "2026-01-01T00:00:00Z"
+      }
+    ],
+    "sales": [
+      {
+        "id": "ws1",
+        "business_id": "biz1",
+        "sale_date": "2026-06-01",
+        "description": "APR-001 payment",
+        "sale_amount": "4500.0",
+        "total_amount": "4500.0",
+        "number_format": "S-001",
+        "income_category_account": "Maint Rev",
+        "deposit_account": "Checking",
+        "processing_fee": "13.5",
+        "notes": "Teewood WUI",
+        "external_id": null,
+        "created_at": "2026-06-01T00:00:00Z",
+        "modified_at": "2026-06-01T00:00:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "world_id": "w02_finbridge_capital",
+  "company_name": "FinBridge Asset Management",
+  "industry": "Financial Advisory & Asset Management",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "quickbooks",
+          "hubspot",
+          "gmail",
+          "slack",
+          "google_sheets"
+        ],
+        "distractor_app": "asana",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

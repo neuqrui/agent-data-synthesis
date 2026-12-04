@@ -1,0 +1,5 @@
+name = "w08_apex_procurement__quickbooks_estimate_pending_order_bridge_gap"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w08_apex_procurement"
+docker_image = "office-mcp-synth:1"

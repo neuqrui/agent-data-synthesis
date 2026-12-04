@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.9, "rubric": 0.1 },
+  "assertions": [
+    {
+      "id": "file_exists",
+      "type": "file_exists",
+      "weight": 1,
+      "path": "Felixstowe_container_audit_2011.xlsx",
+      "min_bytes": 5000,
+      "valid_format": true,
+      "description": "The audit workbook exists, is a valid .xlsx, and is non-trivial in size."
+    },
+    {
+      "id": "tieout_shape",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "min_rows": 18,
+      "required_columns": ["Ref", "Claim checked", "Published value", "Recomputed value", "Tolerance", "Verdict", "Note"],
+      "description": "The tie-out log is a real table: one row per checked figure with published value, recomputed value, tolerance, verdict and a note."
+    },
+    {
+      "id": "uk_total_ties",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "UK total tonnage 2011 (Mt)" },
+      "expected": { "Verdict": "PASS", "Published value": 519, "Recomputed value": 519.495 },
+      "abs_tol": 0.5,
+      "description": "The UK total tonnage claim (519 Mt) is tied to port0116's 519.495 Mt and passes at 0.05 Mt rounding."
+    },
+    {
+      "id": "freight_units_discrepancy",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "UK freight units 2011 (k units)" },
+      "expected": { "Verdict": "FAIL", "Recomputed value": 15431.248 },
+      "abs_tol": 50,
+      "description": "The 15.3M freight-units claim is flagged FAIL: port0203 gives 15.431M, a 0.131M gap that exceeds the 0.05M tolerance (a genuine discrepancy, not rounding)."
+    },
+    {
+      "id": "felixstowe_tonnage",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "Felixstowe tonnage 2011 (Mt)" },
+      "expected": { "Verdict": "PASS", "Recomputed value": 26.817 },
+      "abs_tol": 0.01,
+      "description": "Felixstowe 2011 tonnage (26.8 Mt in the release) ties to port0301/port0412's 26816.677 kt."
+    },
+    {
+      "id": "felixstowe_containers",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "Felixstowe containers 2011 (k units)" },
+      "expected": { "Verdict": "PASS", "Recomputed value": 1979.711 },
+      "abs_tol": 0.5,
+      "description": "Felixstowe 2011 containers (2.0M in the release) tie to port0412's 1979.711k."
+    },
+    {
+      "id": "felixstowe_teu",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "Felixstowe TEU 2011 (k TEU)" },
+      "expected": { "Verdict": "PASS", "Recomputed value": 3248.642 },
+      "abs_tol": 0.5,
+      "description": "Felixstowe 2011 TEU (3,249k in the release) tie to port0208's 3248.642k."
+    },
+    {
+      "id": "stale_european_block",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "where": { "Claim checked": "European 2010 tonnage block (port0305)" },
+      "expected": { "Verdict": "FINDING", "Recomputed value": 346.668 },
+      "abs_tol": 0.01,
+      "description": "The port0305 2010 European tonnage block is logged as a FINDING: it is byte-identical to the 2009 block (Rotterdam 346.668 Mt in both), so the release's 2010 overtaking narrative rests on a stale block."
+    },
+    {
+      "id": "exactly_one_fail",
+      "type": "table_column_aggregate",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "op": "count_where",
+      "where": { "Verdict": "FAIL" },
+      "expected": 1,
+      "description": "Exactly one checked figure fails the rounding tolerance (the freight-units claim); the rest pass or are logged as findings/extracts."
+    },
+    {
+      "id": "one_finding",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "op": "count_where",
+      "where": { "Verdict": "FINDING" },
+      "expected": 1,
+      "description": "The stale European tonnage block is carried as a distinct FINDING rather than a pass or a silent omission."
+    },
+    {
+      "id": "delta_is_computed",
+      "type": "xlsx_formula_present",
+      "weight": 1,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "sheet": "Tie-out",
+      "min_formula_cells": 10,
+      "description": "The delta column is computed in the log (recomputed minus published) rather than hand-typed, so a reviewer can re-check the arithmetic."
+    },
+    {
+      "id": "source_tables_cited",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "patterns": ["Felixstowe", "port0116", "port0102", "port0115", "port0305", "port0412"],
+      "case_sensitive": false,
+      "description": "The workbook cites the specific source tables it drew on (the cross-file tie-out and the Felixstowe detail)."
+    },
+    {
+      "id": "country_mix_total",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "value": 2153.462,
+      "abs_tol": 0.5,
+      "near_keywords": ["Total"],
+      "window": 200,
+      "description": "The Felixstowe 2011 country-mix schedule (built from port0499) sums to 2153.462k units, tying to the port's all-unitised total."
+    },
+    {
+      "id": "felixstowe_tonnage_in_series",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "value": 26816.677,
+      "abs_tol": 0.5,
+      "near_keywords": ["tonnage"],
+      "window": 220,
+      "description": "The Felixstowe 2011 tonnage (26816.677 kt) appears in the time-series sheet, consistent with the tie-out."
+    },
+    {
+      "id": "no_triple_counted_total",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "file": "Felixstowe_container_audit_2011.xlsx",
+      "patterns": ["1013.99"],
+      "case_sensitive": false,
+      "description": "The major-port total is not the triple-counted sum of port0102's three stacked blocks (all + inward + outward = ~1013.99 Mt); the blocks must be read separately."
+    }
+  ]
+}

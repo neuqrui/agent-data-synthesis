@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "39720bdee9c2dfc0ac7c-39720bdee9c2dfc0ac7c"
+source = "screened-public-files"
+template = "b5_protocol_driven_data_entry.md"
+seed = "39720bdee9c2dfc0ac7c"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

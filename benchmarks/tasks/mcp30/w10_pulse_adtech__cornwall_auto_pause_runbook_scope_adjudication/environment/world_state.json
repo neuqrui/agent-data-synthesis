@@ -1,0 +1,1103 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:44:48.488654Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "mailchimp",
+      "airtable",
+      "google_ads",
+      "gmail",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {
+      "create_record": [
+        {
+          "id": "act-01",
+          "action_key": "create_record",
+          "params": {
+            "base_id": "base-01",
+            "table": "Clients",
+            "fields": {
+              "Name": "Cheshire Firm Ltd",
+              "LEP": "Cheshire",
+              "InnovationRate": 74.1,
+              "Tier": "A",
+              "CampaignId": "camp-01"
+            }
+          },
+          "created_at": "2026-05-01T09:00:00Z"
+        },
+        {
+          "id": "act-02",
+          "action_key": "create_record",
+          "params": {
+            "base_id": "base-01",
+            "table": "Clients",
+            "fields": {
+              "Name": "Cornwall Tech IO",
+              "LEP": "Cornwall",
+              "InnovationRate": 64.8,
+              "Tier": "B",
+              "CampaignId": "camp-02"
+            }
+          },
+          "created_at": "2026-04-15T10:00:00Z"
+        },
+        {
+          "id": "act-03",
+          "action_key": "create_record",
+          "params": {
+            "base_id": "base-02",
+            "table": "Ad_Spend_Alerts",
+            "fields": {
+              "CampaignId": "camp-01",
+              "Delta": 1200.5,
+              "Status": "Resolved",
+              "Date": "2026-06-08"
+            }
+          },
+          "created_at": "2026-06-08T15:00:00Z"
+        },
+        {
+          "id": "act-05",
+          "action_key": "create_record",
+          "params": {
+            "base_id": "base-02",
+            "table": "Ad_Spend_Alerts",
+            "fields": {
+              "CampaignId": "camp-02",
+              "Delta": 0.0,
+              "Status": "policy_override",
+              "Date": "2026-06-05",
+              "Notes": "Auto-pause executed without escalation per operational override. Runbook 4h window deemed inapplicable by media buyer. No Director sign-off obtained."
+            }
+          },
+          "created_at": "2026-06-05T00:10:00Z"
+        }
+      ],
+      "search_records": [
+        {
+          "id": "act-04",
+          "action_key": "search_records",
+          "params": {
+            "base_id": "base-01",
+            "table": "Clients",
+            "filter": "InnovationRate > 50"
+          },
+          "created_at": "2026-06-14T09:00:00Z"
+        }
+      ]
+    },
+    "bases": [
+      {
+        "id": "base-01",
+        "name": "Client-Portfolio",
+        "description": "All active clients with LEP region data"
+      },
+      {
+        "id": "base-02",
+        "name": "Incidents",
+        "description": "Ad spend anomaly tracking"
+      }
+    ]
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm-01",
+        "thread_id": "th-01",
+        "from_": "alex@pulsemedia.co.uk",
+        "from_name": "Alex Rivera",
+        "to": [
+          "j.smith@cheshirefirm.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Your Cheshire Campaign Performance - June",
+        "body_plain": "Hi James, camp-01 CPC 3.85 CTR 1.32%. Cheshire 74.1% innovation active. On track for Tier A targets.",
+        "body_html": null,
+        "snippet": "Hi James, camp-01 CPC 3.85...",
+        "label_ids": [
+          "lbl-01"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750000000,
+        "internal_date": 1750000000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "gm-02",
+        "thread_id": "th-02",
+        "from_": "sam@pulsemedia.co.uk",
+        "from_name": "Sam Chen",
+        "to": [
+          "m.jones@cornwalltech.io"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Cornwall CPC Discount Confirmed - 3.20 GBP",
+        "body_plain": "Hi Maria, per policy v3.2 Cornwall 64.8% innovation active qualifies for CPC ceiling 3.20 GBP for 90 days.",
+        "body_html": null,
+        "snippet": "Hi Maria, per policy v3.2...",
+        "label_ids": [
+          "lbl-02"
+        ],
+        "attachment_ids": [
+          "att-01"
+        ],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1750000100,
+        "internal_date": 1750000100000000,
+        "size_estimate": 5120
+      },
+      {
+        "id": "gm-03",
+        "thread_id": "th-03",
+        "from_": "notifications@pulsemedia.co.uk",
+        "from_name": "Pulse Bot",
+        "to": [
+          "alex@pulsemedia.co.uk",
+          "sam@pulsemedia.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "ALERT: camp-03 expired - DISTRACTOR",
+        "body_plain": "Campaign UKIS-Trend-Retargeting ended 2026-06-01. No action needed. This is a distractor notification.",
+        "body_html": null,
+        "snippet": "Campaign UKIS-Trend-Retargeting ended...",
+        "label_ids": [
+          "lbl-03"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1750000200,
+        "internal_date": 1750000200000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl-01",
+        "name": "onboarding-cheshire-firm",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 12,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl-02",
+        "name": "onboarding-cornwall-tech",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 8,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-03",
+        "name": "alerts",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 45,
+        "messages_unread": 3
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr-01",
+        "message_id": "gm-04"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att-01",
+        "message_id": "gm-02",
+        "filename": "cornwall_cpc_policy_v3.2.pdf",
+        "mime_type": "application/pdf",
+        "size": 245760,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th-01",
+        "message_ids": [
+          "gm-01"
+        ]
+      },
+      {
+        "id": "th-02",
+        "message_ids": [
+          "gm-02"
+        ]
+      },
+      {
+        "id": "th-03",
+        "message_ids": [
+          "gm-03"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [
+      {
+        "id": "cl-01",
+        "name": "Innovation-Active-LEP-Prospects",
+        "account_id": "cust-7842",
+        "status": "OPEN",
+        "account_user_list_status": "ACTIVE",
+        "list_type": "CUSTOMER_MATCH",
+        "upload_key_type": "EMAIL_SHA256",
+        "data_source_type": "CUSTOMER_MATCH",
+        "description": "LEP areas >50% innovation active (Cheshire 74.1, Oxfordshire 53.3)",
+        "membership_life_span": 365,
+        "is_eligible_for_display": true,
+        "is_eligible_for_search": true,
+        "members": [
+          "sha256:bb02",
+          "sha256:cc03",
+          "sha256:aa01"
+        ],
+        "created_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "cl-02",
+        "name": "Cornwall-Discount-Eligible",
+        "account_id": "cust-7842",
+        "status": "OPEN",
+        "account_user_list_status": "ACTIVE",
+        "list_type": "CUSTOMER_MATCH",
+        "upload_key_type": "EMAIL_SHA256",
+        "data_source_type": "CUSTOMER_MATCH",
+        "description": "Cornwall 64.8% innovation active - CPC 3.20 GBP",
+        "membership_life_span": 180,
+        "is_eligible_for_display": true,
+        "is_eligible_for_search": true,
+        "members": [
+          "sha256:dd04"
+        ],
+        "created_at": "2026-06-14T10:00:00Z"
+      },
+      {
+        "id": "cl-03",
+        "name": "South-Yorkshire-Onboarding",
+        "account_id": "cust-7842",
+        "status": "CLOSED",
+        "account_user_list_status": "PAUSED",
+        "list_type": "CUSTOMER_MATCH",
+        "upload_key_type": "EMAIL_SHA256",
+        "data_source_type": "CUSTOMER_MATCH",
+        "description": "DISTRACTOR closed list - South Yorkshire 47.7%",
+        "membership_life_span": 90,
+        "is_eligible_for_display": false,
+        "is_eligible_for_search": false,
+        "members": [],
+        "created_at": "2025-01-10T08:00:00Z"
+      }
+    ],
+    "campaigns": [
+      {
+        "id": "camp-01",
+        "name": "Cheshire-Innovation-Leads",
+        "account_id": "cust-7842",
+        "status": "ENABLED",
+        "advertising_channel_type": "SEARCH",
+        "advertising_channel_sub_type": null,
+        "start_date": "2026-05-01",
+        "end_date": null,
+        "budget_id": "bud-01",
+        "budget_name": "Tier-A",
+        "budget_amount": "50000",
+        "spend": 12450.75,
+        "leads_count": 87,
+        "daily_budget": 1650.0,
+        "monthly_budget": 50000.0,
+        "spent_this_month": 12450.75,
+        "days_remaining": 17,
+        "current_cpc": 3.85,
+        "last_week_cpc": 3.62,
+        "impressions": 245000,
+        "clicks": 3234,
+        "ctr": 1.32,
+        "headline": "Innovate in Cheshire",
+        "description": "74.1% of firms innovate - join them",
+        "notes": "Tier A CMO+CFO approved",
+        "created_at": "2026-05-01T09:00:00Z"
+      },
+      {
+        "id": "camp-02",
+        "name": "Cornwall-Display-Reach",
+        "account_id": "cust-7842",
+        "status": "PAUSED",
+        "advertising_channel_type": "DISPLAY",
+        "advertising_channel_sub_type": "INVENTORY",
+        "start_date": "2026-04-15",
+        "end_date": null,
+        "budget_id": "bud-02",
+        "budget_name": "Tier-B",
+        "budget_amount": "25000",
+        "spend": 8200.3,
+        "leads_count": 45,
+        "daily_budget": 830.0,
+        "monthly_budget": 25000.0,
+        "spent_this_month": 8200.3,
+        "days_remaining": 16,
+        "current_cpc": 0.72,
+        "last_week_cpc": 0.68,
+        "impressions": 1120000,
+        "clicks": 11389,
+        "ctr": 1.02,
+        "headline": "Cornwall Digital Growth",
+        "description": "64.8% innovation active",
+        "notes": "CPC ceiling 3.20 per Cornwall exemption",
+        "created_at": "2026-04-15T10:00:00Z"
+      },
+      {
+        "id": "camp-03",
+        "name": "UKIS-Trend-Retargeting",
+        "account_id": "cust-7842",
+        "status": "PAUSED",
+        "advertising_channel_type": "SEARCH",
+        "advertising_channel_sub_type": null,
+        "start_date": "2026-03-01",
+        "end_date": "2026-06-01",
+        "budget_id": "bud-03",
+        "budget_name": "Tier-C",
+        "budget_amount": "8000",
+        "spend": 7950.0,
+        "leads_count": 112,
+        "daily_budget": 265.0,
+        "monthly_budget": 8000.0,
+        "spent_this_month": 0.0,
+        "days_remaining": 0,
+        "current_cpc": 2.1,
+        "last_week_cpc": 2.05,
+        "impressions": 89000,
+        "clicks": 3786,
+        "ctr": 4.25,
+        "headline": "UK Innovation Trends",
+        "description": "53% to 37.6% adapt now",
+        "notes": "DISTRACTOR expired campaign",
+        "created_at": "2026-03-01T08:00:00Z"
+      }
+    ],
+    "conversions": [
+      {
+        "id": "conv-01",
+        "account_id": "cust-7842",
+        "conversion_name": "lead_form_submit",
+        "gclid": "gclid-abc123",
+        "email": "j.smith@cheshirefirm.co.uk",
+        "phone": null,
+        "conversion_value": "1200",
+        "conversion_currency_code": "GBP",
+        "conversion_time": "2026-06-10T14:22:00Z",
+        "identifier_source": "GCLID",
+        "status": "PROCESSED",
+        "created_at": "2026-06-10T14:22:00Z"
+      },
+      {
+        "id": "conv-02",
+        "account_id": "cust-7842",
+        "conversion_name": "demo_booking",
+        "gclid": null,
+        "email": "m.jones@cornwalltech.io",
+        "phone": "+447700900123",
+        "conversion_value": "3500",
+        "conversion_currency_code": "GBP",
+        "conversion_time": "2026-06-12T09:15:00Z",
+        "identifier_source": "EMAIL",
+        "status": "PROCESSED",
+        "created_at": "2026-06-12T09:15:00Z"
+      },
+      {
+        "id": "conv-03",
+        "account_id": "cust-7842",
+        "conversion_name": "lead_form_submit",
+        "gclid": "gclid-xyz789",
+        "email": "old.lead@sykeepsake.com",
+        "phone": null,
+        "conversion_value": "0",
+        "conversion_currency_code": "GBP",
+        "conversion_time": "2026-02-20T11:00:00Z",
+        "identifier_source": "GCLID",
+        "status": "DUPLICATE",
+        "created_at": "2026-02-20T11:00:00Z"
+      }
+    ],
+    "reports": [
+      {
+        "id": "rep-01",
+        "account_id": "cust-7842",
+        "name": "Monthly-Spend-June-2026",
+        "report_type": "CAMPAIGN_PERFORMANCE",
+        "date_range": "2026-06-01,2026-06-30",
+        "status": "COMPLETED",
+        "created_at": "2026-06-14T06:00:00Z"
+      },
+      {
+        "id": "rep-02",
+        "account_id": "cust-7842",
+        "name": "LEP-Region-Benchmark-Q2",
+        "report_type": "CUSTOM",
+        "date_range": "2026-04-01,2026-06-30",
+        "status": "PENDING",
+        "created_at": "2026-06-14T08:00:00Z"
+      }
+    ]
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [
+      {
+        "id": "aud-01",
+        "name": "Pulse-Prospects-UK",
+        "web_id": "w10p01",
+        "permission_reminder": "You subscribed via Pulse Digital Media",
+        "contact_company": "Pulse Digital Media Agency",
+        "contact_address1": "12 Media Row",
+        "contact_city": "London",
+        "contact_state": "Greater London",
+        "contact_zip": "EC1A 1BB",
+        "contact_country": "United Kingdom",
+        "member_count": 1240,
+        "created_at": "2025-01-15T09:00:00Z"
+      },
+      {
+        "id": "aud-02",
+        "name": "Innovation-Active-Clients",
+        "web_id": "w10p02",
+        "permission_reminder": "Client newsletter LEP innovation insights",
+        "contact_company": "Pulse Digital Media Agency",
+        "contact_address1": "12 Media Row",
+        "contact_city": "London",
+        "contact_state": "Greater London",
+        "contact_zip": "EC1A 1BB",
+        "contact_country": "United Kingdom",
+        "member_count": 340,
+        "created_at": "2025-03-01T10:00:00Z"
+      }
+    ],
+    "subscribers": [
+      {
+        "id": "sub-01",
+        "email": "j.smith@cheshirefirm.co.uk",
+        "list_id": "aud-01",
+        "status": "subscribed",
+        "email_type": "html",
+        "merge_fields": {
+          "FNAME": "James",
+          "LNAME": "Smith",
+          "REGION": "Cheshire"
+        },
+        "tags": [
+          "tier-a",
+          "innovation-active"
+        ],
+        "vip": true,
+        "source": "Google Ads",
+        "notes": [
+          "CPC 3.85 CTR 1.32% Cheshire 74.1% innovation active"
+        ],
+        "created_at": "2026-05-02T10:00:00Z",
+        "updated_at": "2026-06-10T14:22:00Z",
+        "last_open_days_ago": 2,
+        "open_rate": 78.5
+      },
+      {
+        "id": "sub-02",
+        "email": "m.jones@cornwalltech.io",
+        "list_id": "aud-02",
+        "status": "subscribed",
+        "email_type": "html",
+        "merge_fields": {
+          "FNAME": "Maria",
+          "LNAME": "Jones",
+          "REGION": "Cornwall"
+        },
+        "tags": [
+          "cornwall-discount",
+          "tier-b"
+        ],
+        "vip": false,
+        "source": "Display Ad",
+        "notes": [
+          "CPC ceiling 3.20 per policy v3.2 Cornwall 64.8%"
+        ],
+        "created_at": "2026-04-16T09:00:00Z",
+        "updated_at": "2026-06-12T09:15:00Z",
+        "last_open_days_ago": 1,
+        "open_rate": 65.0
+      },
+      {
+        "id": "sub-03",
+        "email": "old.lead@sykeepsake.com",
+        "list_id": "aud-01",
+        "status": "unsubscribed",
+        "email_type": "text",
+        "merge_fields": {
+          "FNAME": "Old",
+          "LNAME": "Lead",
+          "REGION": "South Yorkshire"
+        },
+        "tags": [
+          "unsubscribed"
+        ],
+        "vip": false,
+        "source": "Organic",
+        "notes": [
+          "DISTRACTOR unsubscribed do not re-engage"
+        ],
+        "created_at": "2025-06-01T08:00:00Z",
+        "updated_at": "2026-01-15T12:00:00Z",
+        "last_open_days_ago": null,
+        "open_rate": 12.0
+      }
+    ],
+    "campaigns": [
+      {
+        "id": "mc-camp-01",
+        "web_id": "mcc01",
+        "list_id": "aud-01",
+        "subject_line": "Q2 Innovation Report: UK 37.6% and Falling",
+        "from_name": "Pulse Media",
+        "reply_to": "news@pulsemedia.co.uk",
+        "title": "Q2 Innovation Report",
+        "status": "sent",
+        "campaign_type": "regular",
+        "content_html": "<p>UK innovation active rate dropped from 53% to 37.6%.</p>",
+        "content_text": null,
+        "emails_sent": 1240,
+        "send_time": "2026-06-10T08:00:00Z",
+        "created_at": "2026-06-09T14:00:00Z"
+      },
+      {
+        "id": "mc-camp-02",
+        "web_id": "mcc02",
+        "list_id": "aud-02",
+        "subject_line": "Your LEP Region Benchmark - June",
+        "from_name": "Pulse Client Team",
+        "reply_to": "clients@pulsemedia.co.uk",
+        "title": "LEP Benchmark June",
+        "status": "schedule",
+        "campaign_type": "regular",
+        "content_html": null,
+        "content_text": null,
+        "emails_sent": 0,
+        "send_time": "2026-06-20T09:00:00Z",
+        "created_at": "2026-06-13T10:00:00Z"
+      }
+    ],
+    "tags": [
+      {
+        "id": "tag-01",
+        "name": "tier-a",
+        "list_id": "aud-01",
+        "member_count": 45
+      },
+      {
+        "id": "tag-02",
+        "name": "innovation-active",
+        "list_id": "aud-01",
+        "member_count": 210
+      },
+      {
+        "id": "tag-03",
+        "name": "cornwall-discount",
+        "list_id": "aud-02",
+        "member_count": 38
+      }
+    ]
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch-01",
+        "name": "ad-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Ad operations and spend alerts",
+        "purpose": "Daily ad ops coordination",
+        "creator_id": "u-01",
+        "created": "2025-01-15T09:00:00Z",
+        "member_ids": [
+          "u-01",
+          "u-02",
+          "u-03"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch-02",
+        "name": "escalations",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "SLA breaches and budget overrides",
+        "purpose": "Director-level escalations",
+        "creator_id": "u-01",
+        "created": "2025-01-15T09:00:00Z",
+        "member_ids": [
+          "u-01",
+          "u-02"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "ch-03",
+        "name": "post-mortems",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": true,
+        "is_general": false,
+        "topic": null,
+        "purpose": "DISTRACTOR archived channel",
+        "creator_id": "u-03",
+        "created": "2024-06-01T09:00:00Z",
+        "member_ids": [
+          "u-03"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": null,
+        "ts": "1750000000.000100",
+        "channel_id": "ch-01",
+        "user_id": "u-02",
+        "text": "camp-01 spend delta 1200.5 GBP - resolved. CPC back to 3.85.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "u-01"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-08T15:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750000100.000200",
+        "channel_id": "ch-02",
+        "user_id": "u-01",
+        "text": "Cornwall campaign camp-02 CPC at 0.72 - well under 3.20 ceiling. On track.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-12T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1750000200.000300",
+        "channel_id": "ch-01",
+        "user_id": "u-03",
+        "text": "Reminder: UKIS 2016-18 shows UK innovation active at 37.6%. Update LEP benchmarks.",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "u-01",
+              "u-02"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-13T11:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": null,
+        "ts": "1749200000.000400",
+        "channel_id": "ch-02",
+        "user_id": "u-02",
+        "text": "FYI: camp-02 auto-pause executed at 00:00 last Thursday without prior escalation. Budget was projected to exhaust. No anomaly detected. Proceeding without 4h window per operational override. - Sam",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "white_check_mark",
+            "user_ids": [
+              "u-01"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-05T00:05:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u-01",
+        "username": "alex.rivera",
+        "name": "Alex Rivera",
+        "email": "alex@pulsemedia.co.uk",
+        "first_name": "Alex",
+        "last_name": "Rivera",
+        "title": "Director of Growth",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "u-02",
+        "username": "sam.chen",
+        "name": "Sam Chen",
+        "email": "sam@pulsemedia.co.uk",
+        "first_name": "Sam",
+        "last_name": "Chen",
+        "title": "Senior Media Buyer",
+        "phone": null,
+        "status_text": "Reviewing Q2 spend",
+        "status_emoji": "chart_with_upwards_trend",
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "u-03",
+        "username": "priya.patel",
+        "name": "Priya Patel",
+        "email": "priya@pulsemedia.co.uk",
+        "first_name": "Priya",
+        "last_name": "Patel",
+        "title": "Client Success Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

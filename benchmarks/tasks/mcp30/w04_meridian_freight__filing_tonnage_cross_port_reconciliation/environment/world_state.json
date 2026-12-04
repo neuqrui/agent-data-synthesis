@@ -1,0 +1,1093 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:34:28.973452Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "google_sheets",
+      "zendesk",
+      "slack",
+      "asana"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {
+      "create_task": [
+        {
+          "id": "asana_6838e647d5434f378531b13b17e24731",
+          "action_key": "create_task",
+          "params": {
+            "name": "Review Q1 2018 port freight stats (112.0 Mt, -4% YoY)",
+            "project": "Port Compliance",
+            "due": "2026-07-01T09:00:00Z",
+            "assignee": "u_harper"
+          },
+          "created_at": "2026-06-10T08:00:00Z"
+        },
+        {
+          "id": "asana_42959db1a8e442d1804623350a291f1d",
+          "action_key": "create_task",
+          "params": {
+            "name": "File MSD2X statutory return for Grimsby & Immingham",
+            "project": "Statutory Returns",
+            "due": "2026-08-15T17:00:00Z",
+            "assignee": "u_chen"
+          },
+          "created_at": "2026-06-10T08:05:00Z"
+        },
+        {
+          "id": "asana_ed46138bf5384302bf6ce7f7862f05dc",
+          "action_key": "create_task",
+          "params": {
+            "name": "Audit cargo coding: wood pulp=91, wood chip=29, pellets=24",
+            "project": "Data Quality",
+            "due": "2026-07-20T12:00:00Z",
+            "assignee": "u_okafor"
+          },
+          "created_at": "2026-06-11T09:00:00Z"
+        }
+      ],
+      "add_comment": [
+        {
+          "id": "asana_27fea75500564e519a9138d5f126581e",
+          "action_key": "add_comment",
+          "params": {
+            "task": "Review Q1 2018 port freight stats",
+            "text": "Unitised traffic 5.2M units (-3%). Container loaded proportion 72%."
+          },
+          "created_at": "2026-06-10T10:00:00Z"
+        }
+      ]
+    }
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "GM-001",
+        "thread_id": "TH-001",
+        "from_": "s.harper@meridianfreight.co.uk",
+        "from_name": "Sarah Harper",
+        "to": [
+          "j.chen@meridianfreight.co.uk",
+          "a.okafor@meridianfreight.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "MSD2X 2025 filing deadline and port code validation",
+        "body_plain": "Team, MSD2X returns due 31 Mar 2026. Validate all port codes against A3 list. 2014 total was 503.2 Mt with 72% container loaded.",
+        "body_html": null,
+        "snippet": "MSD2X returns due 31 Mar 2026...",
+        "label_ids": [
+          "L-001"
+        ],
+        "attachment_ids": [
+          "AT-001"
+        ],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1718000000,
+        "internal_date": 1718000000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "GM-002",
+        "thread_id": "TH-002",
+        "from_": "j.chen@meridianfreight.co.uk",
+        "from_name": "James Chen",
+        "to": [
+          "a.okafor@meridianfreight.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Cargo coding audit: 14 miscoded entries found",
+        "body_plain": "Found wood pulp coded as 29 (wood chip) instead of 91. Also iron/steel product coded 21 (ore) instead of 92. Please fix per guidance doc.",
+        "body_html": null,
+        "snippet": "Found wood pulp coded as 29...",
+        "label_ids": [
+          "L-002"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1718100000,
+        "internal_date": 1718100000000000,
+        "size_estimate": 1024
+      },
+      {
+        "id": "GM-003",
+        "thread_id": "TH-003",
+        "from_": "bot@hubspot-sync.io",
+        "from_name": "HubSpot Bot",
+        "to": [
+          "s.harper@meridianfreight.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "CRM migration scheduled (distractor)",
+        "body_plain": "HubSpot CRM migration on Jul 1. No port operations impact.",
+        "body_html": null,
+        "snippet": "HubSpot CRM migration...",
+        "label_ids": [
+          "L-003"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1718200000,
+        "internal_date": 1718200000000000,
+        "size_estimate": 512
+      }
+    ],
+    "labels": [
+      {
+        "id": "L-001",
+        "name": "Statutory Returns",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 12,
+        "messages_unread": 2
+      },
+      {
+        "id": "L-002",
+        "name": "Data Quality",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 8,
+        "messages_unread": 1
+      },
+      {
+        "id": "L-003",
+        "name": "Distractor-CRM",
+        "label_type": "user",
+        "message_list_visibility": "hide",
+        "label_list_visibility": "label_hide",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "AT-001",
+        "message_id": "GM-001",
+        "filename": "msd2x-form-2025.ods",
+        "mime_type": "application/vnd.oasis.opendocument.spreadsheet",
+        "size": 61239,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "TH-001",
+        "message_ids": [
+          "GM-001"
+        ]
+      },
+      {
+        "id": "TH-002",
+        "message_ids": [
+          "GM-002"
+        ]
+      },
+      {
+        "id": "TH-003",
+        "message_ids": [
+          "GM-003"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "SS-001",
+        "title": "Port Freight Tonnage 2014-2018",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Year",
+          "Total Mt",
+          "Unitised Units",
+          "Container Pct",
+          "Top Port"
+        ]
+      },
+      {
+        "id": "SS-002",
+        "title": "MSD2X Submission Log 2025",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Port Code",
+          "Port Name",
+          "Sender ID",
+          "Inward Units",
+          "Outward Units",
+          "Status"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "WS-001",
+        "spreadsheet_id": "SS-001",
+        "title": "Annual Tonnage",
+        "headers": [
+          "Year",
+          "Total Mt",
+          "Unitised Units",
+          "Container Pct",
+          "Top Port"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "WS-002",
+        "spreadsheet_id": "SS-002",
+        "title": "2025 Returns",
+        "headers": [
+          "Port Code",
+          "Port Name",
+          "Sender ID",
+          "Inward Units",
+          "Outward Units",
+          "Status"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "R-001",
+        "spreadsheet_id": "SS-001",
+        "worksheet_id": "WS-001",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "R-002",
+        "spreadsheet_id": "SS-001",
+        "worksheet_id": "WS-001",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "R-003",
+        "spreadsheet_id": "SS-001",
+        "worksheet_id": "WS-001",
+        "row_id": 3,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "R-004",
+        "spreadsheet_id": "SS-002",
+        "worksheet_id": "WS-002",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "R-005",
+        "spreadsheet_id": "SS-002",
+        "worksheet_id": "WS-002",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "CH-001",
+        "name": "port-compliance",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "MSD2X/MSD5 returns and cargo coding",
+        "purpose": "Track statutory port freight returns",
+        "creator_id": "SL-001",
+        "created": "2025-01-10T00:00:00Z",
+        "member_ids": [
+          "SL-001",
+          "SL-002",
+          "SL-003"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "CH-002",
+        "name": "data-quality",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Cargo miscoding and TEU reconciliation",
+        "purpose": "Fix coding errors per guidance",
+        "creator_id": "SL-002",
+        "created": "2025-02-01T00:00:00Z",
+        "member_ids": [
+          "SL-002",
+          "SL-003"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "CH-003",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": null,
+        "purpose": "Company-wide",
+        "creator_id": "SL-001",
+        "created": "2025-01-01T00:00:00Z",
+        "member_ids": [
+          "SL-001",
+          "SL-002",
+          "SL-003",
+          "SL-004"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "M-001",
+        "ts": "1718000000.000100",
+        "channel_id": "CH-001",
+        "user_id": "SL-001",
+        "text": "MSD2X due 31 Mar 2026. 2014 baseline: 503.2 Mt, 81% international, 22.8M units.",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "SL-002",
+              "SL-003"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-06-10T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-002",
+        "ts": "1718000100.000200",
+        "channel_id": "CH-002",
+        "user_id": "SL-002",
+        "text": "14 miscoded entries: wood pulp coded 29 not 91. Fix per cargo-categorisation-guidance.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-11T14:30:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M-003",
+        "ts": "1718000200.000300",
+        "channel_id": "CH-003",
+        "user_id": "SL-004",
+        "text": "Distractor: HubSpot CRM migration Jul 1. No port ops action needed.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "hubspot-bot",
+        "bot_icon": ":hs:",
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-06-12T08:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "SL-001",
+        "username": "s.harper",
+        "name": "Sarah Harper",
+        "email": "s.harper@meridianfreight.co.uk",
+        "first_name": "Sarah",
+        "last_name": "Harper",
+        "title": "Compliance Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "SL-002",
+        "username": "j.chen",
+        "name": "James Chen",
+        "email": "j.chen@meridianfreight.co.uk",
+        "first_name": "James",
+        "last_name": "Chen",
+        "title": "Data Quality Mgr",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "SL-003",
+        "username": "a.okafor",
+        "name": "Amara Okafor",
+        "email": "a.okafor@meridianfreight.co.uk",
+        "first_name": "Amara",
+        "last_name": "Okafor",
+        "title": "Port Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "SL-004",
+        "username": "hubspot-bot",
+        "name": "HubSpot Bot",
+        "email": "bot@hubspot-sync.io",
+        "first_name": null,
+        "last_name": null,
+        "title": null,
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [
+      {
+        "id": "T-1001",
+        "subject": "MSD2X form rejected - port code mismatch",
+        "description": null,
+        "status": "open",
+        "priority": "high",
+        "ticket_type": "incident",
+        "requester_id": "U-201",
+        "assignee_id": "U-101",
+        "group_id": "G-1",
+        "organization_id": "O-1",
+        "channel": null,
+        "tags": [
+          "msd2x",
+          "port-code"
+        ],
+        "comments": [
+          {
+            "id": "C-1",
+            "body": "Port code GBGRM not in A3 lookup. Checking maritime-code-lists.",
+            "public": true,
+            "author_id": "U-101",
+            "created_at": "2026-06-10T08:30:00Z"
+          }
+        ],
+        "external_id": null,
+        "created_at": "2026-06-10T08:00:00Z",
+        "updated_at": "2026-06-10T09:00:00Z"
+      },
+      {
+        "id": "T-1002",
+        "subject": "Cargo miscoding: iron/steel coded 21 instead of 92",
+        "description": null,
+        "status": "pending",
+        "priority": "normal",
+        "ticket_type": "question",
+        "requester_id": "U-202",
+        "assignee_id": "U-102",
+        "group_id": "G-1",
+        "organization_id": "O-2",
+        "channel": null,
+        "tags": [
+          "cargo-coding"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-11T14:00:00Z",
+        "updated_at": "2026-06-12T10:00:00Z"
+      },
+      {
+        "id": "T-1003",
+        "subject": "Minor port MSD5 overdue - River Ouse (GB222)",
+        "description": null,
+        "status": "open",
+        "priority": "urgent",
+        "ticket_type": "task",
+        "requester_id": "U-203",
+        "assignee_id": "U-101",
+        "group_id": "G-2",
+        "organization_id": "O-3",
+        "channel": null,
+        "tags": [
+          "msd5",
+          "minor-port"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-12T07:00:00Z",
+        "updated_at": "2026-06-12T07:00:00Z"
+      },
+      {
+        "id": "T-1004",
+        "subject": "HubSpot CRM sync error (distractor)",
+        "description": null,
+        "status": "closed",
+        "priority": "low",
+        "ticket_type": "problem",
+        "requester_id": "U-204",
+        "assignee_id": "U-103",
+        "group_id": "G-3",
+        "organization_id": "O-4",
+        "channel": null,
+        "tags": [
+          "hubspot"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-01T10:00:00Z",
+        "updated_at": "2026-06-02T10:00:00Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "U-101",
+        "name": "Sarah Harper",
+        "email": "s.harper@meridianfreight.co.uk",
+        "phone": null,
+        "role": "agent",
+        "organization_id": "O-1",
+        "tags": [
+          "compliance"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-01-15T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "U-102",
+        "name": "James Chen",
+        "email": "j.chen@meridianfreight.co.uk",
+        "phone": null,
+        "role": "agent",
+        "organization_id": "O-1",
+        "tags": [
+          "data-quality"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-02-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "U-103",
+        "name": "HubSync Bot",
+        "email": "bot@hubspot-sync.io",
+        "phone": null,
+        "role": "agent",
+        "organization_id": "O-4",
+        "tags": [
+          "distractor"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": false,
+        "created_at": "2025-06-01T00:00:00Z",
+        "updated_at": "2025-06-01T00:00:00Z"
+      },
+      {
+        "id": "U-201",
+        "name": "Port Ops Grimsby",
+        "email": "ops@grimsbyport.co.uk",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "O-1",
+        "tags": [],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-03-01T00:00:00Z",
+        "updated_at": "2025-03-01T00:00:00Z"
+      },
+      {
+        "id": "U-202",
+        "name": "Cargo Desk Felixstowe",
+        "email": "cargo@felixstowe.co.uk",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "O-2",
+        "tags": [],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-03-01T00:00:00Z",
+        "updated_at": "2025-03-01T00:00:00Z"
+      },
+      {
+        "id": "U-203",
+        "name": "River Ouse Terminal",
+        "email": "admin@riverouse.co.uk",
+        "phone": null,
+        "role": "end-user",
+        "organization_id": "O-3",
+        "tags": [
+          "minor-port"
+        ],
+        "details": null,
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2025-04-01T00:00:00Z",
+        "updated_at": "2025-04-01T00:00:00Z"
+      }
+    ],
+    "organizations": [
+      {
+        "id": "O-1",
+        "name": "Grimsby & Immingham Port Authority",
+        "domain_names": [
+          "grimsbyport.co.uk"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "major-port"
+        ],
+        "group_id": "G-1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2025-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "O-2",
+        "name": "Felixstowe Cargo Operations",
+        "domain_names": [
+          "felixstowe.co.uk"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "major-port"
+        ],
+        "group_id": "G-1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2025-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "O-3",
+        "name": "River Ouse Minor Port",
+        "domain_names": [
+          "riverouse.co.uk"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "minor-port"
+        ],
+        "group_id": "G-2",
+        "shared_tickets": false,
+        "shared_comments": false,
+        "external_id": null,
+        "created_at": "2025-02-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "O-4",
+        "name": "HubSync Ltd (Distractor)",
+        "domain_names": [
+          "hubspot-sync.io"
+        ],
+        "details": null,
+        "notes": null,
+        "tags": [
+          "distractor"
+        ],
+        "group_id": "G-3",
+        "shared_tickets": false,
+        "shared_comments": false,
+        "external_id": null,
+        "created_at": "2025-06-01T00:00:00Z",
+        "updated_at": "2025-06-01T00:00:00Z"
+      }
+    ],
+    "groups": [
+      {
+        "id": "G-1",
+        "name": "Major Port Compliance",
+        "description": "MSD2X returns and cargo coding",
+        "created_at": "2025-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "G-2",
+        "name": "Minor Port Returns",
+        "description": "MSD5 statutory returns",
+        "created_at": "2025-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "G-3",
+        "name": "IT Sync (Distractor)",
+        "description": "Unrelated CRM sync",
+        "created_at": "2025-06-01T00:00:00Z",
+        "updated_at": "2025-06-01T00:00:00Z"
+      }
+    ]
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

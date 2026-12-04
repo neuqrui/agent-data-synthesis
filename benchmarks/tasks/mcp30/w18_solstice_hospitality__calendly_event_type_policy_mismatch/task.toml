@@ -1,0 +1,5 @@
+name = "w18_solstice_hospitality__calendly_event_type_policy_mismatch"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w18_solstice_hospitality"
+docker_image = "office-mcp-synth:1"

@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "xlsx_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "path": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "min_bytes": 2000,
+      "valid_format": true,
+      "description": "Workbook deliverable present and a valid xlsx."
+    },
+    {
+      "id": "docx_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "path": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "min_bytes": 1000,
+      "valid_format": true,
+      "description": "Memo deliverable present and a valid docx."
+    },
+    {
+      "id": "variance_shape",
+      "type": "table_shape",
+      "weight": 3,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "min_rows": 153,
+      "required_columns": ["rank","geography_code","la_code","la_name","region","gce_2024_25","pop_2024_25","rate_2024_25","gce_2025_26","pop_2025_26","rate_2025_26","change_gbp","change_pct","gap_to_region_pct","gap_to_england_pct"],
+      "description": "Variance & Benchmark tab holds all 153 LAs with the required columns."
+    },
+    {
+      "id": "variance_northumberland",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Northumberland" },
+      "expected": { "rank": 32, "rate_2024_25": 68576, "rate_2025_26": 76216, "change_gbp": 7640, "change_pct": 11.1 },
+      "abs_tol": 1.0,
+      "description": "Northumberland row: rank 32, rates and change tie to Table 16."
+    },
+    {
+      "id": "variance_gateshead",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Gateshead" },
+      "expected": { "rank": 31, "rate_2024_25": 78132, "rate_2025_26": 86947, "change_pct": 11.3 },
+      "abs_tol": 1.0,
+      "description": "Gateshead (peer) row ties to Table 16."
+    },
+    {
+      "id": "variance_wmf_kept",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Westmorland and Furness" },
+      "expected": { "rank": 131, "rate_2024_25": 75801, "rate_2025_26": 78071, "change_gbp": 2270, "change_pct": 3.0 },
+      "abs_tol": 1.0,
+      "description": "Westmorland and Furness is kept in the screen (valid 2024-25 baseline) and ranked correctly."
+    },
+    {
+      "id": "variance_top",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Warrington" },
+      "expected": { "rank": 1 },
+      "description": "Warrington is rank 1 (top of the growth screen)."
+    },
+    {
+      "id": "variance_bottom",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Brent" },
+      "expected": { "rank": 153 },
+      "description": "Brent is rank 153 (bottom of the growth screen)."
+    },
+    {
+      "id": "variance_formulas",
+      "type": "xlsx_formula_present",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "min_formula_cells": 153,
+      "description": "Recomputed per-capita rates are live formulas (GCE / population x 100,000)."
+    },
+    {
+      "id": "recon_shape",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Reconciliation",
+      "min_rows": 5,
+      "required_columns": ["geography_code","name","level","gce_2025_26_file","gce_2024_25_file","gce_match","pop_2025_26_file","pop_2024_25_file","pop_match","rate_2025_26_file","rate_2024_25_file","rate_match","note"],
+      "description": "Reconciliation tab present with the required columns and at least the mandatory spot-check rows."
+    },
+    {
+      "id": "recon_england",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Reconciliation",
+      "where": { "name": "England" },
+      "expected": { "rate_2025_26_file": 63297, "rate_2024_25_file": 63297 },
+      "description": "England 2024-25 baseline reconciles across both files."
+    },
+    {
+      "id": "recon_northeast",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Reconciliation",
+      "where": { "name": "North East" },
+      "expected": { "rate_2025_26_file": 68247, "rate_2024_25_file": 68247 },
+      "description": "North East (in-scope region) 2024-25 baseline reconciles across both files."
+    },
+    {
+      "id": "recon_northumberland",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Reconciliation",
+      "where": { "name": "Northumberland" },
+      "expected": { "rate_2025_26_file": 68576, "rate_2024_25_file": 68576 },
+      "description": "Northumberland (subject) 2024-25 baseline reconciles across both files."
+    },
+    {
+      "id": "recon_gateshead",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Reconciliation",
+      "where": { "name": "Gateshead" },
+      "expected": { "rate_2025_26_file": 78132, "rate_2024_25_file": 78132 },
+      "description": "Gateshead (peer) 2024-25 baseline reconciles across both files."
+    },
+    {
+      "id": "recon_fullscreen_153",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "regex": true,
+      "patterns": ["153\\s*(?:/|of)\\s*153|153\\s*(?:match|reconcil)|all\\s+153"],
+      "description": "Full-screen 2024-25 baseline result (153/153) is logged in the workbook."
+    },
+    {
+      "id": "memo_sections",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "sections": ["Findings", "Drivers", "Benchmark position", "Recommendation"],
+      "description": "Memo has the four required sections in order."
+    },
+    {
+      "id": "memo_entities",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "patterns": ["Northumberland", "Gateshead", "North East", "England", "Westmorland and Furness"],
+      "description": "Memo names the subject, peer, region, England and the WMF handling."
+    },
+    {
+      "id": "memo_growth_metric",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "file": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "value": 11.1,
+      "abs_tol": 0.1,
+      "near_keywords": ["Northumberland"],
+      "window": 200,
+      "description": "Memo states Northumberland's per-capita growth (~11.1%)."
+    },
+    {
+      "id": "memo_153",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "value": 153,
+      "near_keywords": ["153"],
+      "window": 60,
+      "description": "Memo references the full 153-authority screen."
+    },
+    {
+      "id": "memo_workbook_reconcile",
+      "type": "cross_file_reconciles",
+      "weight": 2,
+      "doc_file": "Northumberland_ASC_per_capita_memo_2025-26.docx",
+      "table_file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "where": { "la_name": "Northumberland" },
+      "column": "change_pct",
+      "abs_tol": 0.1,
+      "near_keywords": ["Northumberland"],
+      "description": "The growth figure in the memo ties to the workbook."
+    },
+    {
+      "id": "no_real_terms_column",
+      "type": "table_column_absent",
+      "weight": 1,
+      "file": "Northumberland_ASC_per_capita_2025-26_review.xlsx",
+      "sheet": "Variance & Benchmark",
+      "patterns": ["real"],
+      "description": "No invented real-terms LA column (Table 16 LA rates are cash-only)."
+    }
+  ]
+}

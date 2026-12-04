@@ -1,0 +1,1662 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:30:35.720863Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "slack",
+      "quickbooks",
+      "gmail",
+      "docusign",
+      "monday"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {
+      "create_item": [
+        {
+          "id": "monday_3b5f04fc5d234913ae4c2e6ebebb4501",
+          "action_key": "create_item",
+          "params": {
+            "board_id": "b_steel_ppn022",
+            "name": "HS2 Phase 2a – Steel Frame (1,240 t)",
+            "status": "In Progress",
+            "group_id": "g_active",
+            "column_values": {
+              "tonnage_t": 1240,
+              "product_type": "Structural Steel – Hot Rolled Sections",
+              "origin": "UK",
+              "en10204": "Type 3.1",
+              "cdn_confirmed": true,
+              "value_gbp": 18750000,
+              "ppn022_threshold": "≥£10m AND >500t"
+            }
+          },
+          "created_at": "2026-07-15T09:00:00Z"
+        },
+        {
+          "id": "monday_da4bf3a1f6904c66ab1d62c573506b8f",
+          "action_key": "create_item",
+          "params": {
+            "board_id": "b_steel_ppn022",
+            "name": "Crossrail Extension – Piling Casing (310 t)",
+            "status": "Pending CDN",
+            "group_id": "g_active",
+            "column_values": {
+              "tonnage_t": 310,
+              "product_type": "Steel Pipe – Line Pipe",
+              "origin": "France",
+              "en10204": "Type 3.1",
+              "cdn_confirmed": false,
+              "value_gbp": 4200000,
+              "ppn022_threshold": "<£10m AND <500t – no CDN required"
+            }
+          },
+          "created_at": "2026-07-16T11:30:00Z"
+        },
+        {
+          "id": "monday_5c84a066693d4510936787a2320c5693",
+          "action_key": "create_item",
+          "params": {
+            "board_id": "b_steel_ppn022",
+            "name": "NHS Royal Infirmary – Rebar (890 t)",
+            "status": "In Progress",
+            "group_id": "g_active",
+            "column_values": {
+              "tonnage_t": 890,
+              "product_type": "Steel Bar – Reinforcement",
+              "origin": "UK",
+              "en10204": "Type 3.1",
+              "cdn_confirmed": true,
+              "value_gbp": 11200000,
+              "ppn022_threshold": ">500t – CDN required"
+            }
+          },
+          "created_at": "2026-07-17T08:15:00Z"
+        },
+        {
+          "id": "monday_063cd1239d7642da94fa99f215a8f2be",
+          "action_key": "create_item",
+          "params": {
+            "board_id": "b_steel_ppn022",
+            "name": "Distractor – Office Furniture Steel Frames (12 t)",
+            "status": "Complete",
+            "group_id": "g_closed",
+            "column_values": {
+              "tonnage_t": 12,
+              "product_type": "Steel Sheet – Cold Rolled",
+              "origin": "Germany",
+              "en10204": "Type 3.1",
+              "cdn_confirmed": false,
+              "value_gbp": 85000,
+              "ppn022_threshold": "Out of scope – <£10m AND <500t"
+            }
+          },
+          "created_at": "2026-06-01T10:00:00Z"
+        }
+      ],
+      "update_item": [
+        {
+          "id": "monday_afff8cf168b74a87bcba3ad2d005c1e6",
+          "action_key": "update_item",
+          "params": {
+            "board_id": "b_steel_ppn022",
+            "item_id": "itm_003",
+            "column_values": {
+              "status": "CDN Confirmed 2026-07-20",
+              "cdn_ref": "CDN-2026-00482"
+            }
+          },
+          "created_at": "2026-07-20T14:00:00Z"
+        }
+      ]
+    }
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [
+      {
+        "id": "env_001",
+        "created_date_time": "2026-07-10T09:00:00Z",
+        "last_modified_date_time": "2026-07-18T16:00:00Z",
+        "envelope_id": "a1b2c3d4-0001",
+        "status": "completed",
+        "sent_date_time": "2026-07-10T09:05:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": "2026-07-18T16:00:00Z",
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "Tata Steel UK – 1,240t Structural Steel, EN10204 3.1, UK origin",
+        "email_subject": "Steel Supply Contract – HS2 Phase 2a (PPN 022 Clause)",
+        "email_blurb": null,
+        "template_id": "tpl_steel_001",
+        "sender": {
+          "user_name": "Sarah Chen",
+          "user_id": "u_001",
+          "email": "s.chen@apexprocurement.co.uk"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "James Okafor",
+            "email": "j.okafor@tatasteel.co.uk",
+            "status": "completed",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [
+          {
+            "recipient_id": "2",
+            "name": "DBT Compliance",
+            "email": "steel.data@dbt.gov.uk",
+            "routing_order": "1"
+          }
+        ],
+        "custom_fields": {
+          "ppn_ref": "PPN 022/2026",
+          "steel_tonnage": "1240",
+          "origin": "UK",
+          "en10204_type": "3.1"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "HS2_Steel_Contract_PPN022.pdf",
+            "document_type": "pdf",
+            "order": "1",
+            "pages": "24"
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": true,
+        "allow_view_history": true
+      },
+      {
+        "id": "env_002",
+        "created_date_time": "2026-07-16T10:00:00Z",
+        "last_modified_date_time": "2026-07-16T10:00:00Z",
+        "envelope_id": "a1b2c3d4-0002",
+        "status": "sent",
+        "sent_date_time": "2026-07-16T10:02:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": null,
+        "voided_date_time": null,
+        "voided_reason": null,
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "ArcelorMittal – 310t Line Pipe, EN10204 3.1, France origin",
+        "email_subject": "Steel Supply – Crossrail Piling (ArcelorMittal)",
+        "email_blurb": null,
+        "template_id": "tpl_steel_001",
+        "sender": {
+          "user_name": "Sarah Chen",
+          "user_id": "u_001",
+          "email": "s.chen@apexprocurement.co.uk"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "Claire Dubois",
+            "email": "c.dubois@arcelormittal.com",
+            "status": "sent",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [],
+        "custom_fields": {
+          "ppn_ref": "PPN 022/2026",
+          "steel_tonnage": "310",
+          "origin": "France",
+          "en10204_type": "3.1"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "Crossrail_Pipe_Contract.pdf",
+            "document_type": "pdf",
+            "order": "1",
+            "pages": "18"
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": true,
+        "allow_view_history": true
+      },
+      {
+        "id": "env_003",
+        "created_date_time": "2026-07-01T08:00:00Z",
+        "last_modified_date_time": "2026-07-05T12:00:00Z",
+        "envelope_id": "a1b2c3d4-0003",
+        "status": "voided",
+        "sent_date_time": "2026-07-01T08:05:00Z",
+        "delivered_date_time": null,
+        "completed_date_time": null,
+        "voided_date_time": "2026-07-05T12:00:00Z",
+        "voided_reason": "Supplier failed EN10204 3.1 attestation; re-sourced to Tata Steel UK",
+        "declined_date_time": null,
+        "status_changed_date_time": null,
+        "description": "VOIDED – SSAB 890t Rebar, national security exemption Sch2 para 25 applied",
+        "email_subject": "Distractor – SSAB Rebar (National Security Exemption)",
+        "email_blurb": null,
+        "template_id": "tpl_steel_001",
+        "sender": {
+          "user_name": "Sarah Chen",
+          "user_id": "u_001",
+          "email": "s.chen@apexprocurement.co.uk"
+        },
+        "signers": [
+          {
+            "recipient_id": "1",
+            "name": "Erik Lindqvist",
+            "email": "e.lindqvist@ssab.com",
+            "status": "voided",
+            "routing_order": "1",
+            "role_name": null
+          }
+        ],
+        "cc_recipients": [],
+        "custom_fields": {
+          "ppn_ref": "PPN 022/2026",
+          "steel_tonnage": "890",
+          "origin": "Sweden",
+          "exemption": "Sch2 para 25"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "SSAB_Rebar_Contract_VOIDED.pdf",
+            "document_type": "pdf",
+            "order": "1",
+            "pages": "20"
+          }
+        ],
+        "uri": null,
+        "certificate_uri": null,
+        "templates_uri": null,
+        "is_signature_provider_envelope": false,
+        "signer_can_sign_on_mobile": true,
+        "allow_comments": true,
+        "allow_markup": true,
+        "allow_view_history": true
+      }
+    ],
+    "templates": [
+      {
+        "id": "tpl_steel_001",
+        "created_date_time": "2026-07-01T00:00:00Z",
+        "last_modified_date_time": "2026-07-10T00:00:00Z",
+        "template_id": "tpl_steel_001",
+        "name": "Steel Supply Contract – PPN 022 Compliant",
+        "description": "Includes PPN 022 clause: CDN confirmation for ≥£10m or >500t, EN10204 Type 3.1 origin data, 10-week annual return to DBT",
+        "email_subject": null,
+        "email_blurb": null,
+        "folder_id": null,
+        "folder_name": null,
+        "owner": {
+          "user_name": "Sarah Chen",
+          "user_id": "u_001",
+          "email": "s.chen@apexprocurement.co.uk"
+        },
+        "documents": [
+          {
+            "document_id": "1",
+            "name": "Steel_Contract_Template_PPN022.pdf",
+            "order": "1"
+          }
+        ],
+        "recipients": [
+          {
+            "recipient_id": "1",
+            "role_name": "Supplier Signatory",
+            "name": null,
+            "email": null,
+            "routing_order": "1"
+          },
+          {
+            "recipient_id": "2",
+            "role_name": "DBT CC",
+            "name": null,
+            "email": null,
+            "routing_order": "2"
+          }
+        ],
+        "page_count": null,
+        "shared": true,
+        "is_active": true,
+        "last_used": null,
+        "fields": [],
+        "uri": null,
+        "folder_uri": null
+      }
+    ],
+    "workspaces": [
+      {
+        "id": "ws_001",
+        "created_date_time": null,
+        "last_modified_date_time": "2026-12-02T17:30:35.721158Z",
+        "workspace_id": "ws_001",
+        "name": "Apex Steel Procurement",
+        "description": "PPN 022 compliant steel contracts",
+        "status": "active",
+        "members": [
+          {
+            "user_id": "u_001",
+            "user_name": "Sarah Chen",
+            "email": "s.chen@apexprocurement.co.uk",
+            "role": "owner"
+          }
+        ],
+        "documents": [],
+        "envelope_ids": [
+          "env_001",
+          "env_002",
+          "env_003"
+        ],
+        "owner_user_id": "u_001",
+        "owner_user_name": "Sarah Chen",
+        "uri": null
+      }
+    ],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "msg_001",
+        "thread_id": "th_001",
+        "from_": "steel.data@dbt.gov.uk",
+        "from_name": "DBT Steel Data Team",
+        "to": [
+          "s.chen@apexprocurement.co.uk"
+        ],
+        "cc": [
+          "m.webb@apexprocurement.co.uk"
+        ],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PPN 022 Annual Steel Data Return – Due 10 Weeks After FY End (31 Mar 2027)",
+        "body_plain": "Dear Apex Procurement Team,\n\nPer PPN 022 (July 2026), in-scope organisations must submit consolidated steel product and origin data to DBT within 10 weeks of financial year end. For FY2026/27, the deadline is 14 June 2027.\n\nRequired fields: Department/Agency, Project, Steel product procured, Country of origin (EN10204 Type 3.1), Melted-and-poured flag, Tonnage, Value, UK producibility.\n\nNote: The new transparency measure (CDN confirmation for ≥£10m or >500t) takes effect 1 October 2026.\n\nRegards, DBT Steel Data Team",
+        "body_html": null,
+        "snippet": "PPN 022 Annual Steel Data Return deadline 14 June 2027",
+        "label_ids": [
+          "lbl_ppn022",
+          "lbl_inbox"
+        ],
+        "attachment_ids": [
+          "att_001"
+        ],
+        "is_read": true,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1752624000,
+        "internal_date": 1752624000000000,
+        "size_estimate": 53510
+      },
+      {
+        "id": "msg_002",
+        "thread_id": "th_002",
+        "from_": "j.okafor@tatasteel.co.uk",
+        "from_name": "James Okafor",
+        "to": [
+          "s.chen@apexprocurement.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "EN10204 Type 3.1 Certificates – HS2 1,240t Delivery",
+        "body_plain": "Hi Sarah,\n\nAttached are the EN10204 Type 3.1 Inspection Certificates for the 1,240t structural steel delivery to HS2 Phase 2a. All product is UK-melted and poured at Port Talbot. Cert #TS-2026-4471 covers all 7 product type categories as per PPN 04/23 clause.\n\nPlease confirm receipt for your annual DBT return.\n\nRegards, James",
+        "body_html": null,
+        "snippet": "EN10204 3.1 certs for HS2 1240t – Port Talbot UK origin",
+        "label_ids": [
+          "lbl_ppn022",
+          "lbl_suppliers"
+        ],
+        "attachment_ids": [
+          "att_002"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1752883200,
+        "internal_date": 1752883200000000,
+        "size_estimate": 267745
+      },
+      {
+        "id": "msg_003",
+        "thread_id": "th_003",
+        "from_": "m.webb@apexprocurement.co.uk",
+        "from_name": "Marcus Webb",
+        "to": [
+          "s.chen@apexprocurement.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: PPN 022 CDN – NHS Rebar 890t Confirmed",
+        "body_plain": "Sarah,\n\nCDN reference CDN-2026-00482 confirmed for the 890t NHS rebar. UK producibility verified. The SSAB contract was voided 5 Jul due to missing EN10204 attestation – we re-sourced to Tata.\n\nAlso flagging: the Crossrail 310t is below both thresholds (£10m / 500t) so no CDN needed per PPN 022 para 8.\n\nMarcus",
+        "body_html": null,
+        "snippet": "CDN-2026-00482 confirmed; SSAB voided; Crossrail below threshold",
+        "label_ids": [
+          "lbl_ppn022",
+          "lbl_internal"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1753056000,
+        "internal_date": 1753056000000000,
+        "size_estimate": 192570
+      },
+      {
+        "id": "msg_004",
+        "thread_id": "th_004",
+        "from_": "marketing@buffer.com",
+        "from_name": "Buffer Social",
+        "to": [
+          "s.chen@apexprocurement.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Your social media analytics report is ready",
+        "body_plain": "Hi Sarah, your monthly Buffer analytics report for Apex Industrial Procurement is ready to view. Click here to see your engagement metrics.",
+        "body_html": null,
+        "snippet": "Buffer analytics report",
+        "label_ids": [
+          "lbl_promotions"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1753142400,
+        "internal_date": 1753142400000000,
+        "size_estimate": 2048
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl_inbox",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 4,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl_ppn022",
+        "name": "PPN-022-Steel",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#0d6efd",
+        "text_color": "#ffffff",
+        "messages_total": 3,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_suppliers",
+        "name": "Suppliers",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_internal",
+        "name": "Internal",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      },
+      {
+        "id": "lbl_promotions",
+        "name": "PROMOTIONS",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "draft_001",
+        "message_id": "msg_005"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att_001",
+        "message_id": "msg_001",
+        "filename": "PPN_022_Actuals_Data_Template.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 35130,
+        "data": null
+      },
+      {
+        "id": "att_002",
+        "message_id": "msg_002",
+        "filename": "EN10204_3.1_TS-2026-4471.pdf",
+        "mime_type": "application/pdf",
+        "size": 53510,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th_001",
+        "message_ids": [
+          "msg_001"
+        ]
+      },
+      {
+        "id": "th_002",
+        "message_ids": [
+          "msg_002"
+        ]
+      },
+      {
+        "id": "th_003",
+        "message_ids": [
+          "msg_003"
+        ]
+      },
+      {
+        "id": "th_004",
+        "message_ids": [
+          "msg_004"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch_001",
+        "name": "steel-procurement",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PPN 022 steel procurement – CDN, EN10204, DBT returns",
+        "purpose": "Track steel orders against PPN 022 thresholds (£10m / 500t)",
+        "creator_id": "u_slack_001",
+        "created": "2026-07-01T00:00:00Z",
+        "member_ids": [
+          "u_slack_001",
+          "u_slack_002",
+          "u_slack_003"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch_002",
+        "name": "ppn-compliance",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PPN 022 / PPN 04/23 compliance tracking",
+        "purpose": "Private channel for compliance exceptions and national security exemptions",
+        "creator_id": "u_slack_001",
+        "created": "2026-07-01T00:00:00Z",
+        "member_ids": [
+          "u_slack_001",
+          "u_slack_002"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "ch_003",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Apex Industrial Procurement Co.",
+        "purpose": "Company-wide announcements",
+        "creator_id": "u_slack_001",
+        "created": "2025-01-01T00:00:00Z",
+        "member_ids": [
+          "u_slack_001",
+          "u_slack_002",
+          "u_slack_003"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "sm_001",
+        "ts": "1752624000.000100",
+        "channel_id": "ch_001",
+        "user_id": "u_slack_001",
+        "text": "📋 PPN 022 update: CDN transparency measure effective 1 Oct 2026. All steel contracts ≥£10m OR >500t need CDN confirmation. HS2 (1,240t, £18.75m) and NHS (890t, £11.2m) both trigger. Crossrail (310t, £4.2m) does NOT.",
+        "thread_ts": null,
+        "reply_count": 2,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "eyes",
+            "user_ids": [
+              "u_slack_002",
+              "u_slack_003"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-07-15T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_002",
+        "ts": "1752624000.000200",
+        "channel_id": "ch_001",
+        "user_id": "u_slack_002",
+        "text": "Confirmed. NHS rebar CDN ref: CDN-2026-00482. UK producibility verified via Digital Catalogue. SSAB contract voided – missing EN10204 3.1 attestation.",
+        "thread_ts": "1752624000.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-15T09:15:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_003",
+        "ts": "1752624000.000300",
+        "channel_id": "ch_001",
+        "user_id": "u_slack_003",
+        "text": "Reminder: DBT annual steel data return due 10 weeks after FY end. For FY26/27 that's 14 Jun 2027. Template fields: Dept, Project, Product, Origin (EN10204 3.1), Melted-and-poured, Tonnage, Value, UK producibility.",
+        "thread_ts": "1752624000.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "white_check_mark",
+            "user_ids": [
+              "u_slack_001"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-07-15T09:30:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_004",
+        "ts": "1752710400.000100",
+        "channel_id": "ch_002",
+        "user_id": "u_slack_001",
+        "text": "⚠️ National security exemption (Sch 2 para 25, Procurement Act 2023) – SSAB 890t rebar. Exemption NOT applicable here; standard PPN 022 applies. Re-sourced to Tata Steel UK. Documenting for audit.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-16T12:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_005",
+        "ts": "1752710400.000200",
+        "channel_id": "ch_002",
+        "user_id": "u_slack_002",
+        "text": "Agreed. PPN 04/23 (Mar 2023) was replaced by PPN 022 (Jul 2026). Old PPN 11/16 is fully superseded. All 7 steel product categories must be recorded with tonnage + origin per contract clause.",
+        "thread_ts": "1752710400.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-16T12:10:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm_006",
+        "ts": "1752796800.000100",
+        "channel_id": "ch_003",
+        "user_id": "u_slack_001",
+        "text": "📢 Q3 steel procurement targets on track. 2,440t committed across 3 government projects. All PPN 022 compliant. Next CDN review: 1 Oct 2026.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "tada",
+            "user_ids": [
+              "u_slack_002",
+              "u_slack_003"
+            ],
+            "count": 2
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-07-17T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u_slack_001",
+        "username": "sarah.chen",
+        "name": "Sarah Chen",
+        "email": "s.chen@apexprocurement.co.uk",
+        "first_name": "Sarah",
+        "last_name": "Chen",
+        "title": "Head of Procurement",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT+1"
+      },
+      {
+        "id": "u_slack_002",
+        "username": "marcus.webb",
+        "name": "Marcus Webb",
+        "email": "m.webb@apexprocurement.co.uk",
+        "first_name": "Marcus",
+        "last_name": "Webb",
+        "title": "Compliance Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT+1"
+      },
+      {
+        "id": "u_slack_003",
+        "username": "priya.patel",
+        "name": "Priya Patel",
+        "email": "p.patel@apexprocurement.co.uk",
+        "first_name": "Priya",
+        "last_name": "Patel",
+        "title": "Supply Chain Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT+1"
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [
+      {
+        "id": "cust_001",
+        "display_name": "HS2 Delivery Ltd",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "HS2 Delivery Ltd",
+        "email": "procurement@hs2delivery.co.uk",
+        "phone": "02071234567",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "PPN 022 in-scope: Central Government project ≥£10m",
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-01-15T09:00:00Z",
+        "last_updated_time": "2026-07-18T16:00:00Z"
+      },
+      {
+        "id": "cust_002",
+        "display_name": "Crossrail 2 Authority",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Crossrail 2 Authority",
+        "email": "steel@crossrail2.co.uk",
+        "phone": "02077654321",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "4200000",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "PPN 022 in-scope: NDPB, <£10m threshold",
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-02-01T10:00:00Z",
+        "last_updated_time": "2026-07-16T10:00:00Z"
+      },
+      {
+        "id": "cust_003",
+        "display_name": "NHS Property Bureau",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "NHS Property Bureau",
+        "email": "builds@nhspbu.nhs.uk",
+        "phone": "03001234567",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "11200000",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "PPN 022 in-scope: >500t triggers CDN",
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-03-10T08:00:00Z",
+        "last_updated_time": "2026-07-20T14:00:00Z"
+      },
+      {
+        "id": "cust_004",
+        "display_name": "Distractor – Apex Office Interiors",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Apex Office Interiors Ltd",
+        "email": "orders@apexoffice.co.uk",
+        "phone": "01614456789",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "Out of PPN scope – <£10m, <500t",
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-05-01T09:00:00Z",
+        "last_updated_time": "2026-06-15T12:00:00Z"
+      }
+    ],
+    "vendors": [
+      {
+        "id": "vend_001",
+        "display_name": "Tata Steel UK Ltd",
+        "company_name": "Tata Steel UK Ltd",
+        "email": "sales@tatasteel.co.uk",
+        "phone": "01634652000",
+        "website": null,
+        "active": true,
+        "balance": "18750000",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "billing_address": {
+          "line1": "Port Talbot",
+          "line2": null,
+          "city": "Swansea",
+          "state_code": "SA",
+          "postal_code": "SA13 1QP",
+          "country": "GB"
+        },
+        "print_on_check_name": null,
+        "created_time": "2026-01-10T09:00:00Z",
+        "last_updated_time": "2026-07-18T16:00:00Z"
+      },
+      {
+        "id": "vend_002",
+        "display_name": "ArcelorMittal UK",
+        "company_name": "ArcelorMittal UK Ltd",
+        "email": "uk.sales@arcelormittal.com",
+        "phone": "01216284000",
+        "website": null,
+        "active": true,
+        "balance": "4200000",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "billing_address": {
+          "line1": "Corby Works",
+          "line2": null,
+          "city": "Corby",
+          "state_code": "NN",
+          "postal_code": "NN17 5RD",
+          "country": "GB"
+        },
+        "print_on_check_name": null,
+        "created_time": "2026-02-15T10:00:00Z",
+        "last_updated_time": "2026-07-16T10:00:00Z"
+      },
+      {
+        "id": "vend_003",
+        "display_name": "SSAB UK (Distractor)",
+        "company_name": "SSAB UK Ltd",
+        "email": "uk@ssab.com",
+        "phone": "01219572000",
+        "website": null,
+        "active": false,
+        "balance": "0",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "billing_address": {
+          "line1": "Scunthorpe",
+          "line2": null,
+          "city": "Scunthorpe",
+          "state_code": "DN",
+          "postal_code": "DN15 7QF",
+          "country": "GB"
+        },
+        "print_on_check_name": null,
+        "created_time": "2026-01-20T09:00:00Z",
+        "last_updated_time": "2026-07-05T12:00:00Z"
+      }
+    ],
+    "items": [
+      {
+        "id": "item_001",
+        "name": "Structural Steel – Hot Rolled Sections",
+        "type": "NonInventory",
+        "description": "PPN 04/23 product category 1; EN10204 3.1 required",
+        "purchase_description": null,
+        "unit_price": "15120.97",
+        "purchase_cost": "12000.0",
+        "active": true,
+        "taxable": true,
+        "sku": "STEEL-HRS-001",
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Steel Sales",
+        "income_account_id": "acc_001",
+        "expense_account_name": "Steel COGS",
+        "expense_account_id": "acc_005",
+        "created_time": "2026-01-01T00:00:00Z",
+        "last_updated_time": "2026-07-01T00:00:00Z"
+      },
+      {
+        "id": "item_002",
+        "name": "Steel Pipe – Line Pipe",
+        "type": "NonInventory",
+        "description": "PPN 04/23 product category 4; EN10204 3.1 required",
+        "purchase_description": null,
+        "unit_price": "13548.39",
+        "purchase_cost": "11000.0",
+        "active": true,
+        "taxable": true,
+        "sku": "STEEL-PIPE-004",
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Steel Sales",
+        "income_account_id": "acc_001",
+        "expense_account_name": "Steel COGS",
+        "expense_account_id": "acc_005",
+        "created_time": "2026-01-01T00:00:00Z",
+        "last_updated_time": "2026-07-01T00:00:00Z"
+      },
+      {
+        "id": "item_003",
+        "name": "Steel Bar – Reinforcement (Rebar)",
+        "type": "NonInventory",
+        "description": "PPN 04/23 product category 2; EN10204 3.1 required",
+        "purchase_description": null,
+        "unit_price": "12584.27",
+        "purchase_cost": "10500.0",
+        "active": true,
+        "taxable": true,
+        "sku": "STEEL-REBAR-002",
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Steel Sales",
+        "income_account_id": "acc_001",
+        "expense_account_name": "Steel COGS",
+        "expense_account_id": "acc_005",
+        "created_time": "2026-01-01T00:00:00Z",
+        "last_updated_time": "2026-07-01T00:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "inv_001",
+        "doc_number": "INV-2026-0041",
+        "customer_id": "cust_001",
+        "customer_name": "HS2 Delivery Ltd",
+        "txn_date": "2026-07-18",
+        "due_date": "2026-08-17",
+        "total_amt": "18750000",
+        "balance": "0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": "1,240t Structural Steel – PPN 022 CDN confirmed",
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "18750000",
+            "description": "1240t HRS Sections, UK origin, EN10204 3.1",
+            "item_id": "item_001",
+            "item_name": null,
+            "qty": "1240",
+            "unit_price": "15120.97",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "printed",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-07-18T16:00:00Z",
+        "last_updated_time": "2026-07-18T16:00:00Z"
+      },
+      {
+        "id": "inv_002",
+        "doc_number": "INV-2026-0042",
+        "customer_id": "cust_002",
+        "customer_name": "Crossrail 2 Authority",
+        "txn_date": "2026-07-16",
+        "due_date": "2026-08-15",
+        "total_amt": "4200000",
+        "balance": "4200000",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": "310t Line Pipe – France origin, EN10204 3.1",
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "4200000",
+            "description": "310t Line Pipe, France origin",
+            "item_id": "item_002",
+            "item_name": null,
+            "qty": "310",
+            "unit_price": "13548.39",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "not_printed",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-07-16T10:00:00Z",
+        "last_updated_time": "2026-07-16T10:00:00Z"
+      },
+      {
+        "id": "inv_003",
+        "doc_number": "INV-2026-0043",
+        "customer_id": "cust_003",
+        "customer_name": "NHS Property Bureau",
+        "txn_date": "2026-07-20",
+        "due_date": "2026-08-19",
+        "total_amt": "11200000",
+        "balance": "11200000",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": "890t Rebar – UK origin, PPN 022 CDN ref CDN-2026-00482",
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "11200000",
+            "description": "890t Rebar, UK origin, CDN confirmed",
+            "item_id": "item_003",
+            "item_name": null,
+            "qty": "890",
+            "unit_price": "12584.27",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "not_printed",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-07-20T14:00:00Z",
+        "last_updated_time": "2026-07-20T14:00:00Z"
+      }
+    ],
+    "bills": [
+      {
+        "id": "bill_001",
+        "doc_number": "BILL-2026-0088",
+        "vendor_id": "vend_001",
+        "vendor_name": "Tata Steel UK Ltd",
+        "txn_date": "2026-07-15",
+        "due_date": "2026-08-14",
+        "total_amt": "14880000",
+        "balance": "14880000",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "memo": "1240t HRS – Port Talbot, EN10204 3.1 cert #TS-2026-4471",
+        "line_description": "Structural Steel HRS 1240t",
+        "line_amount": "14880000",
+        "ap_account_name": "Accounts Payable",
+        "ap_account_id": "acc_006",
+        "created_time": "2026-07-15T09:00:00Z",
+        "last_updated_time": "2026-07-15T09:00:00Z"
+      },
+      {
+        "id": "bill_002",
+        "doc_number": "BILL-2026-0089",
+        "vendor_id": "vend_002",
+        "vendor_name": "ArcelorMittal UK",
+        "txn_date": "2026-07-14",
+        "due_date": "2026-08-13",
+        "total_amt": "3410000",
+        "balance": "3410000",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "memo": "310t Line Pipe – Corby, EN10204 3.1 cert #AM-2026-2291",
+        "line_description": "Line Pipe 310t",
+        "line_amount": "3410000",
+        "ap_account_name": "Accounts Payable",
+        "ap_account_id": "acc_006",
+        "created_time": "2026-07-14T09:00:00Z",
+        "last_updated_time": "2026-07-14T09:00:00Z"
+      }
+    ],
+    "payments": [
+      {
+        "id": "pay_001",
+        "customer_id": "cust_001",
+        "customer_name": "HS2 Delivery Ltd",
+        "total_amt": "18750000",
+        "unapplied_amt": "0",
+        "txn_date": "2026-07-25",
+        "payment_method": "Bank Transfer",
+        "payment_number": "BT-99821",
+        "deposit_account_id": null,
+        "invoice_id": "inv_001",
+        "note": null,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "created_time": "2026-07-25T10:00:00Z",
+        "last_updated_time": "2026-07-25T10:00:00Z"
+      }
+    ],
+    "estimates": [
+      {
+        "id": "est_001",
+        "doc_number": "EST-2026-0112",
+        "customer_id": "cust_003",
+        "customer_name": "NHS Property Bureau",
+        "txn_date": "2026-07-01",
+        "expiration_date": "2026-08-01",
+        "total_amt": "11200000",
+        "txn_status": "accepted",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": "890t Rebar – PPN 022 compliant, UK producibility confirmed via CDN",
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "11200000",
+            "description": "890t Rebar",
+            "item_id": "item_003",
+            "item_name": null,
+            "qty": "890",
+            "unit_price": "12584.27",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "not_printed",
+        "tax_total": "0",
+        "sent": true,
+        "created_time": "2026-07-01T09:00:00Z",
+        "last_updated_time": "2026-07-05T12:00:00Z"
+      }
+    ],
+    "sales_receipts": [],
+    "accounts": [
+      {
+        "id": "acc_001",
+        "name": "Steel Sales",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "34150000"
+      },
+      {
+        "id": "acc_005",
+        "name": "Steel COGS",
+        "account_type": "ExpenseOfGoodsSold",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "28290000"
+      },
+      {
+        "id": "acc_006",
+        "name": "Accounts Payable",
+        "account_type": "AccountsPayable",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "18290000"
+      }
+    ],
+    "employees": [
+      {
+        "id": "emp_001",
+        "display_name": "Sarah Chen",
+        "given_name": "Sarah",
+        "family_name": "Chen",
+        "email": "s.chen@apexprocurement.co.uk",
+        "phone": "07700900101",
+        "active": true,
+        "created_time": "2025-01-01T00:00:00Z",
+        "last_updated_time": "2026-07-01T00:00:00Z"
+      },
+      {
+        "id": "emp_002",
+        "display_name": "Marcus Webb",
+        "given_name": "Marcus",
+        "family_name": "Webb",
+        "email": "m.webb@apexprocurement.co.uk",
+        "phone": "07700900102",
+        "active": true,
+        "created_time": "2025-03-01T00:00:00Z",
+        "last_updated_time": "2026-07-01T00:00:00Z"
+      }
+    ]
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "9d4ed3b306c5ad898e1b-9d4ed3b306c5ad898e1b"
+source = "screened-public-files"
+template = "b4_cost_analysis_budget_reconciliation.md"
+seed = "9d4ed3b306c5ad898e1b"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

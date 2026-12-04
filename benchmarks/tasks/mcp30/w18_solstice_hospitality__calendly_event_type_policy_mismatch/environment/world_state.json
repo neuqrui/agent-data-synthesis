@@ -1,0 +1,1437 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:53:59.272619Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "hubspot",
+      "quickbooks",
+      "gmail",
+      "calendly",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [
+      {
+        "id": "u1",
+        "uri": "https://api.calendly.com/users/EX3TZ6TKC1ICGEZR",
+        "name": "Sarah Chen",
+        "email": "s.chen@solsticehotels.com",
+        "slug": null,
+        "timezone": "Europe/London",
+        "avatar_url": null,
+        "scheduling_url": null,
+        "organization_id": null,
+        "organization_role": "admin",
+        "is_active": true
+      },
+      {
+        "id": "u2",
+        "uri": "https://api.calendly.com/users/3NU5K7YNHHL8CSF8",
+        "name": "Tom Reeves",
+        "email": "t.reeves@solsticehotels.com",
+        "slug": null,
+        "timezone": "Europe/London",
+        "avatar_url": null,
+        "scheduling_url": null,
+        "organization_id": null,
+        "organization_role": "staff",
+        "is_active": true
+      }
+    ],
+    "event_types": [
+      {
+        "id": "et1",
+        "uri": "https://api.calendly.com/event_types/PT4N34Q3352K2JH8",
+        "name": "Property Tour - Edinburgh",
+        "description": null,
+        "slug": null,
+        "duration": 60,
+        "location_kind": "physical",
+        "location": "Solstice Edinburgh 12 Royal Mile",
+        "scheduling_url": null,
+        "color": null,
+        "owner_id": "u1",
+        "owner_email": null,
+        "is_active": true,
+        "kind": "solo"
+      },
+      {
+        "id": "et2",
+        "uri": "https://api.calendly.com/event_types/7CYUZO8UMIQN8Z4F",
+        "name": "Corporate Event Planning Call",
+        "description": null,
+        "slug": null,
+        "duration": 45,
+        "location_kind": "zoom_conference",
+        "location": null,
+        "scheduling_url": null,
+        "color": null,
+        "owner_id": "u2",
+        "owner_email": null,
+        "is_active": true,
+        "kind": "solo"
+      },
+      {
+        "id": "et3",
+        "uri": "https://api.calendly.com/event_types/GV8R2MPLK4XW7QD9",
+        "name": "Government Client Briefing",
+        "description": null,
+        "slug": null,
+        "duration": 150,
+        "location_kind": "zoom_conference",
+        "location": null,
+        "scheduling_url": null,
+        "color": null,
+        "owner_id": "u1",
+        "owner_email": null,
+        "is_active": true,
+        "kind": "solo"
+      }
+    ],
+    "scheduled_events": [
+      {
+        "id": "se1",
+        "uuid": "QL9I3JRHS3EFQRKX",
+        "uri": "https://api.calendly.com/scheduled_events/Q5PBXL0XTTOGOH3T",
+        "name": "Meridian Council Summit - Final Walkthrough",
+        "event_type_id": "et1",
+        "start_time": "2026-06-20T09:00:00Z",
+        "end_time": "2026-06-20T10:00:00Z",
+        "timezone": "Europe/London",
+        "location_kind": null,
+        "location": null,
+        "location_additional_info": null,
+        "host_ids": [
+          "u1"
+        ],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "created_at": "2026-06-01T10:00:00Z",
+        "updated_at": null,
+        "booking_url": null,
+        "description": null,
+        "event_guests": [],
+        "invitees_counter": null
+      },
+      {
+        "id": "se2",
+        "uuid": "2OOJ5TN64YT4CLQ9",
+        "uri": "https://api.calendly.com/scheduled_events/IGD7X8RCCFHEPXGZ",
+        "name": "PF2 Offsite - AV and Catering Review",
+        "event_type_id": "et2",
+        "start_time": "2026-07-01T14:00:00Z",
+        "end_time": "2026-07-01T14:45:00Z",
+        "timezone": "Europe/London",
+        "location_kind": null,
+        "location": null,
+        "location_additional_info": null,
+        "host_ids": [
+          "u2"
+        ],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "created_at": "2026-06-10T08:00:00Z",
+        "updated_at": null,
+        "booking_url": null,
+        "description": null,
+        "event_guests": [],
+        "invitees_counter": null
+      },
+      {
+        "id": "se3",
+        "uuid": "7KX2MPWQ4R8TJNLC",
+        "uri": "https://api.calendly.com/scheduled_events/7KX2MPWQ4R8TJNLC",
+        "name": "Meridian Grant Compliance Briefing",
+        "event_type_id": "et3",
+        "start_time": "2026-07-10T10:00:00Z",
+        "end_time": "2026-07-10T12:30:00Z",
+        "timezone": "Europe/London",
+        "location_kind": null,
+        "location": null,
+        "location_additional_info": null,
+        "host_ids": [
+          "u1"
+        ],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "created_at": "2026-06-11T09:00:00Z",
+        "updated_at": null,
+        "booking_url": null,
+        "description": null,
+        "event_guests": [],
+        "invitees_counter": null
+      }
+    ],
+    "invitees": [
+      {
+        "id": "inv1",
+        "uri": "https://api.calendly.com/invitees/F8O4CWHV16V7OJVS",
+        "event_id": "se1",
+        "name": "Diane Hartley",
+        "email": "d.hartley@meridian.gov.uk",
+        "first_name": null,
+        "last_name": null,
+        "timezone": "Europe/London",
+        "text_reminder_number": null,
+        "cancel_url": null,
+        "reschedule_url": null,
+        "guests": [],
+        "questions_and_answers": [],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "is_no_show": false,
+        "no_show_marked_at": null,
+        "created_at": null,
+        "updated_at": null,
+        "utm_source": null,
+        "utm_medium": null,
+        "utm_campaign": null
+      },
+      {
+        "id": "inv2",
+        "uri": "https://api.calendly.com/invitees/8C3YQMJX13A0MTL8",
+        "event_id": "se2",
+        "name": "Marcus Okafor",
+        "email": "m.okafor@pf2infra.co.uk",
+        "first_name": null,
+        "last_name": null,
+        "timezone": "Europe/London",
+        "text_reminder_number": null,
+        "cancel_url": null,
+        "reschedule_url": null,
+        "guests": [],
+        "questions_and_answers": [],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "is_no_show": false,
+        "no_show_marked_at": null,
+        "created_at": null,
+        "updated_at": null,
+        "utm_source": null,
+        "utm_medium": null,
+        "utm_campaign": null
+      },
+      {
+        "id": "inv3",
+        "uri": "https://api.calendly.com/invitees/KM4XW2PQ8R7TJNLC",
+        "event_id": "se3",
+        "name": "Diane Hartley",
+        "email": "d.hartley@meridian.gov.uk",
+        "first_name": null,
+        "last_name": null,
+        "timezone": "Europe/London",
+        "text_reminder_number": null,
+        "cancel_url": null,
+        "reschedule_url": null,
+        "guests": [],
+        "questions_and_answers": [],
+        "status": "active",
+        "cancel_reason": null,
+        "canceled_at": null,
+        "is_no_show": false,
+        "no_show_marked_at": null,
+        "created_at": null,
+        "updated_at": null,
+        "utm_source": null,
+        "utm_medium": null,
+        "utm_campaign": null
+      }
+    ],
+    "availability_schedules": [],
+    "current_user_id": "u1"
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "th1",
+        "from_": "d.hartley@meridian.gov.uk",
+        "from_name": "Diane Hartley",
+        "to": [
+          "s.chen@solsticehotels.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: Meridian Summit Ballroom confirmation",
+        "body_plain": "Confirming 200 pax for 20 Jun. Ensure HVAC serviced per Table 7.2 central grants upgrade.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749724800,
+        "internal_date": 1749724800000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "gm2",
+        "thread_id": "th2",
+        "from_": "m.okafor@pf2infra.co.uk",
+        "from_name": "Marcus Okafor",
+        "to": [
+          "t.reeves@solsticehotels.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PF2 Offsite IRR data room access",
+        "body_plain": "Need secure access to PF2 Equity IRR workbook (NE HLR NW Yorks Midlands tabs) for 14 Aug offsite.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "lbl1"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749638400,
+        "internal_date": 1749638400000000,
+        "size_estimate": 1536
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl1",
+        "name": "Corporate Events",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 42,
+        "messages_unread": 3
+      },
+      {
+        "id": "lbl2",
+        "name": "Finance WGA",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 18,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [
+      {
+        "id": "dr1",
+        "message_id": "gm3"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "att1",
+        "message_id": "gm2",
+        "filename": "PF2_Equity_IRR_31Mar2023.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 743305,
+        "data": null
+      }
+    ],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [
+      {
+        "id": "ct1",
+        "email": "d.hartley@meridian.gov.uk",
+        "firstname": "Diane",
+        "lastname": "Hartley",
+        "phone": null,
+        "company": "c1",
+        "jobtitle": "Events Director",
+        "lifecyclestage": "customer",
+        "lead_score": 85,
+        "properties": {},
+        "created_at": "2025-09-02T10:00:00Z",
+        "updated_at": "2026-06-09T15:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 9,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 185000.0,
+        "notes": null
+      },
+      {
+        "id": "ct2",
+        "email": "m.okafor@pf2infra.co.uk",
+        "firstname": "Marcus",
+        "lastname": "Okafor",
+        "phone": null,
+        "company": "c2",
+        "jobtitle": "Corporate Events Lead",
+        "lifecyclestage": "customer",
+        "lead_score": 72,
+        "properties": {},
+        "created_at": "2025-11-16T09:00:00Z",
+        "updated_at": "2026-06-07T11:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 7,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 320000.0,
+        "notes": null
+      },
+      {
+        "id": "ct3",
+        "email": "s.chen@solsticehotels.com",
+        "firstname": "Sarah",
+        "lastname": "Chen",
+        "phone": null,
+        "company": "c3",
+        "jobtitle": "GM Edinburgh",
+        "lifecyclestage": "customer",
+        "lead_score": 90,
+        "properties": {},
+        "created_at": "2024-01-11T08:00:00Z",
+        "updated_at": "2026-06-12T09:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": 10,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 520000.0,
+        "notes": null
+      },
+      {
+        "id": "ct4",
+        "email": "j.brown@meridiantrust.org",
+        "firstname": "James",
+        "lastname": "Brown",
+        "phone": null,
+        "company": "c4",
+        "jobtitle": "Admin",
+        "lifecyclestage": "lead",
+        "lead_score": 22,
+        "properties": {},
+        "created_at": "2026-05-21T10:00:00Z",
+        "updated_at": "2026-06-11T10:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 0.0,
+        "notes": null
+      }
+    ],
+    "companies": [
+      {
+        "id": "c1",
+        "name": "Meridian Municipal Council",
+        "domain": "meridian.gov.uk",
+        "industry": "Public Sector",
+        "phone": null,
+        "city": "Bristol",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 42000000.0,
+        "employee_count": 310,
+        "properties": {
+          "grant_funding": "12.4M GBP central government current grant 2024-25 outturn"
+        },
+        "created_at": "2025-09-01T08:00:00Z",
+        "updated_at": "2026-06-10T12:00:00Z"
+      },
+      {
+        "id": "c2",
+        "name": "PF2 Infrastructure Partners",
+        "domain": "pf2infra.co.uk",
+        "industry": "Finance",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 185000000.0,
+        "employee_count": 890,
+        "properties": {
+          "sector": "PF2 regional projects NE HLR NW Yorks Midlands"
+        },
+        "created_at": "2025-11-15T09:00:00Z",
+        "updated_at": "2026-06-08T14:30:00Z"
+      },
+      {
+        "id": "c3",
+        "name": "Solstice Boutique Hotels HQ",
+        "domain": "solsticehotels.com",
+        "industry": "Hospitality",
+        "phone": null,
+        "city": "Edinburgh",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 28000000.0,
+        "employee_count": 145,
+        "properties": {
+          "properties_count": "4"
+        },
+        "created_at": "2024-01-10T08:00:00Z",
+        "updated_at": "2026-06-12T10:00:00Z"
+      },
+      {
+        "id": "c4",
+        "name": "Meridian Municipal Trust",
+        "domain": "meridiantrust.org",
+        "industry": "Non-Profit",
+        "phone": null,
+        "city": "Bristol",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "lead",
+        "annual_revenue": 3200000.0,
+        "employee_count": 45,
+        "properties": {
+          "note": "Distractor lookalike of Meridian Municipal Council"
+        },
+        "created_at": "2026-05-20T11:00:00Z",
+        "updated_at": "2026-06-11T09:00:00Z"
+      }
+    ],
+    "deals": [
+      {
+        "id": "d1",
+        "dealname": "Meridian Annual Council Summit 2026",
+        "dealstage": "closed_won",
+        "pipeline": "Corporate Events",
+        "amount": 48500.0,
+        "closedate": "2026-06-20T00:00:00",
+        "dealtype": "service",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "ct1"
+        ],
+        "associated_company_ids": [
+          "c1"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-03-01T09:00:00Z",
+        "updated_at": "2026-05-15T14:00:00Z",
+        "days_in_stage": 0
+      },
+      {
+        "id": "d2",
+        "dealname": "PF2 Equity IRR Review Offsite",
+        "dealstage": "in_progress",
+        "pipeline": "Corporate Events",
+        "amount": 72000.0,
+        "closedate": "2026-08-14T00:00:00",
+        "dealtype": "service",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "ct2"
+        ],
+        "associated_company_ids": [
+          "c2"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-04-10T10:00:00Z",
+        "updated_at": "2026-06-10T08:00:00Z",
+        "days_in_stage": 12
+      },
+      {
+        "id": "d3",
+        "dealname": "WGA 2024-25 Audit Prep Workshop",
+        "dealstage": "qualified",
+        "pipeline": "Corporate Events",
+        "amount": 31000.0,
+        "closedate": "2026-09-02T00:00:00",
+        "dealtype": "service",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "ct3"
+        ],
+        "associated_company_ids": [
+          "c3"
+        ],
+        "description": null,
+        "properties": {},
+        "created_at": "2026-05-20T11:00:00Z",
+        "updated_at": "2026-06-12T09:00:00Z",
+        "days_in_stage": 5
+      }
+    ],
+    "tickets": [
+      {
+        "id": "t1",
+        "subject": "Ballroom HVAC failure - Meridian Summit prep",
+        "content": "Urgent: HVAC in Grand Ballroom tripped. Council summit in 8 days.",
+        "hs_pipeline": "Maintenance",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "URGENT",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "ct1"
+        ],
+        "properties": {},
+        "created_at": "2026-06-13T07:30:00Z",
+        "updated_at": "2026-06-13T09:00:00Z",
+        "company_name": "Meridian Municipal Council",
+        "company_phone": null,
+        "customer_email": null,
+        "complexity": null,
+        "notes": null
+      },
+      {
+        "id": "t2",
+        "subject": "Jira sync error - ticket not mirrored",
+        "content": "Distractor: Jira board JIRA-4421 failed to sync. Ignore for hospitality ops.",
+        "hs_pipeline": "IT",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "LOW",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [],
+        "properties": {},
+        "created_at": "2026-06-12T16:00:00Z",
+        "updated_at": "2026-06-12T16:00:00Z",
+        "company_name": "Solstice Boutique Hotels HQ",
+        "company_phone": null,
+        "customer_email": null,
+        "complexity": null,
+        "notes": null
+      }
+    ],
+    "engagements": [
+      {
+        "id": "e1",
+        "engagement_type": "MEETING",
+        "body": "Walkthrough of Grand Ballroom for Meridian Council Summit. Confirmed 200 pax, AV needs.",
+        "timestamp": "2026-06-10T14:00:00Z",
+        "associated_contact_ids": [
+          "ct1"
+        ],
+        "associated_company_ids": [
+          "c1"
+        ],
+        "associated_deal_ids": [
+          "d1"
+        ],
+        "created_at": "2026-06-10T14:00:00Z"
+      },
+      {
+        "id": "e2",
+        "engagement_type": "EMAIL",
+        "body": "Sent PF2 offsite proposal incl. equity IRR data room setup.",
+        "timestamp": "2026-06-08T10:00:00Z",
+        "associated_contact_ids": [
+          "ct2"
+        ],
+        "associated_company_ids": [
+          "c2"
+        ],
+        "associated_deal_ids": [
+          "d2"
+        ],
+        "created_at": "2026-06-08T10:00:00Z"
+      }
+    ]
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch1",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Solstice Boutique Hotels all hands",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "su1",
+          "su2",
+          "su3"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch2",
+        "name": "events-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Corporate event coordination",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "su1",
+          "su2"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "sm1",
+        "ts": "1749724800.000100",
+        "channel_id": "ch2",
+        "user_id": "su1",
+        "text": "HVAC in Grand Ballroom tripped again. Ticket t1 filed. Meridian summit is 8 days out.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm2",
+        "ts": "1749725000.000200",
+        "channel_id": "ch2",
+        "user_id": "su2",
+        "text": "On it. Caledonia Catering confirmed 200 covers. Highland AV standing by.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "sm3",
+        "ts": "1749638400.000300",
+        "channel_id": "ch1",
+        "user_id": "su3",
+        "text": "Reminder: WGA 2024-25 audit prep workshop deal d3 is in qualified stage. Need GM sign-off by 15 Jun.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "su1",
+        "username": null,
+        "name": "Sarah Chen",
+        "email": "s.chen@solsticehotels.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "GM Edinburgh",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "su2",
+        "username": null,
+        "name": "Tom Reeves",
+        "email": "t.reeves@solsticehotels.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Events Coordinator",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "su3",
+        "username": null,
+        "name": "Priya Nair",
+        "email": "p.nair@solsticehotels.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Finance Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [
+      {
+        "id": "qc1",
+        "display_name": "Meridian Municipal Council",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Meridian Municipal Council",
+        "email": "d.hartley@meridian.gov.uk",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0.0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2025-09-01T08:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273156"
+      },
+      {
+        "id": "qc2",
+        "display_name": "PF2 Infrastructure Partners",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "PF2 Infrastructure Partners",
+        "email": "m.okafor@pf2infra.co.uk",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "36000.0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2025-11-15T09:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273166"
+      },
+      {
+        "id": "qc3",
+        "display_name": "Meridian Municipal Trust",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Meridian Municipal Trust",
+        "email": "j.brown@meridiantrust.org",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0.0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-05-20T11:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273171"
+      }
+    ],
+    "vendors": [
+      {
+        "id": "qv1",
+        "display_name": "Caledonia Catering Ltd",
+        "company_name": null,
+        "email": "orders@caledoniacatering.co.uk",
+        "phone": null,
+        "website": null,
+        "active": true,
+        "balance": "12400.0",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:53:59.273177",
+        "last_updated_time": "2026-12-02T17:53:59.273178"
+      },
+      {
+        "id": "qv2",
+        "display_name": "Highland AV Systems",
+        "company_name": null,
+        "email": "sales@highlandav.com",
+        "phone": null,
+        "website": null,
+        "active": true,
+        "balance": "8900.0",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:53:59.273181",
+        "last_updated_time": "2026-12-02T17:53:59.273182"
+      }
+    ],
+    "items": [
+      {
+        "id": "qi1",
+        "name": "Corporate Event Package Premium",
+        "type": "Service",
+        "description": null,
+        "purchase_description": null,
+        "unit_price": "48500.0",
+        "purchase_cost": "0",
+        "active": true,
+        "taxable": true,
+        "sku": null,
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Event Revenue",
+        "income_account_id": "qa1",
+        "expense_account_name": "Cost of Goods Sold",
+        "expense_account_id": "80",
+        "created_time": "2026-12-02T17:53:59.273187",
+        "last_updated_time": "2026-12-02T17:53:59.273187"
+      },
+      {
+        "id": "qi2",
+        "name": "Ballroom Hire Grand",
+        "type": "Service",
+        "description": null,
+        "purchase_description": null,
+        "unit_price": "3200.0",
+        "purchase_cost": "0",
+        "active": true,
+        "taxable": true,
+        "sku": null,
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Room Hire",
+        "income_account_id": "qa2",
+        "expense_account_name": "Cost of Goods Sold",
+        "expense_account_id": "80",
+        "created_time": "2026-12-02T17:53:59.273191",
+        "last_updated_time": "2026-12-02T17:53:59.273192"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "qinv1",
+        "doc_number": "INV-2026-0041",
+        "customer_id": "qc1",
+        "customer_name": "Meridian Municipal Council",
+        "txn_date": "2026-05-15",
+        "due_date": "2026-06-14",
+        "total_amt": "48500.0",
+        "balance": "0.0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "48500.0",
+            "description": null,
+            "item_id": null,
+            "item_name": "Corporate Event Package Premium",
+            "qty": "1",
+            "unit_price": "48500.0",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "NotSet",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": false,
+        "voided": false,
+        "created_time": "2026-05-15T10:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273204"
+      },
+      {
+        "id": "qinv2",
+        "doc_number": "INV-2026-0055",
+        "customer_id": "qc2",
+        "customer_name": "PF2 Infrastructure Partners",
+        "txn_date": "2026-06-01",
+        "due_date": "2026-07-01",
+        "total_amt": "72000.0",
+        "balance": "36000.0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "72000.0",
+            "description": null,
+            "item_id": null,
+            "item_name": "Corporate Event Package Premium",
+            "qty": "1",
+            "unit_price": "72000.0",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "NotSet",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": false,
+        "voided": false,
+        "created_time": "2026-06-01T09:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273214"
+      }
+    ],
+    "bills": [
+      {
+        "id": "qb1",
+        "doc_number": "BILL-2026-0112",
+        "vendor_id": "qv1",
+        "vendor_name": "Caledonia Catering Ltd",
+        "txn_date": "2026-06-05",
+        "due_date": "2026-07-05",
+        "total_amt": "12400.0",
+        "balance": "12400.0",
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "memo": null,
+        "line_description": null,
+        "line_amount": "0",
+        "ap_account_name": null,
+        "ap_account_id": null,
+        "created_time": "2026-06-05T12:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273220"
+      }
+    ],
+    "payments": [
+      {
+        "id": "qp1",
+        "customer_id": "qc1",
+        "customer_name": "Meridian Municipal Council",
+        "total_amt": "48500.0",
+        "unapplied_amt": "0",
+        "txn_date": "2026-06-10",
+        "payment_method": "Bank Transfer",
+        "payment_number": null,
+        "deposit_account_id": null,
+        "invoice_id": "qinv1",
+        "note": null,
+        "currency_code": "GBP",
+        "currency_name": "United States Dollar",
+        "created_time": "2026-06-10T11:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273225"
+      }
+    ],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [
+      {
+        "id": "qa1",
+        "name": "Event Revenue",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "120500.0"
+      },
+      {
+        "id": "qa2",
+        "name": "Room Hire",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "14800.0"
+      }
+    ],
+    "employees": [
+      {
+        "id": "qe1",
+        "display_name": "Sarah Chen",
+        "given_name": null,
+        "family_name": null,
+        "email": "s.chen@solsticehotels.com",
+        "phone": null,
+        "active": true,
+        "created_time": "2024-01-10T08:00:00Z",
+        "last_updated_time": "2026-12-02T17:53:59.273236"
+      }
+    ]
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

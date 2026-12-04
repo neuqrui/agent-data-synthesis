@@ -1,0 +1,5 @@
+name = "w07_brightleaf_edu__cte_gradeband_compliance_audit"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w07_brightleaf_edu"
+docker_image = "office-mcp-synth:1"

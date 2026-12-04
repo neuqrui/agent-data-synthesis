@@ -1,0 +1,5 @@
+name = "w21_orion_semiconductor__pf2_irr_2021_pfi_2019_erp_regional_capital_exposure"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w21_orion_semiconductor"
+docker_image = "office-mcp-synth:1"

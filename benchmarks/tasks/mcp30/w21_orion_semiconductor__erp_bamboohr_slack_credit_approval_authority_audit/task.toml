@@ -1,0 +1,5 @@
+name = "w21_orion_semiconductor__erp_bamboohr_slack_credit_approval_authority_audit"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w21_orion_semiconductor"
+docker_image = "office-mcp-synth:1"

@@ -1,0 +1,5 @@
+name = "w09_aquaguard_env__aya42_field_sampling_runbook_threshold_correction"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w09_aquaguard_env"
+docker_image = "office-mcp-synth:1"

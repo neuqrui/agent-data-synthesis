@@ -1,0 +1,24 @@
+{
+  "world_id": "w14_vanguard_insure",
+  "company_name": "Vanguard Commercial Insurance",
+  "industry": "Insurance Claims & Underwriting",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": ["salesforce", "zendesk", "quickbooks", "gmail", "slack"],
+        "distractor_app": "trello",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {"mode": "readwrite", "server_name": "wiki_kb"}
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {"mode": "readwrite", "server_name": "erp_db"}
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "hybrid_weights": {
+    "programmatic": 0.9,
+    "rubric": 0.1
+  },
+  "assertions": [
+    {
+      "id": "file",
+      "type": "file_exists",
+      "weight": 2,
+      "path": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "min_bytes": 5000,
+      "valid_format": true
+    },
+    {
+      "id": "shape",
+      "type": "table_shape",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "required_columns": [
+        "Line",
+        "Category",
+        "Value (£m)",
+        "Rank",
+        "Note"
+      ],
+      "min_rows": 33,
+      "max_rows": 50
+    },
+    {
+      "id": "sub01",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Social security benefits",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 164840,
+        "Rank": 1
+      }
+    },
+    {
+      "id": "sub02",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Accounting adjustments",
+        "Category": "Capital other AME"
+      },
+      "expected": {
+        "Value (£m)": -55835,
+        "Rank": 2
+      }
+    },
+    {
+      "id": "sub03",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Non-cash items",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 50594,
+        "Rank": 3
+      }
+    },
+    {
+      "id": "sub04",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Financial sector interventions",
+        "Category": "Capital departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 47124,
+        "Rank": 4
+      }
+    },
+    {
+      "id": "sub05",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Accounting adjustments",
+        "Category": "Resource other AME"
+      },
+      "expected": {
+        "Value (£m)": -38714,
+        "Rank": 5
+      }
+    },
+    {
+      "id": "sub06",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Central government gross debt interest",
+        "Category": "Resource other AME"
+      },
+      "expected": {
+        "Value (£m)": 30948,
+        "Rank": 6
+      }
+    },
+    {
+      "id": "sub07",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Locally financed expenditure",
+        "Category": "Resource other AME"
+      },
+      "expected": {
+        "Value (£m)": 26432,
+        "Rank": 7
+      }
+    },
+    {
+      "id": "sub08",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Tax credits",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 21871,
+        "Rank": 8
+      }
+    },
+    {
+      "id": "sub09",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Public corporations' own-financed capital expenditure",
+        "Category": "Capital other AME"
+      },
+      "expected": {
+        "Value (£m)": 7677,
+        "Rank": 9
+      }
+    },
+    {
+      "id": "sub10",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Net expenditure transfers to the EC",
+        "Category": "Resource other AME"
+      },
+      "expected": {
+        "Value (£m)": 6419,
+        "Rank": 10
+      }
+    },
+    {
+      "id": "sub11",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Locally financed expenditure",
+        "Category": "Capital other AME"
+      },
+      "expected": {
+        "Value (£m)": 6305,
+        "Rank": 11
+      }
+    },
+    {
+      "id": "sub12",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Financial sector interventions",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": -5690,
+        "Rank": 12
+      }
+    },
+    {
+      "id": "sub13",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Student loans",
+        "Category": "Capital departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 4744,
+        "Rank": 13
+      }
+    },
+    {
+      "id": "sub14",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "BBC domestic services",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 3464,
+        "Rank": 14
+      }
+    },
+    {
+      "id": "sub15",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Net public service pensions",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 2904,
+        "Rank": 15
+      }
+    },
+    {
+      "id": "sub16",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Other departmental expenditure",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 2076,
+        "Rank": 16
+      }
+    },
+    {
+      "id": "sub17",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Other departmental expenditure",
+        "Category": "Capital departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 1021,
+        "Rank": 17
+      }
+    },
+    {
+      "id": "sub18",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "National lottery",
+        "Category": "Capital departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 959,
+        "Rank": 18
+      }
+    },
+    {
+      "id": "sub19",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "National lottery",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 893,
+        "Rank": 19
+      }
+    },
+    {
+      "id": "sub20",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Student loans",
+        "Category": "Resource departmental AME"
+      },
+      "expected": {
+        "Value (£m)": -260,
+        "Rank": 20
+      }
+    },
+    {
+      "id": "sub21",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "BBC domestic services",
+        "Category": "Capital departmental AME"
+      },
+      "expected": {
+        "Value (£m)": 123,
+        "Rank": 21
+      }
+    },
+    {
+      "id": "tot1",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Total resource DEL"
+      },
+      "expected": {
+        "Value (£m)": 334800
+      }
+    },
+    {
+      "id": "tot2",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Total resource AME"
+      },
+      "expected": {
+        "Value (£m)": 265777
+      }
+    },
+    {
+      "id": "tot3",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Total capital DEL"
+      },
+      "expected": {
+        "Value (£m)": 56600
+      }
+    },
+    {
+      "id": "tot4",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Total capital AME"
+      },
+      "expected": {
+        "Value (£m)": 12118
+      }
+    },
+    {
+      "id": "tme",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Total Managed Expenditure (as published)"
+      },
+      "expected": {
+        "Value (£m)": 669260
+      }
+    },
+    {
+      "id": "rec1",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Sum of the four control totals"
+      },
+      "expected": {
+        "Value (£m)": 669295
+      }
+    },
+    {
+      "id": "rec2",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Residual: control totals less published TME"
+      },
+      "expected": {
+        "Value (£m)": 35
+      }
+    },
+    {
+      "id": "rec3",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Table 3.6: plans in PESA 2009"
+      },
+      "expected": {
+        "Value (£m)": 671400
+      }
+    },
+    {
+      "id": "rec4",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Table 3.6: transfers and classification changes"
+      },
+      "expected": {
+        "Value (£m)": 4488
+      }
+    },
+    {
+      "id": "rec5",
+      "type": "table_row_matches",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Table 3.6: other changes"
+      },
+      "expected": {
+        "Value (£m)": -6664
+      }
+    },
+    {
+      "id": "rec6",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Table 3.6: identity sum (plans + transfers + other changes)"
+      },
+      "expected": {
+        "Value (£m)": 669224
+      }
+    },
+    {
+      "id": "rec7",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Table 3.6 residual: published TME less identity sum"
+      },
+      "expected": {
+        "Value (£m)": 36
+      }
+    },
+    {
+      "id": "rec8",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "where": {
+        "Line": "Net change in TME: PESA 2009 plan to estimated outturn"
+      },
+      "expected": {
+        "Value (£m)": -2140
+      }
+    },
+    {
+      "id": "formulas",
+      "type": "xlsx_formula_present",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "min_formula_cells": 4
+    },
+    {
+      "id": "agg_resdept",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "op": "sum",
+      "column": "Value (£m)",
+      "where": {
+        "Category": "Resource departmental AME"
+      },
+      "expected": 240692
+    },
+    {
+      "id": "agg_resother",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "op": "sum",
+      "column": "Value (£m)",
+      "where": {
+        "Category": "Resource other AME"
+      },
+      "expected": 25085
+    },
+    {
+      "id": "agg_capdept",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "op": "sum",
+      "column": "Value (£m)",
+      "where": {
+        "Category": "Capital departmental AME"
+      },
+      "expected": 53971
+    },
+    {
+      "id": "agg_capother",
+      "type": "table_column_aggregate",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "op": "sum",
+      "column": "Value (£m)",
+      "where": {
+        "Category": "Capital other AME"
+      },
+      "expected": -41853
+    },
+    {
+      "id": "citations",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "patterns": [
+        "Table 1.1",
+        "Table 3.6",
+        "Box 5.A"
+      ]
+    },
+    {
+      "id": "status_label",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "patterns": [
+        "Status"
+      ]
+    },
+    {
+      "id": "resid_metric",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "value": 35,
+      "near_keywords": [
+        "residual"
+      ]
+    },
+    {
+      "id": "netdelta_metric",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "value": 2140,
+      "near_keywords": [
+        "plan"
+      ]
+    },
+    {
+      "id": "no_functional",
+      "type": "table_column_absent",
+      "weight": 1,
+      "file": "TME_2009-10_budgetary_category_snapshot.xlsx",
+      "sheet": "Snapshot",
+      "patterns": [
+        "sub-function",
+        "cofog",
+        "functional category"
+      ]
+    }
+  ]
+}

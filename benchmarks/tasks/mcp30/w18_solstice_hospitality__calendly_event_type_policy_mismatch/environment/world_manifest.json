@@ -1,0 +1,36 @@
+{
+  "world_id": "w18_solstice_hospitality",
+  "company_name": "Solstice Boutique Hotels",
+  "industry": "Hospitality & Corporate Events",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "hubspot",
+          "calendly",
+          "quickbooks",
+          "gmail",
+          "slack"
+        ],
+        "distractor_app": "jira",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

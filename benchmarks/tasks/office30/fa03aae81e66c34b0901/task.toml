@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "fa03aae81e66c34b0901-fa03aae81e66c34b0901"
+source = "screened-public-files"
+template = "e6_journalism_editorial_content.md"
+seed = "fa03aae81e66c34b0901"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

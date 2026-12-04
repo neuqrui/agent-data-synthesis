@@ -1,0 +1,1203 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:55:30.999702Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "slack",
+      "airtable",
+      "google_sheets",
+      "quickbooks"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": [
+      {
+        "id": "base_grants",
+        "name": "Grant Applications",
+        "tables": [
+          {
+            "id": "tbl_apps",
+            "name": "Applications",
+            "fields": [
+              {
+                "id": "f1",
+                "name": "App ID",
+                "type": "singleLineText"
+              },
+              {
+                "id": "f2",
+                "name": "Organization",
+                "type": "singleLineText"
+              },
+              {
+                "id": "f3",
+                "name": "Amount",
+                "type": "currency"
+              },
+              {
+                "id": "f4",
+                "name": "Status",
+                "type": "singleSelect"
+              },
+              {
+                "id": "f5",
+                "name": "Function",
+                "type": "singleSelect"
+              }
+            ],
+            "records": [
+              {
+                "id": "r1",
+                "fields": {
+                  "App ID": "GR-2024-001",
+                  "Organization": "Riverside Youth Center",
+                  "Amount": 45000,
+                  "Status": "Under Review",
+                  "Function": "Education"
+                }
+              },
+              {
+                "id": "r2",
+                "fields": {
+                  "App ID": "GR-2024-002",
+                  "Organization": "Beacon Health Alliance",
+                  "Amount": 120000,
+                  "Status": "Approved",
+                  "Function": "Health"
+                }
+              },
+              {
+                "id": "r3",
+                "fields": {
+                  "App ID": "GR-2024-003",
+                  "Organization": "Metro Transit Advocacy",
+                  "Amount": 78000,
+                  "Status": "Pending",
+                  "Function": "Transport"
+                }
+              },
+              {
+                "id": "r4",
+                "fields": {
+                  "App ID": "GR-2024-004",
+                  "Organization": "Old Town Community Fund",
+                  "Amount": 32000,
+                  "Status": "Rejected",
+                  "Function": "Social Protection"
+                }
+              },
+              {
+                "id": "r5",
+                "fields": {
+                  "App ID": "GR-2024-005",
+                  "Organization": "Pinnacle Consulting LLC",
+                  "Amount": 250000,
+                  "Status": "Under Review",
+                  "Function": "General Public Services"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "m1",
+        "thread_id": "t1",
+        "from_": "schen@beaconfoundation.org",
+        "from_name": "Sarah Chen",
+        "to": [
+          "grants@riversideyouth.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Grant GR-2024-001 Under Review",
+        "body_plain": "Your $45,000 Education application is under review. Under $50K requires single-committee approval per policy v3.2.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1720000000,
+        "internal_date": 1720000000000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "m2",
+        "thread_id": "t2",
+        "from_": "finance@beaconhealth.org",
+        "from_name": "Beacon Health Finance",
+        "to": [
+          "schen@beaconfoundation.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE: Disbursement GR-2024-002",
+        "body_plain": "Confirming receipt of $120,000. Classified under Health per PSS Ch5 Table 5.1.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l1"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1718400000,
+        "internal_date": 1718400000000000,
+        "size_estimate": 1536
+      },
+      {
+        "id": "m3",
+        "thread_id": "t3",
+        "from_": "billing@pinnacleconsult.com",
+        "from_name": "Pinnacle Consulting",
+        "to": [
+          "schen@beaconfoundation.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "GR-2024-005 Status",
+        "body_plain": "Our $250K General Public Services application needs board approval per your >$100K threshold.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l1"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1720200000,
+        "internal_date": 1720200000000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "l1",
+        "name": "Grant Applications",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 3,
+        "messages_unread": 1
+      },
+      {
+        "id": "l2",
+        "name": "Finance",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss_exp",
+        "title": "FY2024 Expenditure Tracker",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Function",
+          "FY2023-24",
+          "FY2024-25 Budget",
+          "Variance"
+        ]
+      },
+      {
+        "id": "ss_grants",
+        "title": "Grant Disbursement Log",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Grant ID",
+          "Org",
+          "Amount",
+          "Date",
+          "Status"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws_exp",
+        "spreadsheet_id": "ss_exp",
+        "title": "Expenditure by Function",
+        "headers": [
+          "Function",
+          "FY2023-24",
+          "FY2024-25 Budget",
+          "Variance"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "ws_gr",
+        "spreadsheet_id": "ss_grants",
+        "title": "Disbursements",
+        "headers": [
+          "Grant ID",
+          "Org",
+          "Amount",
+          "Date",
+          "Status"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "9d6fe83220314517979bb1e878125461",
+        "spreadsheet_id": "ss_exp",
+        "worksheet_id": "ws_exp",
+        "row_id": 1,
+        "cells": {
+          "Function": "Education",
+          "FY2023-24": 312000000,
+          "FY2024-25 Budget": 325000000,
+          "Variance": 13000000
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "beb92b5dcafd470d9c931827f857166a",
+        "spreadsheet_id": "ss_exp",
+        "worksheet_id": "ws_exp",
+        "row_id": 2,
+        "cells": {
+          "Function": "Health",
+          "FY2023-24": 189000000,
+          "FY2024-25 Budget": 195000000,
+          "Variance": 6000000
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "879e134f5e744ad4aa2cd790d8a3af8e",
+        "spreadsheet_id": "ss_exp",
+        "worksheet_id": "ws_exp",
+        "row_id": 3,
+        "cells": {
+          "Function": "Social Protection",
+          "FY2023-24": 456000000,
+          "FY2024-25 Budget": 462000000,
+          "Variance": 6000000
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "e9d69f3ce7ac4e4e8fd20a9993aa0968",
+        "spreadsheet_id": "ss_exp",
+        "worksheet_id": "ws_exp",
+        "row_id": 4,
+        "cells": {
+          "Function": "Defence",
+          "FY2023-24": 678000000,
+          "FY2024-25 Budget": 690000000,
+          "Variance": 12000000
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "6ae935a75a65491da11aaef5a5decd26",
+        "spreadsheet_id": "ss_exp",
+        "worksheet_id": "ws_exp",
+        "row_id": 5,
+        "cells": {
+          "Function": "Debt Interest",
+          "FY2023-24": 92000000,
+          "FY2024-25 Budget": 95000000,
+          "Variance": 3000000
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "39c6c5ac33774e699d68abb9068c63fb",
+        "spreadsheet_id": "ss_grants",
+        "worksheet_id": "ws_gr",
+        "row_id": 1,
+        "cells": {
+          "Grant ID": "GR-2024-002",
+          "Org": "Beacon Health Alliance",
+          "Amount": 120000,
+          "Date": "2024-06-15",
+          "Status": "Disbursed"
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "ce98c889b0d54ab0a3c2a85ca1492fca",
+        "spreadsheet_id": "ss_grants",
+        "worksheet_id": "ws_gr",
+        "row_id": 2,
+        "cells": {
+          "Grant ID": "GR-2024-001",
+          "Org": "Riverside Youth Center",
+          "Amount": 45000,
+          "Date": "2024-07-10",
+          "Status": "Pending"
+        },
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch1",
+        "name": "grant-committee",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Grant review",
+        "purpose": "Pending applications",
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u1",
+          "u2",
+          "u3"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch2",
+        "name": "finance-ops",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "QB and expenditure",
+        "purpose": "Internal finance",
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u1",
+          "u2"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "s1",
+        "ts": "1720001000.000100",
+        "channel_id": "ch1",
+        "user_id": "u3",
+        "text": "GR-2024-001 Riverside Youth $45K Education ready for vote. Under $50K so single approval.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "s2",
+        "ts": "1720002000.000200",
+        "channel_id": "ch1",
+        "user_id": "u1",
+        "text": "Approved. Process via QB INV-2024-001.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "s3",
+        "ts": "1720003000.000300",
+        "channel_id": "ch2",
+        "user_id": "u2",
+        "text": "CloudHost bill $12,500 due 7/31. Logged BILL-2024-001.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "s4",
+        "ts": "1720004000.000400",
+        "channel_id": "ch1",
+        "user_id": "u3",
+        "text": "Pinnacle GR-2024-005 is $250K - exceeds $100K board threshold. Scheduling Aug board.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u1",
+        "username": null,
+        "name": "Sarah Chen",
+        "email": "schen@beaconfoundation.org",
+        "first_name": null,
+        "last_name": null,
+        "title": "Executive Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u2",
+        "username": null,
+        "name": "Marcus Webb",
+        "email": "mwebb@beaconfoundation.org",
+        "first_name": null,
+        "last_name": null,
+        "title": "Finance Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u3",
+        "username": null,
+        "name": "Dana Park",
+        "email": "dpark@beaconfoundation.org",
+        "first_name": null,
+        "last_name": null,
+        "title": "Grants Officer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [
+      {
+        "id": "c1",
+        "display_name": "Riverside Youth Center",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": null,
+        "email": "grants@riversideyouth.org",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "45000",
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000170",
+        "last_updated_time": "2026-12-02T17:55:31.000173"
+      },
+      {
+        "id": "c2",
+        "display_name": "Beacon Health Alliance",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": null,
+        "email": "finance@beaconhealth.org",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0",
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000179",
+        "last_updated_time": "2026-12-02T17:55:31.000179"
+      },
+      {
+        "id": "c3",
+        "display_name": "Metro Transit Advocacy",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": null,
+        "email": "admin@metrotransit.org",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "78000",
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000183",
+        "last_updated_time": "2026-12-02T17:55:31.000184"
+      },
+      {
+        "id": "c4",
+        "display_name": "Pinnacle Consulting LLC",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": null,
+        "email": "billing@pinnacleconsult.com",
+        "phone": null,
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0",
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "notes": null,
+        "billing_address": null,
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000187",
+        "last_updated_time": "2026-12-02T17:55:31.000188"
+      }
+    ],
+    "vendors": [
+      {
+        "id": "v1",
+        "display_name": "CloudHost Services",
+        "company_name": null,
+        "email": "ap@cloudhost.com",
+        "phone": null,
+        "website": null,
+        "active": true,
+        "balance": "12500",
+        "vendor_1099": false,
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000193",
+        "last_updated_time": "2026-12-02T17:55:31.000193"
+      },
+      {
+        "id": "v2",
+        "display_name": "PrintWorks Inc",
+        "company_name": null,
+        "email": "invoices@printworks.com",
+        "phone": null,
+        "website": null,
+        "active": true,
+        "balance": "3200",
+        "vendor_1099": false,
+        "currency_code": "USD",
+        "currency_name": "United States Dollar",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2026-12-02T17:55:31.000197",
+        "last_updated_time": "2026-12-02T17:55:31.000197"
+      }
+    ],
+    "items": [],
+    "invoices": [
+      {
+        "id": "i1",
+        "doc_number": "INV-2024-001",
+        "customer_id": "c1",
+        "customer_name": "Riverside Youth Center",
+        "txn_date": "2024-07-01",
+        "due_date": "2024-08-01",
+        "total_amt": "45000",
+        "balance": "45000",
+        "deposit": "0",
+        "currency_code": "USD",
+        "currency_name": "US Dollar",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "45000",
+            "description": "Grant GR-2024-001",
+            "item_id": null,
+            "item_name": null,
+            "qty": "1",
+            "unit_price": null,
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "NotSet",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2024-07-01T09:00:00Z",
+        "last_updated_time": "2026-12-02T17:55:31.000213"
+      },
+      {
+        "id": "i2",
+        "doc_number": "INV-2024-002",
+        "customer_id": "c2",
+        "customer_name": "Beacon Health Alliance",
+        "txn_date": "2024-06-15",
+        "due_date": "2024-07-15",
+        "total_amt": "120000",
+        "balance": "0",
+        "deposit": "0",
+        "currency_code": "USD",
+        "currency_name": "US Dollar",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "120000",
+            "description": "Grant GR-2024-002",
+            "item_id": null,
+            "item_name": null,
+            "qty": "1",
+            "unit_price": null,
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "NotSet",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2024-06-15T10:00:00Z",
+        "last_updated_time": "2026-12-02T17:55:31.000221"
+      }
+    ],
+    "bills": [
+      {
+        "id": "b1",
+        "doc_number": "BILL-2024-001",
+        "vendor_id": "v1",
+        "vendor_name": "CloudHost Services",
+        "txn_date": "2024-07-01",
+        "due_date": "2024-07-31",
+        "total_amt": "12500",
+        "balance": "12500",
+        "currency_code": "USD",
+        "currency_name": "US Dollar",
+        "memo": null,
+        "line_description": null,
+        "line_amount": "0",
+        "ap_account_name": null,
+        "ap_account_id": null,
+        "created_time": "2024-07-01T08:00:00Z",
+        "last_updated_time": "2026-12-02T17:55:31.000227"
+      }
+    ],
+    "payments": [
+      {
+        "id": "p1",
+        "customer_id": "c2",
+        "customer_name": "Beacon Health Alliance",
+        "total_amt": "120000",
+        "unapplied_amt": "0",
+        "txn_date": "2024-06-15",
+        "payment_method": "Check",
+        "payment_number": null,
+        "deposit_account_id": null,
+        "invoice_id": "i2",
+        "note": null,
+        "currency_code": "USD",
+        "currency_name": "US Dollar",
+        "created_time": "2024-06-15T11:00:00Z",
+        "last_updated_time": "2026-12-02T17:55:31.000234"
+      }
+    ],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [
+      {
+        "id": "a1",
+        "name": "Operating Fund",
+        "account_type": "Equity",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "2450000"
+      },
+      {
+        "id": "a2",
+        "name": "Grant Revenue",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "1850000"
+      },
+      {
+        "id": "a3",
+        "name": "Program Expenses",
+        "account_type": "Expense",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "1200000"
+      },
+      {
+        "id": "a4",
+        "name": "Admin Overhead",
+        "account_type": "Expense",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "340000"
+      },
+      {
+        "id": "acc_op",
+        "name": "Operating Fund (PSS 2012 Ch1.1 Benchmark)",
+        "account_type": "Equity",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "0"
+      },
+      {
+        "id": "acc_res",
+        "name": "Reserve Fund",
+        "account_type": "Equity",
+        "active": true,
+        "currency_code": "USD",
+        "balance": "500000"
+      }
+    ],
+    "employees": [
+      {
+        "id": "e1",
+        "display_name": "Sarah Chen",
+        "given_name": null,
+        "family_name": null,
+        "email": "schen@beaconfoundation.org",
+        "phone": null,
+        "active": true,
+        "created_time": "2020-01-15T00:00:00Z",
+        "last_updated_time": "2026-12-02T17:55:31.000247"
+      }
+    ]
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

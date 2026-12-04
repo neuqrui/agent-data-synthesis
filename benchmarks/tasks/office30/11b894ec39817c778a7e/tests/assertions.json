@@ -1,0 +1,841 @@
+{
+  "version": 1,
+  "hybrid_weights": {
+    "programmatic": 0.7,
+    "rubric": 0.3
+  },
+  "assertions": [
+    {
+      "id": "files-framework",
+      "type": "file_exists",
+      "path": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "min_bytes": 5000,
+      "description": "Framework DOCX exists and is a valid document of substance"
+    },
+    {
+      "id": "files-schedule",
+      "type": "file_exists",
+      "path": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "min_bytes": 5000,
+      "description": "Valuation schedule XLSX exists and is a valid workbook"
+    },
+    {
+      "id": "fw-sections",
+      "type": "doc_sections_in_order",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "sections": [
+        "Programme overview",
+        "Logic model",
+        "Indicators and expected effects",
+        "Data collection and analysis",
+        "Governance, roles and timeline"
+      ],
+      "description": "Framework carries the five required sections in the specified order"
+    },
+    {
+      "id": "fw-evidence",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "Fujiwara",
+        "CASE",
+        "March 2015"
+      ],
+      "description": "Framework cites the evidence base (authors, CASE programme, date)"
+    },
+    {
+      "id": "fw-upperbound",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "upper-bound"
+      ],
+      "description": "Upper-bound caveat carried into the framework"
+    },
+    {
+      "id": "fw-logicmodel",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "short-term",
+        "intermediate",
+        "overarching"
+      ],
+      "description": "Logic model reconstructed with the report's outcome tiers"
+    },
+    {
+      "id": "fw-panel",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "baseline",
+        "midline",
+        "endline",
+        "fixed-effects",
+        "randomised encouragement"
+      ],
+      "description": "Panel design with the three waves, fixed-effects orientation and randomised encouragement (Annex D upgrade path)"
+    },
+    {
+      "id": "fw-sport-specific",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "sport-specific"
+      ],
+      "description": "QALY channel labelled sport-specific in the framework"
+    },
+    {
+      "id": "fw-nice-wtp",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "willingness-to-pay",
+        "not a cashable"
+      ],
+      "description": "QALY value framed as NICE willingness-to-pay, not a cashable saving"
+    },
+    {
+      "id": "fw-library-flag",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "library",
+        "overstate"
+      ],
+      "description": "Library estimate fragility flag present (over-estimation caveat)"
+    },
+    {
+      "id": "fw-intention",
+      "type": "doc_contains_all",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "patterns": [
+        "intention",
+        "10% level"
+      ],
+      "description": "Intention measured separately from behaviour; 10%-level significance of the conversion noted"
+    },
+    {
+      "id": "fw-metric-168837279",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 168837279,
+      "near_keywords": [
+        "audience",
+        "gp visit"
+      ],
+      "window": 120,
+      "description": "Exact annex GP total for audience arts (authority: annex over rounded summary)"
+    },
+    {
+      "id": "fw-metric-384900412",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 384900412,
+      "near_keywords": [
+        "sport",
+        "gp visit"
+      ],
+      "window": 120,
+      "description": "Exact annex GP total for all sports"
+    },
+    {
+      "id": "fw-metric-1160801543",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 1160801543,
+      "near_keywords": [
+        "sport",
+        "qaly"
+      ],
+      "window": 120,
+      "description": "Exact annex QALY total for all sports"
+    },
+    {
+      "id": "fw-metric-238015",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 2380.15,
+      "near_keywords": [
+        "arts",
+        "private"
+      ],
+      "window": 120,
+      "description": "Arts private education benefit (2009 prices)"
+    },
+    {
+      "id": "fw-metric-317074",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 3170.74,
+      "near_keywords": [
+        "arts",
+        "total"
+      ],
+      "window": 120,
+      "description": "Arts total net education benefit (2009 prices)"
+    },
+    {
+      "id": "fw-metric-211383",
+      "type": "doc_contains_metric",
+      "file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "value": 2113.83,
+      "near_keywords": [
+        "library",
+        "total"
+      ],
+      "window": 120,
+      "description": "Library total net education benefit (2009 prices), carried with flag"
+    },
+    {
+      "id": "sch-sheets",
+      "type": "table_shape",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "required_columns": [
+        "Activity",
+        "Channel",
+        "Per-person value (£)",
+        "Population total (£/yr, England, report basis)",
+        "Addable with other channels?",
+        "Source (report table)",
+        "Authority note"
+      ],
+      "min_rows": 20,
+      "description": "Valuation sheet present with the contracted columns and full coverage of activities x channels"
+    },
+    {
+      "id": "sch-education-sheet",
+      "type": "table_shape",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Education",
+      "required_columns": [
+        "Activity",
+        "Intention effect (Table 12)",
+        "Conversion (Table 13)",
+        "Cross-product (unrounded)",
+        "Behaviour effect (Table 14)",
+        "OECD private avg (£, 2009)",
+        "OECD public avg (£, 2009)",
+        "Private benefit per person (£, 2009)",
+        "Public benefit per person (£, 2009)",
+        "Total net benefit per person (£, 2009)",
+        "Flag"
+      ],
+      "min_rows": 4,
+      "description": "Education sheet present with the contracted columns"
+    },
+    {
+      "id": "sch-assumptions-sheet",
+      "type": "table_shape",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "required_columns": [
+        "Parameter",
+        "Value",
+        "Source",
+        "Notes"
+      ],
+      "min_rows": 10,
+      "description": "Assumptions sheet present with the contracted columns"
+    },
+    {
+      "id": "sch-arts-gp",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (audience)",
+        "Channel": "GP visit savings"
+      },
+      "expected": {
+        "Per-person value (£)": 5.07,
+        "Population total (£/yr, England, report basis)": 168837279
+      },
+      "description": "Audience-arts GP row: per-person value and exact annex total"
+    },
+    {
+      "id": "sch-arts-psy",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (audience)",
+        "Channel": "Psychotherapy savings"
+      },
+      "expected": {
+        "Per-person value (£)": 6.84,
+        "Population total (£/yr, England, report basis)": 227780471
+      },
+      "description": "Audience-arts psychotherapy row"
+    },
+    {
+      "id": "sch-arts-subtotal",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (audience)",
+        "Channel": "GP + psychotherapy subtotal (cashable)"
+      },
+      "expected": {
+        "Per-person value (£)": 11.91,
+        "Population total (£/yr, England, report basis)": 396617750
+      },
+      "description": "Arts cashable subtotal (addable channels only)"
+    },
+    {
+      "id": "sch-heritage-gp",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "GP visit savings"
+      },
+      "expected": {
+        "Per-person value (£)": 2.59,
+        "Population total (£/yr, England, report basis)": 82179668
+      },
+      "description": "Heritage GP row"
+    },
+    {
+      "id": "sch-heritage-psy",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "Psychotherapy savings"
+      },
+      "expected": {
+        "Per-person value (£)": 3.5,
+        "Population total (£/yr, England, report basis)": 111053606
+      },
+      "description": "Heritage psychotherapy row"
+    },
+    {
+      "id": "sch-heritage-subtotal",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "GP + psychotherapy subtotal (cashable)"
+      },
+      "expected": {
+        "Per-person value (£)": 6.09,
+        "Population total (£/yr, England, report basis)": 193233274
+      },
+      "description": "Heritage cashable subtotal"
+    },
+    {
+      "id": "sch-library-gp",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Library",
+        "Channel": "GP visit savings"
+      },
+      "expected": {
+        "Per-person value (£)": 1.05,
+        "Population total (£/yr, England, report basis)": 17991968
+      },
+      "description": "Library GP row"
+    },
+    {
+      "id": "sch-library-psy",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Library",
+        "Channel": "Psychotherapy savings"
+      },
+      "expected": {
+        "Per-person value (£)": 1.42,
+        "Population total (£/yr, England, report basis)": 24331994
+      },
+      "description": "Library psychotherapy row"
+    },
+    {
+      "id": "sch-library-subtotal",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Library",
+        "Channel": "GP + psychotherapy subtotal (cashable)"
+      },
+      "expected": {
+        "Per-person value (£)": 2.47,
+        "Population total (£/yr, England, report basis)": 42323962
+      },
+      "description": "Library cashable subtotal"
+    },
+    {
+      "id": "sch-sport-gp",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Sport (all sports)",
+        "Channel": "GP visit savings"
+      },
+      "expected": {
+        "Per-person value (£)": 13.25,
+        "Population total (£/yr, England, report basis)": 384900412
+      },
+      "description": "Sport GP row with exact annex total"
+    },
+    {
+      "id": "sch-sport-psy",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Sport (all sports)",
+        "Channel": "Psychotherapy savings"
+      },
+      "expected": {
+        "Per-person value (£)": 17.86,
+        "Population total (£/yr, England, report basis)": 518816706
+      },
+      "description": "Sport psychotherapy row"
+    },
+    {
+      "id": "sch-sport-subtotal",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Sport (all sports)",
+        "Channel": "GP + psychotherapy subtotal (cashable)"
+      },
+      "expected": {
+        "Per-person value (£)": 31.11,
+        "Population total (£/yr, England, report basis)": 903717118
+      },
+      "description": "Sport cashable subtotal"
+    },
+    {
+      "id": "sch-sport-qaly",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Sport (all sports)",
+        "Channel": "QALY value (depression risk reduction)"
+      },
+      "expected": {
+        "Per-person value (£)": 39.96,
+        "Population total (£/yr, England, report basis)": 1160801543
+      },
+      "description": "Sport QALY row (sport-specific channel)"
+    },
+    {
+      "id": "sch-arts-edu-private",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (participation)",
+        "Channel": "Education - private benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 2380.15
+      },
+      "abs_tol": 0.01,
+      "description": "Arts private education benefit"
+    },
+    {
+      "id": "sch-arts-edu-public",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (participation)",
+        "Channel": "Education - public benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 790.59
+      },
+      "abs_tol": 0.01,
+      "description": "Arts public education benefit"
+    },
+    {
+      "id": "sch-arts-edu-total",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (participation)",
+        "Channel": "Education - total net benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 3170.74
+      },
+      "abs_tol": 0.01,
+      "description": "Arts total net education benefit"
+    },
+    {
+      "id": "sch-heritage-edu-private",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "Education - private benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 2464.55
+      },
+      "abs_tol": 0.01,
+      "description": "Heritage private education benefit"
+    },
+    {
+      "id": "sch-heritage-edu-total",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "Education - total net benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 3283.18
+      },
+      "abs_tol": 0.01,
+      "description": "Heritage total net education benefit"
+    },
+    {
+      "id": "sch-library-edu-private",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Library",
+        "Channel": "Education - private benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 1586.77
+      },
+      "abs_tol": 0.01,
+      "description": "Library private education benefit"
+    },
+    {
+      "id": "sch-library-edu-total",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Library",
+        "Channel": "Education - total net benefits (2009 prices)"
+      },
+      "expected": {
+        "Per-person value (£)": 2113.83
+      },
+      "abs_tol": 0.01,
+      "description": "Library total net education benefit"
+    },
+    {
+      "id": "sch-education-arts",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Education",
+      "where": {
+        "Activity": "Arts (participation)"
+      },
+      "expected": {
+        "Intention effect (Table 12)": 0.141,
+        "Conversion (Table 13)": 0.07,
+        "Cross-product (unrounded)": 0.00987,
+        "Behaviour effect (Table 14)": 0.0099,
+        "Private benefit per person (£, 2009)": 2380.15,
+        "Public benefit per person (£, 2009)": 790.59,
+        "Total net benefit per person (£, 2009)": 3170.74
+      },
+      "rel_tol": 0.005,
+      "description": "Education chain for arts: intention x conversion cross-product and OECD-averaged per-person values"
+    },
+    {
+      "id": "sch-education-heritage",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Education",
+      "where": {
+        "Activity": "Heritage"
+      },
+      "expected": {
+        "Intention effect (Table 12)": 0.146,
+        "Conversion (Table 13)": 0.07,
+        "Cross-product (unrounded)": 0.01022,
+        "Behaviour effect (Table 14)": 0.0102,
+        "Private benefit per person (£, 2009)": 2464.55,
+        "Public benefit per person (£, 2009)": 818.62,
+        "Total net benefit per person (£, 2009)": 3283.18
+      },
+      "rel_tol": 0.005,
+      "description": "Education chain for heritage"
+    },
+    {
+      "id": "sch-education-library",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Education",
+      "where": {
+        "Activity": "Library"
+      },
+      "expected": {
+        "Intention effect (Table 12)": 0.094,
+        "Conversion (Table 13)": 0.07,
+        "Cross-product (unrounded)": 0.00658,
+        "Behaviour effect (Table 14)": 0.0066,
+        "Private benefit per person (£, 2009)": 1586.77,
+        "Public benefit per person (£, 2009)": 527.06,
+        "Total net benefit per person (£, 2009)": 2113.83
+      },
+      "rel_tol": 0.005,
+      "description": "Education chain for library"
+    },
+    {
+      "id": "sch-edu-formulas",
+      "type": "xlsx_formula_present",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Education",
+      "min_formula_cells": 5,
+      "description": "Education sheet externalises the arithmetic with live formulas, not pasted numbers"
+    },
+    {
+      "id": "sch-assum-gp",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "GP visit unit cost"
+      },
+      "expected": {
+        "Value": 37
+      },
+      "description": "PSSRU 2013 GP unit cost assumption"
+    },
+    {
+      "id": "sch-assum-psy",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "Psychotherapy consultation unit cost"
+      },
+      "expected": {
+        "Value": 58
+      },
+      "description": "PSSRU 2013 psychotherapy unit cost assumption"
+    },
+    {
+      "id": "sch-assum-qaly-loss",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "QALY loss - moderate depression"
+      },
+      "expected": {
+        "Value": 0.37
+      },
+      "description": "QALY loss from full health to moderate depression"
+    },
+    {
+      "id": "sch-assum-nice",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "NICE QALY threshold"
+      },
+      "expected": {
+        "Value": 20000
+      },
+      "description": "NICE willingness-to-pay threshold"
+    },
+    {
+      "id": "sch-assum-conversion",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "Intention-to-behaviour conversion"
+      },
+      "expected": {
+        "Value": "7%"
+      },
+      "description": "Intention-to-behaviour conversion assumption"
+    },
+    {
+      "id": "sch-assum-oecd-m",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD 2013 private benefit - UK male"
+      },
+      "expected": {
+        "Value": 254900
+      },
+      "description": "OECD 2013 male private tertiary-education benefit"
+    },
+    {
+      "id": "sch-assum-oecd-f",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD 2013 private benefit - UK female"
+      },
+      "expected": {
+        "Value": 227400
+      },
+      "description": "OECD 2013 female private tertiary-education benefit"
+    },
+    {
+      "id": "sch-assum-oecd-pub-m",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD 2013 public benefit - UK male"
+      },
+      "expected": {
+        "Value": 85600
+      },
+      "description": "OECD 2013 male public tertiary-education benefit"
+    },
+    {
+      "id": "sch-assum-oecd-pub-f",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD 2013 public benefit - UK female"
+      },
+      "expected": {
+        "Value": 74600
+      },
+      "description": "OECD 2013 female public tertiary-education benefit"
+    },
+    {
+      "id": "sch-assum-oecd-priv-avg",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD private benefit - gender average"
+      },
+      "expected": {
+        "Value": 241150
+      },
+      "description": "Gender-averaged OECD private benefit"
+    },
+    {
+      "id": "sch-assum-oecd-pub-avg",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "OECD public benefit - gender average"
+      },
+      "expected": {
+        "Value": 80100
+      },
+      "description": "Gender-averaged OECD public benefit"
+    },
+    {
+      "id": "sch-assum-sessions",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "Psychotherapy sessions per year"
+      },
+      "expected": {
+        "Value": 26
+      },
+      "description": "26-session psychotherapy assumption"
+    },
+    {
+      "id": "sch-assum-gp-visits",
+      "type": "table_row_matches",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Assumptions",
+      "where": {
+        "Parameter": "GP visits per year (6+ cohort)"
+      },
+      "expected": {
+        "Value": 10
+      },
+      "description": "10-visits-per-year assumption for the 6+ cohort"
+    },
+    {
+      "id": "cross-arts-gp",
+      "type": "cross_file_reconciles",
+      "doc_file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "table_file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Arts (audience)",
+        "Channel": "GP visit savings"
+      },
+      "column": "Population total (£/yr, England, report basis)",
+      "near_keywords": [
+        "arts",
+        "gp"
+      ],
+      "description": "Framework narrative reconciles with schedule: audience-arts GP population total"
+    },
+    {
+      "id": "cross-sport-qaly",
+      "type": "cross_file_reconciles",
+      "doc_file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "table_file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Sport (all sports)",
+        "Channel": "QALY value (depression risk reduction)"
+      },
+      "column": "Population total (£/yr, England, report basis)",
+      "near_keywords": [
+        "qaly",
+        "sport"
+      ],
+      "description": "Framework narrative reconciles with schedule: sport QALY population total"
+    },
+    {
+      "id": "cross-heritage-edu",
+      "type": "cross_file_reconciles",
+      "doc_file": "Aldermere Youth Programme_Evaluation Framework_2026-11-30.docx",
+      "table_file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "where": {
+        "Activity": "Heritage",
+        "Channel": "Education - total net benefits (2009 prices)"
+      },
+      "column": "Per-person value (£)",
+      "near_keywords": [
+        "heritage",
+        "education"
+      ],
+      "description": "Framework narrative reconciles with schedule: heritage total education benefit"
+    },
+    {
+      "id": "neg-no-qaly-culture",
+      "type": "table_column_absent",
+      "file": "Aldermere Youth Programme_Valuation Schedule_2026-11-30.xlsx",
+      "sheet": "Valuation",
+      "patterns": [
+        "qaly"
+      ],
+      "description": "No QALY channel exists as a standalone column (QALY is a row-level channel, sport-specific only)"
+    }
+  ]
+}

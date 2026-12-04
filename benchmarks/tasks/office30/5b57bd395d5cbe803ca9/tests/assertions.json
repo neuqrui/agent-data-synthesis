@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.7, "rubric": 0.3 },
+  "assertions": [
+    {
+      "id": "file_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "Deliverable PDF exists with the exact required filename and is a valid, non-trivial PDF.",
+      "path": "van_baseline_verification_memo.pdf",
+      "min_bytes": 3000,
+      "valid_format": true
+    },
+    {
+      "id": "named_entities",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Memo names the release, the department, and the specific table IDs it verifies against.",
+      "file": "van_baseline_verification_memo.pdf",
+      "patterns": [
+        "Department for Transport",
+        "Final Van Statistics",
+        "VAN0101",
+        "VAN0111",
+        "VAN0201",
+        "VAN0501",
+        "VAN0502"
+      ]
+    },
+    {
+      "id": "structure_order",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "description": "Memo carries the four claim sections, the verification table, and the caveats section in the required order.",
+      "file": "van_baseline_verification_memo.pdf",
+      "sections": [
+        "Business versus private keepership",
+        "The mileage gap",
+        "How vans are used",
+        "Fuel and ultra low emission vans",
+        "Verification table",
+        "How to read this baseline"
+      ]
+    },
+    {
+      "id": "spotcheck_stated",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Memo states the microdata spot-check reproduces the published tables.",
+      "file": "van_baseline_verification_memo.pdf",
+      "patterns": ["reproduces", "keepership", "ultra low emission"]
+    },
+    {
+      "id": "m_business_pct",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Business keepership share 58% present.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "58",
+      "abs_tol": 0.5,
+      "near_keywords": ["business"]
+    },
+    {
+      "id": "m_private_pct",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Private keepership share 42% present.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "42",
+      "abs_tol": 0.5,
+      "near_keywords": ["private"]
+    },
+    {
+      "id": "m_business_vans",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Exact business-kept van count from VAN0101 (2,136,648).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "2136648",
+      "abs_tol": 50,
+      "near_keywords": ["business"]
+    },
+    {
+      "id": "m_private_vans",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Exact private-kept van count from VAN0101 (1,545,921).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "1545921",
+      "abs_tol": 50,
+      "near_keywords": ["private"]
+    },
+    {
+      "id": "m_business_mileage",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Exact business average annual mileage from VAN0111 (17,509).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "17509",
+      "abs_tol": 15,
+      "near_keywords": ["business"]
+    },
+    {
+      "id": "m_private_mileage",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Exact private average annual mileage from VAN0111 (7,388).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "7388",
+      "abs_tol": 15,
+      "near_keywords": ["private"]
+    },
+    {
+      "id": "m_total_miles",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Total van mileage 48.3 billion vehicle miles.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "48.3",
+      "unit": "billion",
+      "near_keywords": ["vehicle"]
+    },
+    {
+      "id": "m_business_miles",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Business van mileage 35.7 billion vehicle miles.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "35.7",
+      "unit": "billion",
+      "near_keywords": ["business"]
+    },
+    {
+      "id": "m_private_miles",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Private van mileage 11.0 billion vehicle miles.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "11.0",
+      "unit": "billion",
+      "near_keywords": ["private"]
+    },
+    {
+      "id": "m_usage_equip",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Primary usage 'carrying equipment' share 54%.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "54",
+      "abs_tol": 0.5,
+      "near_keywords": ["equipment"]
+    },
+    {
+      "id": "m_diesel",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Diesel share from VAN0502 (96.96%).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "96.96",
+      "abs_tol": 0.5,
+      "near_keywords": ["diesel"]
+    },
+    {
+      "id": "m_ulev",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "ULEV share stated as a small fraction of the fleet (the survey computes ~0.2%; the release also cites 0.3% from the VLS - both accepted, so the runner is not forced to resolve the source difference).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "0.2",
+      "abs_tol": 0.15,
+      "near_keywords": ["ULEV"]
+    },
+    {
+      "id": "m_petrol",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Petrol share from VAN0502 (2.70%).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "2.70",
+      "near_keywords": ["petrol"]
+    },
+    {
+      "id": "m_valid_use",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Caveat that only 69% of responses had a valid primary use.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "69",
+      "near_keywords": ["valid"]
+    },
+    {
+      "id": "m_unknown_keepership",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Unknown keepership count (~139,817) excluded from percentages.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "139817",
+      "near_keywords": ["declared"]
+    },
+    {
+      "id": "m_record_count",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Number of surveyed vans in the microdata (19,876).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "19876",
+      "near_keywords": ["surveyed"]
+    },
+    {
+      "id": "m_resp_private",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Private response rate 37%.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "37",
+      "near_keywords": ["private"]
+    },
+    {
+      "id": "m_resp_business",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Business response rate 41%.",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "41",
+      "near_keywords": ["business"]
+    },
+    {
+      "id": "m_fleet_size",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Fleet size covered by the survey (3.8 million vans).",
+      "file": "van_baseline_verification_memo.pdf",
+      "value": "3.8",
+      "unit": "million",
+      "near_keywords": ["vans"]
+    },
+    {
+      "id": "no_full_precision",
+      "type": "doc_not_contains",
+      "weight": 3,
+      "description": "No raw full-precision weighted estimates leak into the memo (they belong in the table at most, not to 4+ decimals).",
+      "file": "van_baseline_verification_memo.pdf",
+      "regex": true,
+      "patterns": [
+        "2136648\\.2",
+        "1545921\\.7",
+        "139816\\.5",
+        "0\\.58020",
+        "0\\.41979",
+        "17508\\.7",
+        "7387\\.7",
+        "13242\\.7",
+        "48\\.3183"
+      ]
+    },
+    {
+      "id": "no_us_english",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "UK English, not US spellings.",
+      "file": "van_baseline_verification_memo.pdf",
+      "patterns": ["organization", "behavior", "analyze", "favor"]
+    }
+  ]
+}

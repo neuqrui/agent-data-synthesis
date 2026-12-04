@@ -1,0 +1,47 @@
+{
+  "servers": {
+    "saas": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/opt/mcp_adapters/automationbench_mcp.py",
+        "--state",
+        "/var/run/mcp_state/world_state.json",
+        "--apps",
+        "monday,zendesk,google_sheets,slack,gmail,salesforce",
+        "--mode",
+        "native",
+        "--server-name",
+        "saas",
+        "--schema-out",
+        "/var/run/mcp_state/mcp_tools_schema_saas.json"
+      ]
+    },
+    "wiki_kb": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/opt/mcp_adapters/wiki_kb_mcp.py",
+        "--kb-dir",
+        "/var/run/mcp_state/wiki_kb",
+        "--server-name",
+        "wiki_kb",
+        "--schema-out",
+        "/var/run/mcp_state/mcp_tools_schema_wiki_kb.json"
+      ]
+    },
+    "erp_db": {
+      "type": "local",
+      "command": [
+        "python3",
+        "/opt/mcp_adapters/sqlite_erp_mcp.py",
+        "--db",
+        "/var/run/mcp_state/erp.sqlite",
+        "--server-name",
+        "erp_db",
+        "--schema-out",
+        "/var/run/mcp_state/mcp_tools_schema_erp_db.json"
+      ]
+    }
+  }
+}

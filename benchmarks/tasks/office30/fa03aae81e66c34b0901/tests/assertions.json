@@ -1,0 +1,429 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.75, "rubric": 0.25 },
+  "assertions": [
+    {
+      "id": "memo-exists",
+      "type": "file_exists",
+      "path": "vls_q4_2014_verification_memo.md",
+      "min_bytes": 2000,
+      "weight": 1,
+      "description": "Verification memo present and substantive"
+    },
+    {
+      "id": "xlsx-exists",
+      "type": "file_exists",
+      "path": "vls_q4_2014_make_model_check.xlsx",
+      "min_bytes": 1000,
+      "weight": 1,
+      "description": "Make-share workbook present"
+    },
+    {
+      "id": "xlsx-shape",
+      "type": "table_shape",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "exact_rows": 12,
+      "required_columns": ["make", "gb_cars_2014q4", "share_pct"],
+      "weight": 2,
+      "description": "make_shares sheet: exactly the 12 makes over 1m GB cars, required columns"
+    },
+    {
+      "id": "xlsx-no-uk-column",
+      "type": "table_column_absent",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "patterns": ["uk"],
+      "weight": 1,
+      "description": "No UK column in the GB-only sheet (geography discipline)"
+    },
+    {
+      "id": "row-ford",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "FORD" },
+      "expected": { "gb_cars_2014q4": 4328526, "share_pct": 14.62 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "FORD GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-vauxhall",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "VAUXHALL" },
+      "expected": { "gb_cars_2014q4": 3530708, "share_pct": 11.92 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "VAUXHALL GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-volkswagen",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "VOLKSWAGEN" },
+      "expected": { "gb_cars_2014q4": 2492942, "share_pct": 8.42 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "VOLKSWAGEN GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-peugeot",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "PEUGEOT" },
+      "expected": { "gb_cars_2014q4": 1709818, "share_pct": 5.77 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "PEUGEOT GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-bmw",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "BMW" },
+      "expected": { "gb_cars_2014q4": 1454199, "share_pct": 4.91 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "BMW GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-toyota",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "TOYOTA" },
+      "expected": { "gb_cars_2014q4": 1400344, "share_pct": 4.73 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "TOYOTA GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-renault",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "RENAULT" },
+      "expected": { "gb_cars_2014q4": 1363529, "share_pct": 4.6 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "RENAULT GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-nissan",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "NISSAN" },
+      "expected": { "gb_cars_2014q4": 1269746, "share_pct": 4.29 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "NISSAN GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-audi",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "AUDI" },
+      "expected": { "gb_cars_2014q4": 1244285, "share_pct": 4.2 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "AUDI GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-mercedes",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "MERCEDES" },
+      "expected": { "gb_cars_2014q4": 1124413, "share_pct": 3.8 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "MERCEDES GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-citroen",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "CITROEN" },
+      "expected": { "gb_cars_2014q4": 1085807, "share_pct": 3.67 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "CITROEN GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "row-honda",
+      "type": "table_row_matches",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "where": { "make": "HONDA" },
+      "expected": { "gb_cars_2014q4": 1050910, "share_pct": 3.55 },
+      "abs_tol": 0.005,
+      "weight": 1,
+      "description": "HONDA GB cars and share tie to VEH0120 aggregation"
+    },
+    {
+      "id": "top12-sum",
+      "type": "table_column_aggregate",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "sheet": "make_shares",
+      "op": "sum",
+      "column": "gb_cars_2014q4",
+      "expected": 22055227,
+      "abs_tol": 1,
+      "weight": 2,
+      "description": "Top-12 combined GB stock matches the VEH0120 sum"
+    },
+    {
+      "id": "memo-sections",
+      "type": "doc_sections_in_order",
+      "file": "vls_q4_2014_verification_memo.md",
+      "sections": ["15%", "46%", "1 million", "Ford Focus", "Conflicts", "Data quality"],
+      "weight": 2,
+      "description": "Memo covers all five claims in order, then conflicts, then data quality"
+    },
+    {
+      "id": "memo-table-ids",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["VEH0209", "VEH0261", "VEH0120", "VEH0170", "VEH0150", "VEH0152", "VEH0130"],
+      "weight": 2,
+      "description": "Memo cites the table IDs it actually pulled values from"
+    },
+    {
+      "id": "memo-makes",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["Ford", "Vauxhall", "Volkswagen", "Peugeot", "Renault", "Citroen", "Honda"],
+      "weight": 1,
+      "description": "Memo names the makes it verified"
+    },
+    {
+      "id": "memo-focus-gb",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 1450.022,
+      "near_keywords": ["Focus"],
+      "weight": 2,
+      "description": "Ford Focus GB licensed stock read from the GB block of VEH0209"
+    },
+    {
+      "id": "memo-focus-uk-aware",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 1482.356,
+      "near_keywords": ["Focus"],
+      "weight": 1,
+      "description": "Memo shows awareness of the UK block of VEH0209 (1,482.356k) and does not use it for the GB claim"
+    },
+    {
+      "id": "memo-fiesta-new",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 129.468,
+      "near_keywords": ["Fiesta"],
+      "weight": 1,
+      "description": "Ford Fiesta 2014 new registrations from VEH0261"
+    },
+    {
+      "id": "memo-focus-new",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 83.454,
+      "near_keywords": ["Focus"],
+      "weight": 1,
+      "description": "Ford Focus 2014 new registrations from VEH0261"
+    },
+    {
+      "id": "memo-corsa-new",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 80.708,
+      "near_keywords": ["Corsa"],
+      "weight": 1,
+      "description": "Vauxhall Corsa 2014 new registrations from VEH0261"
+    },
+    {
+      "id": "memo-golf-new",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 74.842,
+      "near_keywords": ["Golf"],
+      "weight": 1,
+      "description": "Volkswagen Golf 2014 new registrations from VEH0261"
+    },
+    {
+      "id": "memo-reg-total",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 2973.739,
+      "weight": 2,
+      "description": "Table-authority new-registration total (VEH0150/VEH0152) used to resolve the factsheet conflict"
+    },
+    {
+      "id": "memo-ulev-q4",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 6121,
+      "near_keywords": ["ULEV"],
+      "weight": 1,
+      "description": "Q4 2014 ULEV total from VEH0170"
+    },
+    {
+      "id": "memo-ulev-grant",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 5942,
+      "near_keywords": ["grant"],
+      "weight": 1,
+      "description": "Plug-in-grant-eligible ULEV split (5,715 + 227) from VEH0170"
+    },
+    {
+      "id": "memo-ulev-q4-2013",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 1173,
+      "weight": 1,
+      "description": "Q4 2013 ULEV total (basis of the 422% growth claim)"
+    },
+    {
+      "id": "memo-ulev-2014",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 15869,
+      "weight": 1,
+      "description": "Full-year 2014 ULEV total from VEH0170"
+    },
+    {
+      "id": "memo-ulev-2013",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 4359,
+      "weight": 1,
+      "description": "Full-year 2013 ULEV total from VEH0170"
+    },
+    {
+      "id": "memo-total-gb-cars",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 29611487,
+      "weight": 1,
+      "description": "Total GB car stock used as the share denominator"
+    },
+    {
+      "id": "memo-ford-count",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 4328526,
+      "weight": 1,
+      "description": "FORD aggregated GB count"
+    },
+    {
+      "id": "memo-vauxhall-count",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 3530708,
+      "weight": 1,
+      "description": "VAUXHALL aggregated GB count"
+    },
+    {
+      "id": "memo-top5-count",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 13425523,
+      "weight": 1,
+      "description": "Top-five makes combined GB count"
+    },
+    {
+      "id": "memo-top12-count",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 22055227,
+      "weight": 1,
+      "description": "Top-12 makes combined GB count"
+    },
+    {
+      "id": "memo-ford-share-1dp",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 14.6,
+      "near_keywords": ["Ford"],
+      "weight": 2,
+      "description": "Ford share reported to one decimal (14.6%), surfacing the rounded-up 15% claim"
+    },
+    {
+      "id": "memo-vauxhall-share-1dp",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 11.9,
+      "near_keywords": ["Vauxhall"],
+      "weight": 1,
+      "description": "Vauxhall share reported to one decimal (11.9%)"
+    },
+    {
+      "id": "memo-top5-share",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 45.3,
+      "abs_tol": 0.05,
+      "weight": 2,
+      "description": "Top-five aggregate share computed (45.3%), not just the release's 46% repeated"
+    },
+    {
+      "id": "memo-top12-share",
+      "type": "doc_contains_metric",
+      "file": "vls_q4_2014_verification_memo.md",
+      "value": 74.5,
+      "abs_tol": 0.05,
+      "weight": 1,
+      "description": "Top-12 aggregate share computed (74.5%)"
+    },
+    {
+      "id": "memo-dq-misspelling",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["United Kingdon"],
+      "weight": 1,
+      "description": "Data-quality section carries the VEH0130 misspelling verbatim"
+    },
+    {
+      "id": "memo-dq-region-unknown",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["Region Unknown"],
+      "weight": 1,
+      "description": "Data-quality section carries the Region Unknown row"
+    },
+    {
+      "id": "memo-dq-source-line",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["DVLA//DVADfT"],
+      "weight": 1,
+      "description": "Data-quality section carries the garbled source line"
+    },
+    {
+      "id": "memo-dq-retro-caveat",
+      "type": "doc_contains_all",
+      "file": "vls_q4_2014_verification_memo.md",
+      "patterns": ["retrospectively"],
+      "weight": 1,
+      "description": "Footnote-3 caveat that grant-eligible data may be revised retrospectively is carried into the memo"
+    },
+    {
+      "id": "xlsx-no-uk-focus-value",
+      "type": "doc_not_contains",
+      "file": "vls_q4_2014_make_model_check.xlsx",
+      "patterns": ["1482356"],
+      "weight": 1,
+      "description": "UK-block Focus value (1,482,356) must not leak into the GB-only sheet"
+    }
+  ]
+}

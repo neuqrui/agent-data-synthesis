@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "file-exists",
+      "type": "file_exists",
+      "weight": 2,
+      "path": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "min_bytes": 1500,
+      "valid_format": true,
+      "description": "Deliverable workbook CTF_LISA_reconciliation_2024-25.xlsx exists and is a valid xlsx"
+    },
+    {
+      "id": "sidebyside-shape",
+      "type": "table_shape",
+      "weight": 3,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "min_rows": 11,
+      "required_columns": ["Product", "Metric", "Value", "Units", "Period_basis", "Source", "Value_band_sum", "Band_diff"],
+      "description": "Side_by_Side sheet has the normalised columns (incl. the band-sum and band-diff tolerance columns) and at least the 11 spine metric rows"
+    },
+    {
+      "id": "ctf-stakeholder-acct",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Stakeholder accounts" },
+      "expected": { "Value": 2298, "Value_band_sum": 2299, "Band_diff": 1 },
+      "abs_tol": 1.0,
+      "description": "CTF Stakeholder: published All 2,298k authoritative, band sum 2,299k, diff of 1k carried as tolerance"
+    },
+    {
+      "id": "ctf-nonstakeholder-acct",
+      "type": "table_row_matches",
+      "weight": 3,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Non-Stakeholder accounts" },
+      "expected": { "Value": 485, "Value_band_sum": 484, "Band_diff": -1 },
+      "abs_tol": 1.0,
+      "description": "CTF Non-Stakeholder: published All 485k authoritative, band sum 484k, diff of 1k carried as tolerance"
+    },
+    {
+      "id": "ctf-alltypes-acct",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "All-types accounts" },
+      "expected": { "Value": 3956, "Value_band_sum": 3956, "Band_diff": 0 },
+      "description": "CTF All-types: published All 3,956k, band sum ties (diff 0)"
+    },
+    {
+      "id": "ctf-stakeholder-mv",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Stakeholder market value" },
+      "expected": { "Value": 4712 },
+      "description": "CTF Stakeholder market value 4,712 (GBP million) as of 5 April 2025"
+    },
+    {
+      "id": "ctf-nonstakeholder-mv",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Non-Stakeholder market value" },
+      "expected": { "Value": 1328 },
+      "description": "CTF Non-Stakeholder market value 1,328 (GBP million) as of 5 April 2025"
+    },
+    {
+      "id": "ctf-alltypes-mv",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "All-types market value" },
+      "expected": { "Value": 8869 },
+      "description": "CTF All-types market value 8,869 (GBP million) as of 5 April 2025"
+    },
+    {
+      "id": "lisa-house-individuals",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "House-purchase withdrawing individuals" },
+      "expected": { "Value": 87250 },
+      "description": "LISA 2024/25 house-purchase withdrawing individuals 87,250"
+    },
+    {
+      "id": "lisa-house-value",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "House-purchase withdrawal value" },
+      "expected": { "Value": 1376927000 },
+      "description": "LISA 2024/25 house-purchase withdrawal value 1,376,927,000 GBP"
+    },
+    {
+      "id": "lisa-unauth-individuals",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Unauthorised withdrawing individuals" },
+      "expected": { "Value": 129200 },
+      "description": "LISA 2024/25 unauthorised withdrawing individuals 129,200"
+    },
+    {
+      "id": "lisa-unauth-value",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Unauthorised withdrawal value" },
+      "expected": { "Value": 408139000 },
+      "description": "LISA 2024/25 unauthorised withdrawal value 408,139,000 GBP"
+    },
+    {
+      "id": "lisa-charges",
+      "type": "table_row_matches",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "sheet": "Side_by_Side",
+      "where": { "Metric": "Withdrawal charges" },
+      "expected": { "Value": 102034000 },
+      "description": "LISA 2024/25 withdrawal charges 102,034,000 GBP"
+    },
+    {
+      "id": "anomaly-charge-ratio",
+      "type": "doc_contains_metric",
+      "weight": 4,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "value": "20.0%",
+      "abs_tol": 0.5,
+      "near_keywords": ["2020"],
+      "window": 220,
+      "description": "Anomaly log names the 2020/21 LISA withdrawal-charge discrepancy with the observed ~20% ratio"
+    },
+    {
+      "id": "anomaly-missing-category",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "patterns": ["Matured Previously (Continuing)"],
+      "description": "Anomaly log references the CTF account-type category absent from the 2021 snapshot (Table 1e)"
+    },
+    {
+      "id": "period-alignment",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "file": "CTF_LISA_reconciliation_2024-25.xlsx",
+      "patterns": ["5 April 2025", "6 April 2024", "2024 to 2025"],
+      "description": "Period note aligns the CTF as-of date (5 April 2025) with the LISA tax-year boundary (6 April 2024 to 2024 to 2025)"
+    }
+  ]
+}

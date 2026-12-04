@@ -1,0 +1,29 @@
+{
+  "world_id": "w10_pulse_adtech",
+  "company_name": "Pulse Digital Media Agency",
+  "industry": "Digital Marketing & AdTech",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "google_ads",
+          "mailchimp",
+          "airtable",
+          "slack",
+          "gmail"
+        ],
+        "distractor_app": "bamboohr",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

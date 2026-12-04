@@ -1,0 +1,5 @@
+name = "w10_pulse_adtech__cornwall_auto_pause_runbook_scope_adjudication"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w10_pulse_adtech"
+docker_image = "office-mcp-synth:1"

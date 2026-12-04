@@ -1,0 +1,29 @@
+{
+  "world_id": "w17_harbor_legal",
+  "company_name": "Harbor & Vance Corporate Law",
+  "industry": "Legal & Regulatory Advisory",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "docusign",
+          "notion",
+          "xero",
+          "gmail",
+          "google_calendar"
+        ],
+        "distractor_app": "google_ads",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

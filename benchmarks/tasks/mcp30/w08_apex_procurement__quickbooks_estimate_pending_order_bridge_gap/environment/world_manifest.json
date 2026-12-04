@@ -1,0 +1,36 @@
+{
+  "world_id": "w08_apex_procurement",
+  "company_name": "Apex Industrial Procurement Co.",
+  "industry": "Supply Chain & Government Procurement",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "monday",
+          "docusign",
+          "quickbooks",
+          "gmail",
+          "slack"
+        ],
+        "distractor_app": "buffer",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    },
+    {
+      "plugin_id": "sqlite_erp",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "erp_db"
+      }
+    }
+  ]
+}

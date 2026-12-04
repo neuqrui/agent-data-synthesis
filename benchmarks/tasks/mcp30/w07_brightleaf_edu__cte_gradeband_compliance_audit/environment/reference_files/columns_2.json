@@ -1,0 +1,2298 @@
+[ {
+  "id" : 550277209,
+  "name" : "DBN",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "dbn",
+  "position" : 1,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820649,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "84X730",
+    "null" : "0",
+    "top" : [ {
+      "item" : "02M281",
+      "count" : "1"
+    }, {
+      "item" : "13K056",
+      "count" : "1"
+    }, {
+      "item" : "84K788",
+      "count" : "1"
+    }, {
+      "item" : "16K243",
+      "count" : "1"
+    }, {
+      "item" : "28Q349",
+      "count" : "1"
+    }, {
+      "item" : "84K608",
+      "count" : "1"
+    }, {
+      "item" : "14K449",
+      "count" : "1"
+    }, {
+      "item" : "26Q191",
+      "count" : "1"
+    }, {
+      "item" : "22K611",
+      "count" : "1"
+    }, {
+      "item" : "12X479",
+      "count" : "1"
+    }, {
+      "item" : "84M279",
+      "count" : "1"
+    }, {
+      "item" : "75Q255",
+      "count" : "1"
+    }, {
+      "item" : "17K138",
+      "count" : "1"
+    }, {
+      "item" : "16K005",
+      "count" : "1"
+    }, {
+      "item" : "28Q284",
+      "count" : "1"
+    }, {
+      "item" : "27Q262",
+      "count" : "1"
+    }, {
+      "item" : "23K363",
+      "count" : "1"
+    }, {
+      "item" : "07X381",
+      "count" : "1"
+    }, {
+      "item" : "08X371",
+      "count" : "1"
+    }, {
+      "item" : "17K705",
+      "count" : "1"
+    } ],
+    "smallest" : "01M015",
+    "count" : "1122",
+    "cardinality" : "1122"
+  },
+  "format" : { }
+}, {
+  "id" : 550277210,
+  "name" : "District",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "district",
+  "position" : 2,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820650,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "84",
+    "null" : "0",
+    "top" : [ {
+      "item" : "84",
+      "count" : "163"
+    }, {
+      "item" : "2",
+      "count" : "81"
+    }, {
+      "item" : "75",
+      "count" : "58"
+    }, {
+      "item" : "9",
+      "count" : "51"
+    }, {
+      "item" : "10",
+      "count" : "44"
+    }, {
+      "item" : "17",
+      "count" : "41"
+    }, {
+      "item" : "19",
+      "count" : "39"
+    }, {
+      "item" : "8",
+      "count" : "38"
+    }, {
+      "item" : "12",
+      "count" : "38"
+    }, {
+      "item" : "11",
+      "count" : "38"
+    }, {
+      "item" : "7",
+      "count" : "35"
+    }, {
+      "item" : "3",
+      "count" : "33"
+    }, {
+      "item" : "13",
+      "count" : "30"
+    }, {
+      "item" : "29",
+      "count" : "28"
+    }, {
+      "item" : "6",
+      "count" : "28"
+    }, {
+      "item" : "27",
+      "count" : "28"
+    }, {
+      "item" : "18",
+      "count" : "25"
+    }, {
+      "item" : "14",
+      "count" : "24"
+    }, {
+      "item" : "23",
+      "count" : "23"
+    }, {
+      "item" : "24",
+      "count" : "23"
+    } ],
+    "smallest" : "1",
+    "count" : "1122",
+    "cardinality" : "35"
+  },
+  "format" : { }
+}, {
+  "id" : 550277211,
+  "name" : "School Name",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "school_name",
+  "position" : 3,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820651,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "Zeta Charter Schools - Bronx 1",
+    "null" : "0",
+    "top" : [ {
+      "item" : "High School for Community Leadership",
+      "count" : "1"
+    }, {
+      "item" : "P.S. 040 Augustus Saint-Gaudens",
+      "count" : "1"
+    }, {
+      "item" : "I.S. 204 Oliver W. Holmes",
+      "count" : "1"
+    }, {
+      "item" : "Leadership Preparatory Brownsville Charter School",
+      "count" : "1"
+    }, {
+      "item" : "P.S. 196",
+      "count" : "1"
+    }, {
+      "item" : "Unity Center for Urban Technologies",
+      "count" : "1"
+    }, {
+      "item" : "Success Academy Charter School - Bronx 4 - New York 2",
+      "count" : "1"
+    }, {
+      "item" : "P.S. Q256",
+      "count" : "1"
+    }, {
+      "item" : "Bronx Design and Construction Academy",
+      "count" : "1"
+    }, {
+      "item" : "Explorations Academy H.S.",
+      "count" : "1"
+    }, {
+      "item" : "Waterside Children's Studio School",
+      "count" : "1"
+    }, {
+      "item" : "Bronx School of Law and Finance",
+      "count" : "1"
+    }, {
+      "item" : "The Urban Assembly School for Collaborative Healthcare",
+      "count" : "1"
+    }, {
+      "item" : "P.S. 223 Lyndon B. Johnson",
+      "count" : "1"
+    }, {
+      "item" : "Life Academy High School for Film and Music",
+      "count" : "1"
+    }, {
+      "item" : "Gotham Collaborative High School",
+      "count" : "1"
+    }, {
+      "item" : "P.S. 234",
+      "count" : "1"
+    }, {
+      "item" : "Kappa III",
+      "count" : "1"
+    }, {
+      "item" : "I.S. 232",
+      "count" : "1"
+    }, {
+      "item" : "Art and Design High School",
+      "count" : "1"
+    } ],
+    "smallest" : "47 The American Sign Language and English Secondary School",
+    "count" : "1122",
+    "cardinality" : "1122"
+  },
+  "format" : { }
+}, {
+  "id" : 550277212,
+  "name" : "Is Org Split-Sited",
+  "dataTypeName" : "checkbox",
+  "description" : "",
+  "fieldName" : "is_org_split_sited",
+  "position" : 4,
+  "renderTypeName" : "checkbox",
+  "tableColumnId" : 139820652,
+  "cachedContents" : {
+    "non_null" : "147",
+    "null" : "975",
+    "top" : [ {
+      "item" : true,
+      "count" : "147"
+    } ],
+    "count" : "1122",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 550277213,
+  "name" : "Building ID(s)",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "building_id_s",
+  "position" : 5,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820653,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "XBVI, X154",
+    "null" : "0",
+    "top" : [ {
+      "item" : "X475",
+      "count" : "7"
+    }, {
+      "item" : "M440",
+      "count" : "6"
+    }, {
+      "item" : "X450",
+      "count" : "6"
+    }, {
+      "item" : "X405",
+      "count" : "6"
+    }, {
+      "item" : "X410",
+      "count" : "6"
+    }, {
+      "item" : "X435",
+      "count" : "6"
+    }, {
+      "item" : "X425",
+      "count" : "6"
+    }, {
+      "item" : "M535",
+      "count" : "5"
+    }, {
+      "item" : "X430",
+      "count" : "5"
+    }, {
+      "item" : "K465",
+      "count" : "5"
+    }, {
+      "item" : "M480",
+      "count" : "5"
+    }, {
+      "item" : "X415",
+      "count" : "5"
+    }, {
+      "item" : "M460",
+      "count" : "5"
+    }, {
+      "item" : "K515",
+      "count" : "5"
+    }, {
+      "item" : "K420",
+      "count" : "5"
+    }, {
+      "item" : "M490",
+      "count" : "5"
+    }, {
+      "item" : "M445",
+      "count" : "5"
+    }, {
+      "item" : "K400",
+      "count" : "5"
+    }, {
+      "item" : "K480",
+      "count" : "4"
+    }, {
+      "item" : "K495",
+      "count" : "4"
+    } ],
+    "smallest" : "K002",
+    "count" : "1122",
+    "cardinality" : "674"
+  },
+  "format" : { }
+}, {
+  "id" : 550277214,
+  "name" : "Transfer School",
+  "dataTypeName" : "checkbox",
+  "description" : "",
+  "fieldName" : "transfer_school",
+  "position" : 6,
+  "renderTypeName" : "checkbox",
+  "tableColumnId" : 139820654,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "null" : "0",
+    "top" : [ {
+      "item" : false,
+      "count" : "1080"
+    }, {
+      "item" : true,
+      "count" : "42"
+    } ],
+    "count" : "1122",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 550277215,
+  "name" : "Total Enrollment",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "total_enrollment",
+  "position" : 7,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820655,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "4424",
+    "null" : "0",
+    "top" : [ {
+      "item" : "548",
+      "count" : "6"
+    }, {
+      "item" : "399",
+      "count" : "6"
+    }, {
+      "item" : "359",
+      "count" : "6"
+    }, {
+      "item" : "370",
+      "count" : "5"
+    }, {
+      "item" : "505",
+      "count" : "5"
+    }, {
+      "item" : "413",
+      "count" : "5"
+    }, {
+      "item" : "354",
+      "count" : "5"
+    }, {
+      "item" : "357",
+      "count" : "5"
+    }, {
+      "item" : "457",
+      "count" : "5"
+    }, {
+      "item" : "456",
+      "count" : "5"
+    }, {
+      "item" : "523",
+      "count" : "5"
+    }, {
+      "item" : "401",
+      "count" : "5"
+    }, {
+      "item" : "396",
+      "count" : "5"
+    }, {
+      "item" : "286",
+      "count" : "5"
+    }, {
+      "item" : "306",
+      "count" : "5"
+    }, {
+      "item" : "417",
+      "count" : "5"
+    }, {
+      "item" : "301",
+      "count" : "5"
+    }, {
+      "item" : "285",
+      "count" : "5"
+    }, {
+      "item" : "373",
+      "count" : "5"
+    }, {
+      "item" : "264",
+      "count" : "5"
+    } ],
+    "smallest" : "14",
+    "count" : "1122",
+    "cardinality" : "603"
+  },
+  "format" : { }
+}, {
+  "id" : 550277216,
+  "name" : "Grades 3K-5 Enrollment",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "grades_3k_5_enrollment",
+  "position" : 8,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820656,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1263",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0",
+      "count" : "628"
+    }, {
+      "item" : "321",
+      "count" : "5"
+    }, {
+      "item" : "264",
+      "count" : "5"
+    }, {
+      "item" : "255",
+      "count" : "4"
+    }, {
+      "item" : "283",
+      "count" : "4"
+    }, {
+      "item" : "286",
+      "count" : "4"
+    }, {
+      "item" : "555",
+      "count" : "4"
+    }, {
+      "item" : "224",
+      "count" : "3"
+    }, {
+      "item" : "351",
+      "count" : "3"
+    }, {
+      "item" : "267",
+      "count" : "3"
+    }, {
+      "item" : "518",
+      "count" : "3"
+    }, {
+      "item" : "231",
+      "count" : "3"
+    }, {
+      "item" : "205",
+      "count" : "3"
+    }, {
+      "item" : "281",
+      "count" : "3"
+    }, {
+      "item" : "417",
+      "count" : "3"
+    }, {
+      "item" : "288",
+      "count" : "3"
+    }, {
+      "item" : "420",
+      "count" : "3"
+    }, {
+      "item" : "569",
+      "count" : "3"
+    }, {
+      "item" : "424",
+      "count" : "3"
+    }, {
+      "item" : "307",
+      "count" : "3"
+    } ],
+    "smallest" : "0",
+    "count" : "1122",
+    "cardinality" : "351"
+  },
+  "format" : { }
+}, {
+  "id" : 550277217,
+  "name" : "Grades 6-8 Enrollment",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "grades_6_8_enrollment",
+  "position" : 9,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820657,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1644",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0",
+      "count" : "635"
+    }, {
+      "item" : "1",
+      "count" : "9"
+    }, {
+      "item" : "187",
+      "count" : "6"
+    }, {
+      "item" : "190",
+      "count" : "6"
+    }, {
+      "item" : "175",
+      "count" : "5"
+    }, {
+      "item" : "230",
+      "count" : "5"
+    }, {
+      "item" : "155",
+      "count" : "4"
+    }, {
+      "item" : "258",
+      "count" : "4"
+    }, {
+      "item" : "324",
+      "count" : "4"
+    }, {
+      "item" : "266",
+      "count" : "4"
+    }, {
+      "item" : "173",
+      "count" : "4"
+    }, {
+      "item" : "281",
+      "count" : "4"
+    }, {
+      "item" : "274",
+      "count" : "4"
+    }, {
+      "item" : "280",
+      "count" : "4"
+    }, {
+      "item" : "278",
+      "count" : "4"
+    }, {
+      "item" : "235",
+      "count" : "4"
+    }, {
+      "item" : "142",
+      "count" : "3"
+    }, {
+      "item" : "354",
+      "count" : "3"
+    }, {
+      "item" : "185",
+      "count" : "3"
+    }, {
+      "item" : "252",
+      "count" : "3"
+    } ],
+    "smallest" : "0",
+    "count" : "1122",
+    "cardinality" : "311"
+  },
+  "format" : { }
+}, {
+  "id" : 550277218,
+  "name" : "Grades 9-12 Enrollment",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "grades_9_12_enrollment",
+  "position" : 10,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820658,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "4424",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0",
+      "count" : "637"
+    }, {
+      "item" : "452",
+      "count" : "4"
+    }, {
+      "item" : "401",
+      "count" : "4"
+    }, {
+      "item" : "370",
+      "count" : "4"
+    }, {
+      "item" : "359",
+      "count" : "4"
+    }, {
+      "item" : "339",
+      "count" : "4"
+    }, {
+      "item" : "399",
+      "count" : "4"
+    }, {
+      "item" : "208",
+      "count" : "3"
+    }, {
+      "item" : "222",
+      "count" : "3"
+    }, {
+      "item" : "372",
+      "count" : "3"
+    }, {
+      "item" : "322",
+      "count" : "3"
+    }, {
+      "item" : "352",
+      "count" : "3"
+    }, {
+      "item" : "314",
+      "count" : "3"
+    }, {
+      "item" : "363",
+      "count" : "3"
+    }, {
+      "item" : "331",
+      "count" : "3"
+    }, {
+      "item" : "277",
+      "count" : "3"
+    }, {
+      "item" : "261",
+      "count" : "3"
+    }, {
+      "item" : "280",
+      "count" : "3"
+    }, {
+      "item" : "169",
+      "count" : "3"
+    }, {
+      "item" : "142",
+      "count" : "3"
+    } ],
+    "smallest" : "0",
+    "count" : "1122",
+    "cardinality" : "343"
+  },
+  "format" : { }
+}, {
+  "id" : 550277219,
+  "name" : "% Asian",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "asian",
+  "position" : 11,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820659,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.908",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.0",
+      "count" : "53"
+    }, {
+      "item" : "0.01",
+      "count" : "35"
+    }, {
+      "item" : "0.005",
+      "count" : "26"
+    }, {
+      "item" : "0.009",
+      "count" : "24"
+    }, {
+      "item" : "0.004",
+      "count" : "24"
+    }, {
+      "item" : "0.014",
+      "count" : "23"
+    }, {
+      "item" : "0.006",
+      "count" : "22"
+    }, {
+      "item" : "0.013",
+      "count" : "21"
+    }, {
+      "item" : "0.011",
+      "count" : "21"
+    }, {
+      "item" : "0.015",
+      "count" : "21"
+    }, {
+      "item" : "0.007",
+      "count" : "20"
+    }, {
+      "item" : "0.003",
+      "count" : "19"
+    }, {
+      "item" : "0.018",
+      "count" : "18"
+    }, {
+      "item" : "0.022",
+      "count" : "17"
+    }, {
+      "item" : "0.008",
+      "count" : "16"
+    }, {
+      "item" : "0.023",
+      "count" : "15"
+    }, {
+      "item" : "0.029",
+      "count" : "15"
+    }, {
+      "item" : "0.017",
+      "count" : "15"
+    }, {
+      "item" : "0.024",
+      "count" : "15"
+    }, {
+      "item" : "0.012",
+      "count" : "14"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "280"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277220,
+  "name" : "% Black",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "black",
+  "position" : 12,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820660,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.931",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.302",
+      "count" : "7"
+    }, {
+      "item" : "0.014",
+      "count" : "7"
+    }, {
+      "item" : "0.23",
+      "count" : "6"
+    }, {
+      "item" : "0.279",
+      "count" : "6"
+    }, {
+      "item" : "0.25",
+      "count" : "6"
+    }, {
+      "item" : "0.005",
+      "count" : "6"
+    }, {
+      "item" : "0.318",
+      "count" : "5"
+    }, {
+      "item" : "0.157",
+      "count" : "5"
+    }, {
+      "item" : "0.347",
+      "count" : "5"
+    }, {
+      "item" : "0.021",
+      "count" : "5"
+    }, {
+      "item" : "0.028",
+      "count" : "5"
+    }, {
+      "item" : "0.291",
+      "count" : "5"
+    }, {
+      "item" : "0.034",
+      "count" : "5"
+    }, {
+      "item" : "0.033",
+      "count" : "5"
+    }, {
+      "item" : "0.259",
+      "count" : "5"
+    }, {
+      "item" : "0.202",
+      "count" : "5"
+    }, {
+      "item" : "0.0",
+      "count" : "5"
+    }, {
+      "item" : "0.224",
+      "count" : "5"
+    }, {
+      "item" : "0.276",
+      "count" : "5"
+    }, {
+      "item" : "0.367",
+      "count" : "5"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "613"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277221,
+  "name" : "% Hispanic",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "hispanic",
+  "position" : 13,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820661,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1.0",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.157",
+      "count" : "6"
+    }, {
+      "item" : "0.605",
+      "count" : "6"
+    }, {
+      "item" : "0.094",
+      "count" : "6"
+    }, {
+      "item" : "0.4",
+      "count" : "5"
+    }, {
+      "item" : "0.266",
+      "count" : "5"
+    }, {
+      "item" : "0.323",
+      "count" : "5"
+    }, {
+      "item" : "0.623",
+      "count" : "5"
+    }, {
+      "item" : "0.627",
+      "count" : "5"
+    }, {
+      "item" : "0.771",
+      "count" : "5"
+    }, {
+      "item" : "0.121",
+      "count" : "5"
+    }, {
+      "item" : "0.5",
+      "count" : "5"
+    }, {
+      "item" : "0.292",
+      "count" : "5"
+    }, {
+      "item" : "0.664",
+      "count" : "5"
+    }, {
+      "item" : "0.295",
+      "count" : "4"
+    }, {
+      "item" : "0.352",
+      "count" : "4"
+    }, {
+      "item" : "0.273",
+      "count" : "4"
+    }, {
+      "item" : "0.225",
+      "count" : "4"
+    }, {
+      "item" : "0.204",
+      "count" : "4"
+    }, {
+      "item" : "0.247",
+      "count" : "4"
+    }, {
+      "item" : "0.188",
+      "count" : "4"
+    } ],
+    "smallest" : "0.035",
+    "count" : "1122",
+    "cardinality" : "634"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277222,
+  "name" : "% Multiracial",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "multiracial",
+  "position" : 14,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820662,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.155",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.0",
+      "count" : "274"
+    }, {
+      "item" : "0.003",
+      "count" : "85"
+    }, {
+      "item" : "0.004",
+      "count" : "76"
+    }, {
+      "item" : "0.002",
+      "count" : "73"
+    }, {
+      "item" : "0.006",
+      "count" : "58"
+    }, {
+      "item" : "0.005",
+      "count" : "56"
+    }, {
+      "item" : "0.007",
+      "count" : "52"
+    }, {
+      "item" : "0.008",
+      "count" : "44"
+    }, {
+      "item" : "0.01",
+      "count" : "43"
+    }, {
+      "item" : "0.009",
+      "count" : "32"
+    }, {
+      "item" : "0.012",
+      "count" : "28"
+    }, {
+      "item" : "0.011",
+      "count" : "25"
+    }, {
+      "item" : "0.014",
+      "count" : "25"
+    }, {
+      "item" : "0.013",
+      "count" : "23"
+    }, {
+      "item" : "0.015",
+      "count" : "17"
+    }, {
+      "item" : "0.017",
+      "count" : "15"
+    }, {
+      "item" : "0.022",
+      "count" : "13"
+    }, {
+      "item" : "0.001",
+      "count" : "9"
+    }, {
+      "item" : "0.025",
+      "count" : "9"
+    }, {
+      "item" : "0.019",
+      "count" : "8"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "86"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277223,
+  "name" : "% Native American",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "native_american",
+  "position" : 15,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820663,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.178",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.0",
+      "count" : "144"
+    }, {
+      "item" : "0.004",
+      "count" : "82"
+    }, {
+      "item" : "0.005",
+      "count" : "70"
+    }, {
+      "item" : "0.006",
+      "count" : "69"
+    }, {
+      "item" : "0.003",
+      "count" : "69"
+    }, {
+      "item" : "0.007",
+      "count" : "61"
+    }, {
+      "item" : "0.009",
+      "count" : "53"
+    }, {
+      "item" : "0.01",
+      "count" : "53"
+    }, {
+      "item" : "0.011",
+      "count" : "52"
+    }, {
+      "item" : "0.008",
+      "count" : "47"
+    }, {
+      "item" : "0.002",
+      "count" : "40"
+    }, {
+      "item" : "0.014",
+      "count" : "39"
+    }, {
+      "item" : "0.012",
+      "count" : "37"
+    }, {
+      "item" : "0.015",
+      "count" : "37"
+    }, {
+      "item" : "0.013",
+      "count" : "25"
+    }, {
+      "item" : "0.017",
+      "count" : "21"
+    }, {
+      "item" : "0.016",
+      "count" : "20"
+    }, {
+      "item" : "0.022",
+      "count" : "16"
+    }, {
+      "item" : "0.019",
+      "count" : "14"
+    }, {
+      "item" : "0.018",
+      "count" : "14"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "69"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277224,
+  "name" : "% White",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "white",
+  "position" : 16,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820664,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.834",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.014",
+      "count" : "32"
+    }, {
+      "item" : "0.007",
+      "count" : "31"
+    }, {
+      "item" : "0.011",
+      "count" : "30"
+    }, {
+      "item" : "0.0",
+      "count" : "26"
+    }, {
+      "item" : "0.013",
+      "count" : "26"
+    }, {
+      "item" : "0.017",
+      "count" : "25"
+    }, {
+      "item" : "0.016",
+      "count" : "25"
+    }, {
+      "item" : "0.01",
+      "count" : "23"
+    }, {
+      "item" : "0.006",
+      "count" : "23"
+    }, {
+      "item" : "0.021",
+      "count" : "22"
+    }, {
+      "item" : "0.018",
+      "count" : "22"
+    }, {
+      "item" : "0.009",
+      "count" : "21"
+    }, {
+      "item" : "0.025",
+      "count" : "21"
+    }, {
+      "item" : "0.029",
+      "count" : "20"
+    }, {
+      "item" : "0.022",
+      "count" : "20"
+    }, {
+      "item" : "0.005",
+      "count" : "19"
+    }, {
+      "item" : "0.008",
+      "count" : "19"
+    }, {
+      "item" : "0.02",
+      "count" : "18"
+    }, {
+      "item" : "0.015",
+      "count" : "17"
+    }, {
+      "item" : "0.012",
+      "count" : "17"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "287"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277225,
+  "name" : "% Missing Race/Ethnicity Data",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "missing_race_ethnicity_data",
+  "position" : 17,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820665,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "0.082",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.0",
+      "count" : "625"
+    }, {
+      "item" : "0.002",
+      "count" : "72"
+    }, {
+      "item" : "0.003",
+      "count" : "62"
+    }, {
+      "item" : "0.004",
+      "count" : "43"
+    }, {
+      "item" : "0.006",
+      "count" : "33"
+    }, {
+      "item" : "0.007",
+      "count" : "30"
+    }, {
+      "item" : "0.005",
+      "count" : "29"
+    }, {
+      "item" : "0.008",
+      "count" : "26"
+    }, {
+      "item" : "0.01",
+      "count" : "22"
+    }, {
+      "item" : "0.001",
+      "count" : "20"
+    }, {
+      "item" : "0.009",
+      "count" : "20"
+    }, {
+      "item" : "0.013",
+      "count" : "13"
+    }, {
+      "item" : "0.011",
+      "count" : "12"
+    }, {
+      "item" : "0.014",
+      "count" : "10"
+    }, {
+      "item" : "0.012",
+      "count" : "8"
+    }, {
+      "item" : "0.02",
+      "count" : "7"
+    }, {
+      "item" : "0.018",
+      "count" : "7"
+    }, {
+      "item" : "0.016",
+      "count" : "7"
+    }, {
+      "item" : "0.021",
+      "count" : "6"
+    }, {
+      "item" : "0.017",
+      "count" : "6"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "52"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277226,
+  "name" : "% SWD",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "swd",
+  "position" : 18,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820666,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1.0",
+    "null" : "0",
+    "top" : [ {
+      "item" : "1.0",
+      "count" : "36"
+    }, {
+      "item" : "0.244",
+      "count" : "12"
+    }, {
+      "item" : "0.218",
+      "count" : "11"
+    }, {
+      "item" : "0.219",
+      "count" : "11"
+    }, {
+      "item" : "0.183",
+      "count" : "11"
+    }, {
+      "item" : "0.194",
+      "count" : "10"
+    }, {
+      "item" : "0.254",
+      "count" : "10"
+    }, {
+      "item" : "0.204",
+      "count" : "10"
+    }, {
+      "item" : "0.252",
+      "count" : "10"
+    }, {
+      "item" : "0.223",
+      "count" : "9"
+    }, {
+      "item" : "0.215",
+      "count" : "9"
+    }, {
+      "item" : "0.201",
+      "count" : "9"
+    }, {
+      "item" : "0.173",
+      "count" : "9"
+    }, {
+      "item" : "0.193",
+      "count" : "9"
+    }, {
+      "item" : "0.209",
+      "count" : "9"
+    }, {
+      "item" : "0.228",
+      "count" : "9"
+    }, {
+      "item" : "0.162",
+      "count" : "9"
+    }, {
+      "item" : "0.196",
+      "count" : "8"
+    }, {
+      "item" : "0.15",
+      "count" : "8"
+    }, {
+      "item" : "0.184",
+      "count" : "8"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "322"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277228,
+  "name" : "% ELL",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "ell",
+  "position" : 19,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820668,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1.0",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.064",
+      "count" : "11"
+    }, {
+      "item" : "0.027",
+      "count" : "11"
+    }, {
+      "item" : "0.017",
+      "count" : "11"
+    }, {
+      "item" : "0.0",
+      "count" : "11"
+    }, {
+      "item" : "0.014",
+      "count" : "10"
+    }, {
+      "item" : "0.085",
+      "count" : "10"
+    }, {
+      "item" : "0.049",
+      "count" : "10"
+    }, {
+      "item" : "0.059",
+      "count" : "10"
+    }, {
+      "item" : "0.006",
+      "count" : "9"
+    }, {
+      "item" : "0.071",
+      "count" : "9"
+    }, {
+      "item" : "0.026",
+      "count" : "9"
+    }, {
+      "item" : "0.044",
+      "count" : "9"
+    }, {
+      "item" : "0.117",
+      "count" : "9"
+    }, {
+      "item" : "0.033",
+      "count" : "9"
+    }, {
+      "item" : "0.096",
+      "count" : "9"
+    }, {
+      "item" : "0.125",
+      "count" : "9"
+    }, {
+      "item" : "0.07",
+      "count" : "8"
+    }, {
+      "item" : "0.03",
+      "count" : "8"
+    }, {
+      "item" : "0.05",
+      "count" : "8"
+    }, {
+      "item" : "0.063",
+      "count" : "8"
+    } ],
+    "smallest" : "0.0",
+    "count" : "1122",
+    "cardinality" : "345"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277229,
+  "name" : "% Poverty",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "poverty",
+  "position" : 20,
+  "renderTypeName" : "number",
+  "tableColumnId" : 139820669,
+  "cachedContents" : {
+    "non_null" : "1122",
+    "largest" : "1.0",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0.916",
+      "count" : "10"
+    }, {
+      "item" : "0.919",
+      "count" : "10"
+    }, {
+      "item" : "0.819",
+      "count" : "9"
+    }, {
+      "item" : "0.873",
+      "count" : "9"
+    }, {
+      "item" : "0.815",
+      "count" : "8"
+    }, {
+      "item" : "0.925",
+      "count" : "8"
+    }, {
+      "item" : "0.851",
+      "count" : "8"
+    }, {
+      "item" : "0.864",
+      "count" : "8"
+    }, {
+      "item" : "0.935",
+      "count" : "7"
+    }, {
+      "item" : "0.929",
+      "count" : "7"
+    }, {
+      "item" : "0.859",
+      "count" : "7"
+    }, {
+      "item" : "0.782",
+      "count" : "7"
+    }, {
+      "item" : "0.817",
+      "count" : "7"
+    }, {
+      "item" : "0.909",
+      "count" : "7"
+    }, {
+      "item" : "0.913",
+      "count" : "7"
+    }, {
+      "item" : "0.86",
+      "count" : "7"
+    }, {
+      "item" : "0.869",
+      "count" : "6"
+    }, {
+      "item" : "0.84",
+      "count" : "6"
+    }, {
+      "item" : "0.872",
+      "count" : "6"
+    }, {
+      "item" : "0.837",
+      "count" : "6"
+    } ],
+    "smallest" : "0.05",
+    "count" : "1122",
+    "cardinality" : "445"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277239,
+  "name" : "2018-19 ELA # Tested",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_ela_tested",
+  "position" : 21,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820679,
+  "cachedContents" : {
+    "non_null" : "729",
+    "largest" : "s",
+    "null" : "393",
+    "top" : [ {
+      "item" : "134",
+      "count" : "7"
+    }, {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "120",
+      "count" : "6"
+    }, {
+      "item" : "172",
+      "count" : "6"
+    }, {
+      "item" : "279",
+      "count" : "6"
+    }, {
+      "item" : "203",
+      "count" : "6"
+    }, {
+      "item" : "241",
+      "count" : "5"
+    }, {
+      "item" : "146",
+      "count" : "5"
+    }, {
+      "item" : "160",
+      "count" : "5"
+    }, {
+      "item" : "200",
+      "count" : "5"
+    }, {
+      "item" : "163",
+      "count" : "5"
+    }, {
+      "item" : "352",
+      "count" : "5"
+    }, {
+      "item" : "116",
+      "count" : "5"
+    }, {
+      "item" : "243",
+      "count" : "5"
+    }, {
+      "item" : "242",
+      "count" : "4"
+    }, {
+      "item" : "143",
+      "count" : "4"
+    }, {
+      "item" : "248",
+      "count" : "4"
+    }, {
+      "item" : "207",
+      "count" : "4"
+    }, {
+      "item" : "166",
+      "count" : "4"
+    }, {
+      "item" : "115",
+      "count" : "4"
+    } ],
+    "smallest" : "101",
+    "count" : "1122",
+    "cardinality" : "401"
+  },
+  "format" : { }
+}, {
+  "id" : 550277208,
+  "name" : "2018-19 ELA # Proficient (L3&4)",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_ela_proficient_l3",
+  "position" : 22,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820648,
+  "cachedContents" : {
+    "non_null" : "729",
+    "largest" : "s",
+    "null" : "393",
+    "top" : [ {
+      "item" : "42",
+      "count" : "10"
+    }, {
+      "item" : "62",
+      "count" : "8"
+    }, {
+      "item" : "44",
+      "count" : "8"
+    }, {
+      "item" : "69",
+      "count" : "8"
+    }, {
+      "item" : "34",
+      "count" : "8"
+    }, {
+      "item" : "55",
+      "count" : "8"
+    }, {
+      "item" : "84",
+      "count" : "8"
+    }, {
+      "item" : "2",
+      "count" : "8"
+    }, {
+      "item" : "20",
+      "count" : "7"
+    }, {
+      "item" : "3",
+      "count" : "7"
+    }, {
+      "item" : "38",
+      "count" : "7"
+    }, {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "159",
+      "count" : "7"
+    }, {
+      "item" : "33",
+      "count" : "7"
+    }, {
+      "item" : "75",
+      "count" : "7"
+    }, {
+      "item" : "68",
+      "count" : "6"
+    }, {
+      "item" : "54",
+      "count" : "6"
+    }, {
+      "item" : "50",
+      "count" : "6"
+    }, {
+      "item" : "41",
+      "count" : "6"
+    }, {
+      "item" : "12",
+      "count" : "6"
+    } ],
+    "smallest" : "0",
+    "count" : "1122",
+    "cardinality" : "288"
+  },
+  "format" : { }
+}, {
+  "id" : 550277241,
+  "name" : "2018-19 ELA % Proficient (L3&4)",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_ela_proficient_l3_1",
+  "position" : 23,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820681,
+  "cachedContents" : {
+    "non_null" : "729",
+    "largest" : "s",
+    "null" : "393",
+    "top" : [ {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "27.3%",
+      "count" : "5"
+    }, {
+      "item" : "30.0%",
+      "count" : "5"
+    }, {
+      "item" : "48.3%",
+      "count" : "4"
+    }, {
+      "item" : "41.5%",
+      "count" : "4"
+    }, {
+      "item" : "44.3%",
+      "count" : "4"
+    }, {
+      "item" : "36.9%",
+      "count" : "4"
+    }, {
+      "item" : "34.0%",
+      "count" : "4"
+    }, {
+      "item" : "35.4%",
+      "count" : "4"
+    }, {
+      "item" : "36.5%",
+      "count" : "4"
+    }, {
+      "item" : "39.2%",
+      "count" : "4"
+    }, {
+      "item" : "29.0%",
+      "count" : "4"
+    }, {
+      "item" : "31.0%",
+      "count" : "4"
+    }, {
+      "item" : "29.7%",
+      "count" : "4"
+    }, {
+      "item" : "0.0%",
+      "count" : "4"
+    }, {
+      "item" : "31.4%",
+      "count" : "4"
+    }, {
+      "item" : "32.5%",
+      "count" : "4"
+    }, {
+      "item" : "25.3%",
+      "count" : "4"
+    }, {
+      "item" : "35.3%",
+      "count" : "4"
+    }, {
+      "item" : "38.4%",
+      "count" : "4"
+    } ],
+    "smallest" : "0.0%",
+    "count" : "1122",
+    "cardinality" : "463"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277207,
+  "name" : "2018-19 Math # Tested",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_math_tested",
+  "position" : 24,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820647,
+  "cachedContents" : {
+    "non_null" : "727",
+    "largest" : "s",
+    "null" : "395",
+    "top" : [ {
+      "item" : "128",
+      "count" : "7"
+    }, {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "161",
+      "count" : "7"
+    }, {
+      "item" : "170",
+      "count" : "5"
+    }, {
+      "item" : "133",
+      "count" : "5"
+    }, {
+      "item" : "173",
+      "count" : "5"
+    }, {
+      "item" : "200",
+      "count" : "5"
+    }, {
+      "item" : "274",
+      "count" : "5"
+    }, {
+      "item" : "183",
+      "count" : "5"
+    }, {
+      "item" : "172",
+      "count" : "5"
+    }, {
+      "item" : "134",
+      "count" : "5"
+    }, {
+      "item" : "158",
+      "count" : "5"
+    }, {
+      "item" : "137",
+      "count" : "4"
+    }, {
+      "item" : "146",
+      "count" : "4"
+    }, {
+      "item" : "243",
+      "count" : "4"
+    }, {
+      "item" : "113",
+      "count" : "4"
+    }, {
+      "item" : "139",
+      "count" : "4"
+    }, {
+      "item" : "254",
+      "count" : "4"
+    }, {
+      "item" : "240",
+      "count" : "4"
+    }, {
+      "item" : "82",
+      "count" : "4"
+    } ],
+    "smallest" : "10",
+    "count" : "1122",
+    "cardinality" : "395"
+  },
+  "format" : { }
+}, {
+  "id" : 550277237,
+  "name" : "2018-19 Math # Proficient (L3&4)",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_math_proficient",
+  "position" : 25,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820677,
+  "cachedContents" : {
+    "non_null" : "727",
+    "largest" : "s",
+    "null" : "395",
+    "top" : [ {
+      "item" : "25",
+      "count" : "11"
+    }, {
+      "item" : "45",
+      "count" : "10"
+    }, {
+      "item" : "51",
+      "count" : "9"
+    }, {
+      "item" : "24",
+      "count" : "9"
+    }, {
+      "item" : "22",
+      "count" : "9"
+    }, {
+      "item" : "48",
+      "count" : "9"
+    }, {
+      "item" : "3",
+      "count" : "8"
+    }, {
+      "item" : "26",
+      "count" : "8"
+    }, {
+      "item" : "70",
+      "count" : "8"
+    }, {
+      "item" : "66",
+      "count" : "8"
+    }, {
+      "item" : "57",
+      "count" : "7"
+    }, {
+      "item" : "39",
+      "count" : "7"
+    }, {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "41",
+      "count" : "7"
+    }, {
+      "item" : "8",
+      "count" : "7"
+    }, {
+      "item" : "31",
+      "count" : "7"
+    }, {
+      "item" : "46",
+      "count" : "7"
+    }, {
+      "item" : "9",
+      "count" : "7"
+    }, {
+      "item" : "5",
+      "count" : "6"
+    }, {
+      "item" : "42",
+      "count" : "6"
+    } ],
+    "smallest" : "0",
+    "count" : "1122",
+    "cardinality" : "286"
+  },
+  "format" : { }
+}, {
+  "id" : 550277242,
+  "name" : "2018-19 Math % Proficient (L3&4)",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2018_19_math_proficient_1",
+  "position" : 26,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820682,
+  "cachedContents" : {
+    "non_null" : "727",
+    "largest" : "s",
+    "null" : "395",
+    "top" : [ {
+      "item" : "s",
+      "count" : "7"
+    }, {
+      "item" : "27.3%",
+      "count" : "6"
+    }, {
+      "item" : "21.1%",
+      "count" : "5"
+    }, {
+      "item" : "21.4%",
+      "count" : "5"
+    }, {
+      "item" : "28.7%",
+      "count" : "5"
+    }, {
+      "item" : "33.3%",
+      "count" : "5"
+    }, {
+      "item" : "16.9%",
+      "count" : "4"
+    }, {
+      "item" : "32.5%",
+      "count" : "4"
+    }, {
+      "item" : "20.8%",
+      "count" : "4"
+    }, {
+      "item" : "32.9%",
+      "count" : "4"
+    }, {
+      "item" : "28.5%",
+      "count" : "4"
+    }, {
+      "item" : "27.6%",
+      "count" : "4"
+    }, {
+      "item" : "26.3%",
+      "count" : "4"
+    }, {
+      "item" : "42.7%",
+      "count" : "4"
+    }, {
+      "item" : "39.7%",
+      "count" : "4"
+    }, {
+      "item" : "99.4%",
+      "count" : "4"
+    }, {
+      "item" : "100.0%",
+      "count" : "4"
+    }, {
+      "item" : "24.4%",
+      "count" : "4"
+    }, {
+      "item" : "24.3%",
+      "count" : "4"
+    }, {
+      "item" : "21.7%",
+      "count" : "3"
+    } ],
+    "smallest" : "0.0%",
+    "count" : "1122",
+    "cardinality" : "470"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277232,
+  "name" : "2019-20 Total 4-year August Grad Cohort",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2019_20_total_4_year_august",
+  "position" : 27,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820672,
+  "cachedContents" : {
+    "non_null" : "430",
+    "largest" : "s",
+    "null" : "692",
+    "top" : [ {
+      "item" : "s",
+      "count" : "12"
+    }, {
+      "item" : "89",
+      "count" : "11"
+    }, {
+      "item" : "67",
+      "count" : "10"
+    }, {
+      "item" : "92",
+      "count" : "8"
+    }, {
+      "item" : "104",
+      "count" : "8"
+    }, {
+      "item" : "97",
+      "count" : "8"
+    }, {
+      "item" : "83",
+      "count" : "7"
+    }, {
+      "item" : "110",
+      "count" : "7"
+    }, {
+      "item" : "84",
+      "count" : "7"
+    }, {
+      "item" : "100",
+      "count" : "7"
+    }, {
+      "item" : "96",
+      "count" : "6"
+    }, {
+      "item" : "106",
+      "count" : "6"
+    }, {
+      "item" : "69",
+      "count" : "6"
+    }, {
+      "item" : "73",
+      "count" : "6"
+    }, {
+      "item" : "85",
+      "count" : "6"
+    }, {
+      "item" : "53",
+      "count" : "6"
+    }, {
+      "item" : "86",
+      "count" : "6"
+    }, {
+      "item" : "62",
+      "count" : "6"
+    }, {
+      "item" : "87",
+      "count" : "6"
+    }, {
+      "item" : "113",
+      "count" : "5"
+    } ],
+    "smallest" : "100",
+    "count" : "1122",
+    "cardinality" : "154"
+  },
+  "format" : { }
+}, {
+  "id" : 550277231,
+  "name" : "2019-20 % 4-year August Graduates",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2019_20_4_year_august",
+  "position" : 28,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820671,
+  "cachedContents" : {
+    "non_null" : "430",
+    "largest" : "s",
+    "null" : "692",
+    "top" : [ {
+      "item" : "s",
+      "count" : "12"
+    }, {
+      "item" : "100.0%",
+      "count" : "9"
+    }, {
+      "item" : "90.4%",
+      "count" : "5"
+    }, {
+      "item" : "87.6%",
+      "count" : "5"
+    }, {
+      "item" : "89.1%",
+      "count" : "5"
+    }, {
+      "item" : "84.8%",
+      "count" : "4"
+    }, {
+      "item" : "74.6%",
+      "count" : "4"
+    }, {
+      "item" : "92.5%",
+      "count" : "4"
+    }, {
+      "item" : "96.9%",
+      "count" : "4"
+    }, {
+      "item" : "85.2%",
+      "count" : "4"
+    }, {
+      "item" : "97.4%",
+      "count" : "4"
+    }, {
+      "item" : "95.5%",
+      "count" : "4"
+    }, {
+      "item" : "85.7%",
+      "count" : "4"
+    }, {
+      "item" : "96.6%",
+      "count" : "4"
+    }, {
+      "item" : "98.5%",
+      "count" : "4"
+    }, {
+      "item" : "84.1%",
+      "count" : "4"
+    }, {
+      "item" : "79.8%",
+      "count" : "4"
+    }, {
+      "item" : "90.1%",
+      "count" : "3"
+    }, {
+      "item" : "87.7%",
+      "count" : "3"
+    }, {
+      "item" : "91.8%",
+      "count" : "3"
+    } ],
+    "smallest" : "0.0%",
+    "count" : "1122",
+    "cardinality" : "260"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+}, {
+  "id" : 550277234,
+  "name" : "2019-20 Total 6-year Grad Cohort",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2019_20_total_6_year_grad",
+  "position" : 29,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820674,
+  "cachedContents" : {
+    "non_null" : "422",
+    "largest" : "s",
+    "null" : "700",
+    "top" : [ {
+      "item" : "113",
+      "count" : "10"
+    }, {
+      "item" : "111",
+      "count" : "10"
+    }, {
+      "item" : "84",
+      "count" : "10"
+    }, {
+      "item" : "83",
+      "count" : "9"
+    }, {
+      "item" : "91",
+      "count" : "9"
+    }, {
+      "item" : "108",
+      "count" : "9"
+    }, {
+      "item" : "94",
+      "count" : "8"
+    }, {
+      "item" : "90",
+      "count" : "8"
+    }, {
+      "item" : "1",
+      "count" : "8"
+    }, {
+      "item" : "95",
+      "count" : "8"
+    }, {
+      "item" : "68",
+      "count" : "7"
+    }, {
+      "item" : "88",
+      "count" : "7"
+    }, {
+      "item" : "77",
+      "count" : "6"
+    }, {
+      "item" : "100",
+      "count" : "6"
+    }, {
+      "item" : "117",
+      "count" : "6"
+    }, {
+      "item" : "102",
+      "count" : "6"
+    }, {
+      "item" : "74",
+      "count" : "6"
+    }, {
+      "item" : "115",
+      "count" : "6"
+    }, {
+      "item" : "62",
+      "count" : "6"
+    }, {
+      "item" : "97",
+      "count" : "6"
+    } ],
+    "smallest" : "1",
+    "count" : "1122",
+    "cardinality" : "164"
+  },
+  "format" : { }
+}, {
+  "id" : 550277236,
+  "name" : "2019-20 % 6-year Graduates",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "_2019_20_6_year_graduates",
+  "position" : 30,
+  "renderTypeName" : "text",
+  "tableColumnId" : 139820676,
+  "cachedContents" : {
+    "non_null" : "422",
+    "largest" : "s",
+    "null" : "700",
+    "top" : [ {
+      "item" : "100.0%",
+      "count" : "20"
+    }, {
+      "item" : "0.0%",
+      "count" : "8"
+    }, {
+      "item" : "90.0%",
+      "count" : "6"
+    }, {
+      "item" : "93.0%",
+      "count" : "5"
+    }, {
+      "item" : "98.2%",
+      "count" : "5"
+    }, {
+      "item" : "86.7%",
+      "count" : "5"
+    }, {
+      "item" : "89.5%",
+      "count" : "5"
+    }, {
+      "item" : "81.4%",
+      "count" : "4"
+    }, {
+      "item" : "90.5%",
+      "count" : "4"
+    }, {
+      "item" : "85.2%",
+      "count" : "4"
+    }, {
+      "item" : "93.4%",
+      "count" : "4"
+    }, {
+      "item" : "98.6%",
+      "count" : "4"
+    }, {
+      "item" : "98.9%",
+      "count" : "4"
+    }, {
+      "item" : "86.3%",
+      "count" : "4"
+    }, {
+      "item" : "s",
+      "count" : "4"
+    }, {
+      "item" : "96.3%",
+      "count" : "3"
+    }, {
+      "item" : "96.6%",
+      "count" : "3"
+    }, {
+      "item" : "96.8%",
+      "count" : "3"
+    }, {
+      "item" : "94.1%",
+      "count" : "3"
+    }, {
+      "item" : "83.3%",
+      "count" : "3"
+    } ],
+    "smallest" : "0.0%",
+    "count" : "1122",
+    "cardinality" : "242"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "1"
+  }
+} ]

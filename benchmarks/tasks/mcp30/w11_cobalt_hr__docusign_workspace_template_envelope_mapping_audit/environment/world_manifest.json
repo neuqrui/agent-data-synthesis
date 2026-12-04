@@ -1,0 +1,29 @@
+{
+  "world_id": "w11_cobalt_hr",
+  "company_name": "Cobalt Talent & Workforce Solutions",
+  "industry": "Enterprise HR & Recruiting",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "bamboohr",
+          "recruitee",
+          "docusign",
+          "google_calendar",
+          "gmail"
+        ],
+        "distractor_app": "quickbooks",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

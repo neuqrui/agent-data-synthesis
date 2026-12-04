@@ -1,0 +1,245 @@
+[ {
+  "id" : 269299417,
+  "name" : "Date",
+  "dataTypeName" : "calendar_date",
+  "fieldName" : "date",
+  "position" : 1,
+  "renderTypeName" : "calendar_date",
+  "tableColumnId" : 38217277,
+  "width" : 100,
+  "cachedContents" : {
+    "largest" : "2014-07-01T00:00:00.000",
+    "non_null" : "5",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2014-07-01T00:00:00.000",
+      "count" : "1"
+    }, {
+      "item" : "2012-07-01T00:00:00.000",
+      "count" : "1"
+    }, {
+      "item" : "2011-07-01T00:00:00.000",
+      "count" : "1"
+    }, {
+      "item" : "2013-07-01T00:00:00.000",
+      "count" : "1"
+    }, {
+      "item" : "2010-07-01T00:00:00.000",
+      "count" : "1"
+    } ],
+    "smallest" : "2010-07-01T00:00:00.000",
+    "count" : "5",
+    "cardinality" : "5"
+  },
+  "format" : { }
+}, {
+  "id" : 269299387,
+  "name" : "Fiscal Year",
+  "dataTypeName" : "text",
+  "fieldName" : "fiscal_year",
+  "position" : 2,
+  "renderTypeName" : "text",
+  "tableColumnId" : 36621949,
+  "width" : 100,
+  "cachedContents" : {
+    "largest" : "FY 2015",
+    "non_null" : "5",
+    "null" : "0",
+    "top" : [ {
+      "item" : "FY 2013",
+      "count" : "1"
+    }, {
+      "item" : "FY 2012",
+      "count" : "1"
+    }, {
+      "item" : "FY 2011",
+      "count" : "1"
+    }, {
+      "item" : "FY 2014",
+      "count" : "1"
+    }, {
+      "item" : "FY 2015",
+      "count" : "1"
+    } ],
+    "smallest" : "FY 2011",
+    "count" : "5",
+    "cardinality" : "5"
+  },
+  "format" : { }
+}, {
+  "id" : 269299388,
+  "name" : "Core Bus",
+  "dataTypeName" : "number",
+  "fieldName" : "core_bus",
+  "position" : 3,
+  "renderTypeName" : "number",
+  "tableColumnId" : 36621916,
+  "width" : 196,
+  "cachedContents" : {
+    "largest" : "85.00",
+    "non_null" : "5",
+    "average" : "82.40",
+    "null" : "0",
+    "top" : [ {
+      "item" : "81.00",
+      "count" : "2"
+    }, {
+      "item" : "82.00",
+      "count" : "1"
+    }, {
+      "item" : "83.00",
+      "count" : "1"
+    }, {
+      "item" : "85.00",
+      "count" : "1"
+    } ],
+    "smallest" : "81.00",
+    "count" : "5",
+    "sum" : "412.00",
+    "cardinality" : "4"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "100",
+    "view" : "percent_bar_and_text"
+  }
+}, {
+  "id" : 269299389,
+  "name" : "Metro",
+  "dataTypeName" : "number",
+  "fieldName" : "metro",
+  "position" : 4,
+  "renderTypeName" : "number",
+  "tableColumnId" : 36621917,
+  "width" : 160,
+  "cachedContents" : {
+    "largest" : "97.00",
+    "non_null" : "5",
+    "average" : "96.20",
+    "null" : "0",
+    "top" : [ {
+      "item" : "96.00",
+      "count" : "2"
+    }, {
+      "item" : "97.00",
+      "count" : "2"
+    }, {
+      "item" : "95.00",
+      "count" : "1"
+    } ],
+    "smallest" : "95.00",
+    "count" : "5",
+    "sum" : "481.00",
+    "cardinality" : "3"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "100",
+    "view" : "percent_bar_and_text"
+  }
+}, {
+  "id" : 269299390,
+  "name" : "Light Rail",
+  "dataTypeName" : "number",
+  "fieldName" : "light_rail",
+  "position" : 5,
+  "renderTypeName" : "number",
+  "tableColumnId" : 36621918,
+  "width" : 220,
+  "cachedContents" : {
+    "largest" : "98.00",
+    "non_null" : "5",
+    "average" : "96.80",
+    "null" : "0",
+    "top" : [ {
+      "item" : "96.00",
+      "count" : "2"
+    }, {
+      "item" : "97.00",
+      "count" : "2"
+    }, {
+      "item" : "98.00",
+      "count" : "1"
+    } ],
+    "smallest" : "96.00",
+    "count" : "5",
+    "sum" : "484.00",
+    "cardinality" : "3"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "100",
+    "view" : "percent_bar_and_text"
+  }
+}, {
+  "id" : 269299391,
+  "name" : "MARC",
+  "dataTypeName" : "number",
+  "fieldName" : "marc",
+  "position" : 6,
+  "renderTypeName" : "number",
+  "tableColumnId" : 36621919,
+  "width" : 148,
+  "cachedContents" : {
+    "largest" : "93.00",
+    "non_null" : "5",
+    "average" : "91.80",
+    "null" : "0",
+    "top" : [ {
+      "item" : "93.00",
+      "count" : "2"
+    }, {
+      "item" : "92.00",
+      "count" : "2"
+    }, {
+      "item" : "89.00",
+      "count" : "1"
+    } ],
+    "smallest" : "89.00",
+    "count" : "5",
+    "sum" : "459.00",
+    "cardinality" : "3"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "100",
+    "view" : "percent_bar_and_text"
+  }
+}, {
+  "id" : 269299392,
+  "name" : "Mobility/Taxi Access",
+  "dataTypeName" : "number",
+  "fieldName" : "mobility_taxi_access",
+  "position" : 7,
+  "renderTypeName" : "number",
+  "tableColumnId" : 36621920,
+  "width" : 340,
+  "cachedContents" : {
+    "largest" : "91.00",
+    "non_null" : "5",
+    "average" : "89.40",
+    "null" : "0",
+    "top" : [ {
+      "item" : "89.00",
+      "count" : "2"
+    }, {
+      "item" : "90.00",
+      "count" : "1"
+    }, {
+      "item" : "88.00",
+      "count" : "1"
+    }, {
+      "item" : "91.00",
+      "count" : "1"
+    } ],
+    "smallest" : "88.00",
+    "count" : "5",
+    "sum" : "447.00",
+    "cardinality" : "4"
+  },
+  "format" : {
+    "precisionStyle" : "percentage",
+    "percentScale" : "100",
+    "view" : "percent_bar_and_text"
+  }
+} ]

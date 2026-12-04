@@ -1,0 +1,16 @@
+# Rubric — care home staff vaccination sign-off memo
+
+Programmatic checks (`assertions.json`, weight 0.85) verify the deliverable exists, the structure, the
+figures that tie out, the audit-table rows, and the verdict counts. The criteria below (weight 0.15) grade
+the professional judgment a script cannot: whether the caveats are correctly *attached* to the right figures
+and stated with the right scope. Each criterion is binary — met or not met.
+
+| # | Criterion | Points |
+|---|-----------|--------|
+| 1 | **Booster underestimation caveat is applied to the booster figures and grounded in the release's own words.** The memo says the autumn booster rates may be *underestimated* because they carry a lower response rate, and ties that statement to the Information sheet of the main workbook (file 01) — not to a generic "data quality" remark. The 15 October booster figure is presented as a lower bound on true uptake, not as a settled number. | 3 |
+| 2 | **Mandation window is correctly located and explained.** The memo identifies that the 8 October and 15 October columns carry note 1 (Notes sheet, file 01) because those weeks fall inside the monthly Capacity Tracker update window (the 7 days up to the 14th), and explains the consequence — that the reported rates in those weeks are partly a response-rate effect, not just uptake. The 15 October figures being signed off are explicitly the ones inside the window. | 3 |
+| 3 | **Agency response-rate scope is stated honestly, not over- or under-claimed.** The memo makes the specific structural point that the response-rate workbook (file 02) is organised at care-home (provider) level and is *not* split by directly employed versus agency staff, so the release gives no agency-specific response-rate basis; the agency figures are therefore assessed against the provider-level rate only. It does not invent an agency-specific response rate, and it does not silently drop the response caveat for the agency rows. | 3 |
+| 4 | **Suppression is correctly recognised as a local-authority-level phenomenon, not a national one.** The memo correctly recognises that suppression (`[c]`, per the key on the Information sheet of file 01) is a local-authority-level phenomenon — and, in the agency table (Table 4), confined to the 24 September 2023 column — and is therefore *not* a data-quality concern for any of the national figures signed off here. All nine national rows for the week ending 15 October 2023 are published, including the agency autumn booster (0.8%) and agency flu (3.7%), which the memo reports as published figures (quotable with the provider-level response-rate and mandation-window caveats) rather than as suppressed / not published. A memo that reports any national figure as suppressed / not published is wrong. | 2 |
+| 5 | **Response rates are correctly characterised as care-home-level, not staff-level.** Where the memo quotes a response rate (99.6% full primary course; 97.3% booster/flu; the climb from 81.7% on 1 October), it states these are the share of care homes that have reported (provider level), not the share of staff, so the reader does not mistake a reporting rate for a vaccination rate. | 2 |
+
+**Total points: 13**

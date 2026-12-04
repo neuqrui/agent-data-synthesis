@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.7, "rubric": 0.3 },
+  "assertions": [
+    {
+      "id": "file_exists",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "Deliverable organic_2020_retrospective.docx exists and is a valid docx",
+      "path": "organic_2020_retrospective.docx",
+      "min_bytes": 2000,
+      "valid_format": true
+    },
+    {
+      "id": "land_figures",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Core land-area figures present: 2020 total, 2008 peak, decline, fully-organic-only, in-conversion, 2008 fully-organic baseline",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": ["489.0", "743.5", "34%", "2008", "457.6", "31.3", "619.3"]
+    },
+    {
+      "id": "operator_figures",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Operator count and producer/producer-processor/processor split present, plus the non-comparability caveat",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": ["5,754", "3,407", "197", "2,150", "not directly comparable"]
+    },
+    {
+      "id": "regional_figures",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Regional drill-down present: England total and the largest region (South West)",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": ["South West", "146.7", "301.8"]
+    },
+    {
+      "id": "livestock_figures",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Fully-organic-only livestock figures present: cattle, sheep, pigs",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": ["303.9", "731.2", "27.2"]
+    },
+    {
+      "id": "sources_listed",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "A Sources section listing both the release PDF and the dataset ODS full URLs",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": [
+        "Sources",
+        "https://assets.publishing.service.gov.uk/media/60d3486de90e07439ba751d5/Organic_Farming_2020_stats_notice-24jun21.pdf",
+        "https://assets.publishing.service.gov.uk/media/60d3487ae90e07438a92df6c/2020_Organic_farming_dataset-24jun21.ods"
+      ]
+    },
+    {
+      "id": "metric_peak_2008",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "743.5 thousand hectares tied to the 2008 peak",
+      "file": "organic_2020_retrospective.docx",
+      "value": "743.5",
+      "unit": "thousand",
+      "near_keywords": ["peak"],
+      "window": 220
+    },
+    {
+      "id": "metric_total_2020",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "489.0 thousand hectares tied to 2020",
+      "file": "organic_2020_retrospective.docx",
+      "value": "489.0",
+      "unit": "thousand",
+      "near_keywords": ["2020"],
+      "window": 120
+    },
+    {
+      "id": "metric_operators",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "5,754 operators figure tied to operator context",
+      "file": "organic_2020_retrospective.docx",
+      "value": "5754",
+      "near_keywords": ["operator"],
+      "window": 140
+    },
+    {
+      "id": "metric_decline",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "34% decline tied to the peak",
+      "file": "organic_2020_retrospective.docx",
+      "value": "34%",
+      "near_keywords": ["peak"],
+      "window": 220
+    },
+    {
+      "id": "metric_fully_organic",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "457.6 thousand hectares tied to the fully-organic-only scope",
+      "file": "organic_2020_retrospective.docx",
+      "value": "457.6",
+      "unit": "thousand",
+      "near_keywords": ["fully organic"],
+      "window": 220
+    },
+    {
+      "id": "sections_in_order",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "description": "Article flows headline/peak -> scope -> operators -> regional -> Sources",
+      "file": "organic_2020_retrospective.docx",
+      "sections": ["2008 peak", "fully organic", "operators", "South West", "Sources"]
+    },
+    {
+      "id": "no_placeholder",
+      "type": "doc_not_contains",
+      "weight": 1,
+      "description": "No placeholder/unfinished text in the deliverable",
+      "file": "organic_2020_retrospective.docx",
+      "patterns": ["TODO", "Lorem", "placeholder", "TBD", "[insert", "XXX"]
+    }
+  ]
+}

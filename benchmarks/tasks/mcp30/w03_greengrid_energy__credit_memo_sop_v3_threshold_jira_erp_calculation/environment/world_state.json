@@ -1,0 +1,1027 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:34:39.473792Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "confluence",
+      "google_sheets",
+      "jira",
+      "slack",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "confluence_963fc217be7842858a3b0c8c9b820794",
+          "action_key": "create_page",
+          "params": {
+            "title": "Renewable Generation Policy 2026",
+            "space": "GG-Policies",
+            "body": "Active policy v3.2 see wiki_kb"
+          },
+          "created_at": "2026-07-01T09:00:00Z"
+        }
+      ],
+      "update_page": [
+        {
+          "id": "confluence_262fafcebfaf4697b569e0f92a6a5db9",
+          "action_key": "update_page",
+          "params": {
+            "page_id": "pg-001",
+            "body": "Updated load factor thresholds per DUKES Table 6.3"
+          },
+          "created_at": "2026-07-15T14:00:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "id": "1",
+        "key": "GGW-101",
+        "project_id": "GGW",
+        "summary": "Offshore wind 2025 record 52.0 TWh +6.6pct YoY",
+        "status": "Done",
+        "priority": "High",
+        "assignee": "will.spry@greengrid.com",
+        "created": "2026-07-30T09:00:00Z"
+      },
+      {
+        "id": "2",
+        "key": "GGW-102",
+        "project_id": "GGW",
+        "summary": "Review load factor basis avg capacity vs unchanged sites Table 6.3",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": "sarah.chen@greengrid.com",
+        "created": "2026-07-28T14:30:00Z"
+      },
+      {
+        "id": "3",
+        "key": "GGS-201",
+        "project_id": "GGS",
+        "summary": "Solar PV 1.2 GW new installations Q3 2026",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "mike.torres@greengrid.com",
+        "created": "2026-07-29T08:15:00Z"
+      },
+      {
+        "id": "4",
+        "key": "GGH-301",
+        "project_id": "GGH",
+        "summary": "Hydro 2026 forecast 18.5 TWh excl pumped storage",
+        "status": "In Progress",
+        "priority": "Medium",
+        "assignee": "will.spry@greengrid.com",
+        "created": "2026-07-27T11:00:00Z"
+      },
+      {
+        "id": "5",
+        "key": "GGW-103",
+        "project_id": "GGW",
+        "summary": "Distractor Legacy coal decommissioning tracking",
+        "status": "Done",
+        "priority": "Low",
+        "assignee": "ops@greengrid.com",
+        "created": "2026-06-15T10:00:00Z"
+      },
+      {
+        "id": "6",
+        "key": "RCP-101",
+        "project_id": "RCP",
+        "summary": "Credit memo INV-2026-009 NorthSea Offshore C load factor breach",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "sarah.chen@greengrid.com",
+        "created": "2026-07-29T10:00:00Z"
+      },
+      {
+        "id": "7",
+        "key": "RCP-102",
+        "project_id": "RCP",
+        "summary": "Credit memo INV-2026-010 NorthSea Offshore D load factor breach",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "sarah.chen@greengrid.com",
+        "created": "2026-07-29T11:00:00Z"
+      }
+    ],
+    "projects": [
+      {
+        "id": "GGW",
+        "key": "GGW",
+        "name": "GreenGrid Wind",
+        "description": "Onshore/offshore/floating wind portfolio"
+      },
+      {
+        "id": "GGS",
+        "key": "GGS",
+        "name": "GreenGrid Solar",
+        "description": "Solar PV deployment and O&M"
+      },
+      {
+        "id": "GGH",
+        "key": "GGH",
+        "name": "GreenGrid Hydro",
+        "description": "Hydro excl pumped storage per DUKES Note 2"
+      },
+      {
+        "id": "RCP",
+        "key": "RCP",
+        "name": "RE Credit Processing",
+        "description": "Credit memo processing for load factor breaches per SOP v3.2"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm1",
+        "thread_id": "t1",
+        "from_": "renewablesstatistics@energysecurity.gov.uk",
+        "from_name": "DUKES Publication",
+        "to": [
+          "will.spry@greengrid.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "DUKES 2026 Ch6 153.0 TWh record 3.3 GW new capacity",
+        "body_plain": "Renewable generation 2025: 153.0 TWh +5.9pct. Offshore wind 52.0 TWh +6.6pct. 52.1pct share of electricity.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l1"
+        ],
+        "attachment_ids": [
+          "att1",
+          "att2"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1753785600,
+        "internal_date": 1753785600,
+        "size_estimate": 1000
+      },
+      {
+        "id": "gm2",
+        "thread_id": "t2",
+        "from_": "emma.walsh@greengrid.com",
+        "from_name": "Emma Walsh",
+        "to": [
+          "sarah.chen@greengrid.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "RE Credit NorthSea Wind INV-2026-003",
+        "body_plain": "Approved 45200 GBP credit. Load factor 34.2pct below 35pct contractual minimum. Update ERP audit log.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1753875600,
+        "internal_date": 1753875600,
+        "size_estimate": 1000
+      },
+      {
+        "id": "gm3",
+        "thread_id": "t3",
+        "from_": "mike.torres@greengrid.com",
+        "from_name": "Mike Torres",
+        "to": [
+          "will.spry@greengrid.com",
+          "sarah.chen@greengrid.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Solar PV capacity plan Q3-Q4 2026",
+        "body_plain": "Planning 1.2 GW new solar PV. Current load factor 12.4pct vs 15pct target. Need Table 6.3 data.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l3"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1753872000,
+        "internal_date": 1753872000,
+        "size_estimate": 1000
+      },
+      {
+        "id": "gm4",
+        "thread_id": "t4",
+        "from_": "billing@oldgrid.co.uk",
+        "from_name": "OldGrid Billing",
+        "to": [
+          "emma.walsh@greengrid.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Invoice INV-2026-009 Coal Transition",
+        "body_plain": "Distractor: Legacy coal provider not relevant to GreenGrid renewables.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "l2"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1753699200,
+        "internal_date": 1753699200,
+        "size_estimate": 1000
+      }
+    ],
+    "labels": [
+      {
+        "id": "l1",
+        "name": "DUKES Reports",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "l2",
+        "name": "Invoicing",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "l3",
+        "name": "Capacity Planning",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "att1",
+        "message_id": "gm1",
+        "filename": "DUKES_2026_Chapter_6.pdf",
+        "mime_type": "application/pdf",
+        "size": 966552,
+        "data": null
+      },
+      {
+        "id": "att2",
+        "message_id": "gm1",
+        "filename": "DUKES_6.2.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 61265,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "t1",
+        "message_ids": [
+          "gm1"
+        ]
+      },
+      {
+        "id": "t2",
+        "message_ids": [
+          "gm2"
+        ]
+      },
+      {
+        "id": "t3",
+        "message_ids": [
+          "gm3"
+        ]
+      },
+      {
+        "id": "t4",
+        "message_ids": [
+          "gm4"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "ss-001",
+        "title": "DUKES Table 6.2 Capacity and Generation 1990-2025",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Year",
+          "Wind Onshore MW",
+          "Wind Offshore MW",
+          "Solar PV MW",
+          "Hydro MW",
+          "Bioenergy MW",
+          "Total Gen TWh"
+        ]
+      },
+      {
+        "id": "ss-002",
+        "title": "DUKES Table 6.3 Load Factors 1996-2025",
+        "drive": null,
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Year",
+          "Wind Onshore pct",
+          "Wind Offshore pct",
+          "Solar PV pct",
+          "Hydro pct"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "ws-001",
+        "spreadsheet_id": "ss-001",
+        "title": "Capacity_MW",
+        "headers": [
+          "Year",
+          "Wind Onshore",
+          "Wind Offshore",
+          "Solar PV",
+          "Hydro",
+          "Bioenergy",
+          "Total Gen TWh"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "ws-002",
+        "spreadsheet_id": "ss-001",
+        "title": "Generation_TWh",
+        "headers": [
+          "Year",
+          "Wind Onshore",
+          "Wind Offshore",
+          "Solar PV",
+          "Hydro",
+          "Bioenergy",
+          "Waste"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      },
+      {
+        "id": "ws-003",
+        "spreadsheet_id": "ss-002",
+        "title": "Load_Factors",
+        "headers": [
+          "Year",
+          "Wind Onshore",
+          "Wind Offshore",
+          "Solar PV",
+          "Hydro"
+        ],
+        "overwrite": false,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "r1",
+        "spreadsheet_id": "ss-001",
+        "worksheet_id": "ws-001",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r2",
+        "spreadsheet_id": "ss-001",
+        "worksheet_id": "ws-001",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r3",
+        "spreadsheet_id": "ss-001",
+        "worksheet_id": "ws-001",
+        "row_id": 3,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r4",
+        "spreadsheet_id": "ss-001",
+        "worksheet_id": "ws-002",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r5",
+        "spreadsheet_id": "ss-001",
+        "worksheet_id": "ws-002",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r6",
+        "spreadsheet_id": "ss-002",
+        "worksheet_id": "ws-003",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r7",
+        "spreadsheet_id": "ss-002",
+        "worksheet_id": "ws-003",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "r8",
+        "spreadsheet_id": "ss-002",
+        "worksheet_id": "ws-003",
+        "row_id": 3,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "c1",
+        "name": "renewables-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Daily ops wind solar hydro",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u1",
+          "u2",
+          "u3",
+          "u5"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c2",
+        "name": "dukes-data",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "DUKES Table 6.2 6.3 6.4 pipeline",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u1",
+          "u2",
+          "u4"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "c3",
+        "name": "finance-billing",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Invoicing and credit adjustments",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "u4",
+          "u2"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "m1",
+        "ts": "1753785600.000100",
+        "channel_id": "c1",
+        "user_id": "u1",
+        "text": "2025 renewable generation 153.0 TWh 52.1pct of total. Offshore wind 52.0 TWh +6.6pct YoY despite reduced wind speed.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m2",
+        "ts": "1753789200.000200",
+        "channel_id": "c1",
+        "user_id": "u3",
+        "text": "Solar PV load factor 12.4pct for 2025 at the 12pct SOP floor. Reviewing panel tilt angles.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m3",
+        "ts": "1753872000.000300",
+        "channel_id": "c2",
+        "user_id": "u2",
+        "text": "DUKES Table 6.4 is fuel-input ktoe includes conversion losses. Do NOT confuse with Table 6.2 output TWh.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m4",
+        "ts": "1753875600.000400",
+        "channel_id": "c3",
+        "user_id": "u4",
+        "text": "Credit 45200 GBP for NorthSea Wind INV-2026-003 approved. Load factor 34.2pct below 35pct minimum. ERP updated.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "m5",
+        "ts": "1753962000.000500",
+        "channel_id": "c1",
+        "user_id": "u5",
+        "text": "ALERT: Hydro load factor 39.8pct below 40pct threshold. Escalating to on-call.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "GridBot",
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "u1",
+        "username": null,
+        "name": "Will Spry",
+        "email": "will.spry@greengrid.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Head of Renewables Analytics",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u2",
+        "username": null,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@greengrid.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Data Engineer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u3",
+        "username": null,
+        "name": "Mike Torres",
+        "email": "mike.torres@greengrid.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Solar Operations Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u4",
+        "username": null,
+        "name": "Emma Walsh",
+        "email": "emma.walsh@greengrid.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Finance Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "u5",
+        "username": null,
+        "name": "GridBot",
+        "email": "bot@greengrid.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Automation Bot",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

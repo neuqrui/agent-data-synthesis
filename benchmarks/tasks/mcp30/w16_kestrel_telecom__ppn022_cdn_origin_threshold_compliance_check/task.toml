@@ -1,0 +1,5 @@
+name = "w16_kestrel_telecom__ppn022_cdn_origin_threshold_compliance_check"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w16_kestrel_telecom"
+docker_image = "office-mcp-synth:1"

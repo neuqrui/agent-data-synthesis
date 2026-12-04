@@ -1,0 +1,5 @@
+name = "w01_cloudsec_saas__hubspot_zendesk_ticket_dedup_sla_escalation_gap"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w01_cloudsec_saas"
+docker_image = "office-mcp-synth:1"

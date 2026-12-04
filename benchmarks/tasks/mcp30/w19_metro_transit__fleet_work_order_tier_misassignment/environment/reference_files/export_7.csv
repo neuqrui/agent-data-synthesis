@@ -1,0 +1,8 @@
+GIS Object ID,Route Code,Maintenance Responsibility,SHAPE.STLength() in feet,SHAPE.STLength() in meters,Segment Name
+GIS-001,10,MetroLink PTA,17398.5,5303.0,NHS Arterial North
+GIS-002,20,State Highway Agency,14644.0,4463.0,NHS Connector East
+GIS-003,10,MetroLink PTA,12903.4,3933.0,NHS Arterial South
+GIS-004,30,NHS Internal,9842.5,3000.0,NHS Local Loop
+GIS-005,20,MetroLink PTA,8202.1,2500.0,NHS Connector West
+GIS-006,30,State Highway Agency,6561.7,2000.0,NHS Local Spur
+GIS-007,10,MetroLink PTA,4921.3,1500.0,NHS Arterial Short

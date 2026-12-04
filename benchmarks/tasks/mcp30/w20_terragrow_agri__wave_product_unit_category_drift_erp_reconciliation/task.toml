@@ -1,0 +1,5 @@
+name = "w20_terragrow_agri__wave_product_unit_category_drift_erp_reconciliation"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w20_terragrow_agri"
+docker_image = "office-mcp-synth:1"

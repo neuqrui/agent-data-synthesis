@@ -1,0 +1,968 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:30:40.916389Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "google_calendar",
+      "bamboohr",
+      "confluence",
+      "zendesk"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "cf-001",
+          "action_key": "create_page",
+          "params": {
+            "title": "DoLS Authorisation SOP v3.2 (Active)",
+            "space": "ClinicalPolicies",
+            "body": "Standard auths reviewed within 14 days. Urgent expire after 72h. Mean target 9.2 days. >14 days triggers CASSR notification in 48h."
+          },
+          "created_at": "2026-01-10T09:00:00Z"
+        },
+        {
+          "id": "cf-002",
+          "action_key": "create_page",
+          "params": {
+            "title": "MSIF Fee Reporting Guide 2025-26",
+            "space": "Finance",
+            "body": "Report dom_18_fee_rate_2526_final, res_65_fee_rate_2526_final. Avg pct-change method from 2025-26. 153 LAs. Template v1.1."
+          },
+          "created_at": "2026-04-25T10:00:00Z"
+        }
+      ],
+      "update_page": [
+        {
+          "id": "cf-003",
+          "action_key": "update_page",
+          "params": {
+            "page_id": "cf-001",
+            "body": "Added: £1.2B mental health recovery funding. 12,000 additional nursing posts by 2027."
+          },
+          "created_at": "2026-05-15T14:00:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "msg-1",
+        "thread_id": "thr-1",
+        "from_": "m.holt@northumberland.gov.uk",
+        "from_name": "Margaret Holt",
+        "to": [
+          "s.okafor@clearpathclinics.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "URGENT: DoLS review SLA breach - Patient 4471",
+        "body_plain": "Sarah, standard auth for patient 4471 exceeded 14-day window (now 17 days). Per SOP v3.2 sec 3.2, CASSR notification required within 48h. Mean is 9.2 days - significant outlier. Confirm review by EOD 14 June. - Margaret",
+        "body_html": null,
+        "snippet": "URGENT: DoLS review SLA breach",
+        "label_ids": [
+          "lbl-1",
+          "lbl-2"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1749532800,
+        "internal_date": 1749532800000000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "msg-2",
+        "thread_id": "thr-2",
+        "from_": "j.whitfield@clearpathclinics.org",
+        "from_name": "James Whitfield",
+        "to": [
+          "s.okafor@clearpathclinics.org"
+        ],
+        "cc": [
+          "p.chen@clearpathclinics.org"
+        ],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "MSIF 2025-26 Final: Fee rate confirmation",
+        "body_plain": "Team, lock dom_18_fee_rate_2526_final (£28.40/hr) and res_65_fee_rate_2526_final (£32.15/hr) before 20 June DHSC deadline. 3.2% avg uplift aligns with 153-LA dataset. Template v1.1 uses new avg pct-change method. Supported living 18-64: £24.80/hr (+2.8%). - James",
+        "body_html": null,
+        "snippet": "MSIF 2025-26 Final: Fee rate confirmation",
+        "label_ids": [
+          "lbl-1",
+          "lbl-3"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749705600,
+        "internal_date": 1749705600000000,
+        "size_estimate": 3072
+      },
+      {
+        "id": "msg-3",
+        "thread_id": "thr-3",
+        "from_": "s.okafor@clearpathclinics.org",
+        "from_name": "Sarah Okafor",
+        "to": [
+          "p.chen@clearpathclinics.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Mental Health Recovery Funding - Q3",
+        "body_plain": "Priya, £1.2B MH recovery funding confirmed. Onboard 4 recovery coordinators by Sept. 12,000 additional nursing posts nationally by 2027. Pathway review 25 June. - Sarah",
+        "body_html": null,
+        "snippet": "Mental Health Recovery Funding - Q3",
+        "label_ids": [
+          "lbl-1",
+          "lbl-2"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749792000,
+        "internal_date": 1749792000000000,
+        "size_estimate": 2560
+      },
+      {
+        "id": "msg-4",
+        "thread_id": "thr-4",
+        "from_": "t.bradley@clearpathclinics.org",
+        "from_name": "Tom Bradley",
+        "to": [
+          "s.okafor@clearpathclinics.org"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "July newsletter - patient survey",
+        "body_plain": "Hi Sarah, July Mailchimp newsletter includes patient satisfaction survey. Send: 1 July 10:00. - Tom",
+        "body_html": null,
+        "snippet": "July newsletter - patient survey",
+        "label_ids": [
+          "lbl-1",
+          "lbl-4"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1749446400,
+        "internal_date": 1749446400000000,
+        "size_estimate": 1024
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl-1",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 4,
+        "messages_unread": 2
+      },
+      {
+        "id": "lbl-2",
+        "name": "DoLS-Compliance",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#fcbcb0",
+        "text_color": "#444444",
+        "messages_total": 2,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-3",
+        "name": "MSIF-Reporting",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#d7e4ff",
+        "text_color": "#444444",
+        "messages_total": 1,
+        "messages_unread": 1
+      },
+      {
+        "id": "lbl-4",
+        "name": "Marketing",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": "#e6f3ff",
+        "text_color": "#444444",
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [
+      {
+        "id": "draft-1",
+        "message_id": "msg-1"
+      }
+    ],
+    "attachments": [],
+    "threads": [
+      {
+        "id": "thr-1",
+        "message_ids": [
+          "msg-1"
+        ]
+      },
+      {
+        "id": "thr-2",
+        "message_ids": [
+          "msg-2"
+        ]
+      },
+      {
+        "id": "thr-3",
+        "message_ids": [
+          "msg-3"
+        ]
+      },
+      {
+        "id": "thr-4",
+        "message_ids": [
+          "msg-4"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [
+      {
+        "id": "cal-1",
+        "summary": "ClearPath Clinical Operations",
+        "description": "Primary clinical scheduling",
+        "access_role": "owner",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": true
+      },
+      {
+        "id": "cal-2",
+        "summary": "DoLS Compliance Reviews",
+        "description": "Mandatory DoLS review meetings",
+        "access_role": "writer",
+        "hidden": false,
+        "deleted": false,
+        "time_zone": "Europe/London",
+        "primary": false
+      }
+    ],
+    "events": [
+      {
+        "id": "evt-1",
+        "calendarid": "cal-2",
+        "created": "2026-06-01T09:00:00Z",
+        "start__dateTime": "2026-06-16T10:00:00Z",
+        "end__dateTime": "2026-06-16T11:30:00Z",
+        "summary": "DoLS Quarterly Review Q2 2026",
+        "description": "Review all active standard auths. Target 100% within 14-day window.",
+        "location": "Boardroom A",
+        "all_day": false,
+        "attendees": [
+          "s.okafor@clearpathclinics.org",
+          "m.holt@northumberland.gov.uk"
+        ],
+        "organizer_email": "s.okafor@clearpathclinics.org",
+        "conferencing": true,
+        "recurrence_frequency": "monthly",
+        "recurrence_until": "2026-12-31T00:00:00",
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "5",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "email"
+        ],
+        "reminders_minutes": 30,
+        "recurring": true,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-2",
+        "calendarid": "cal-1",
+        "created": "2026-06-05T08:00:00Z",
+        "start__dateTime": "2026-06-20T09:00:00Z",
+        "end__dateTime": "2026-06-20T12:00:00Z",
+        "summary": "MSIF 2025-26 Final Report Deadline",
+        "description": "Submit fee rates, waiting times, workforce to DHSC. Template v1.1.",
+        "location": "Finance Office",
+        "all_day": false,
+        "attendees": [
+          "j.whitfield@clearpathclinics.org"
+        ],
+        "organizer_email": "j.whitfield@clearpathclinics.org",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "3",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "email"
+        ],
+        "reminders_minutes": 1440,
+        "recurring": false,
+        "guestsCanModify": false,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-3",
+        "calendarid": "cal-1",
+        "created": "2026-06-08T10:00:00Z",
+        "start__dateTime": "2026-06-25T14:00:00Z",
+        "end__dateTime": "2026-06-25T16:00:00Z",
+        "summary": "Elective Backlog Triage - Cancer Pathway",
+        "description": "Review 2-week targets. 75% compliance. MH recovery funding review.",
+        "location": "Clinical Ops Room",
+        "all_day": false,
+        "attendees": [
+          "s.okafor@clearpathclinics.org",
+          "p.chen@clearpathclinics.org"
+        ],
+        "organizer_email": "s.okafor@clearpathclinics.org",
+        "conferencing": true,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "tentative",
+        "visibility": "default",
+        "transparency": "opaque",
+        "colorId": "8",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "email"
+        ],
+        "reminders_minutes": 60,
+        "recurring": false,
+        "guestsCanModify": true,
+        "eventType": "default"
+      },
+      {
+        "id": "evt-4",
+        "calendarid": "cal-1",
+        "created": "2026-06-10T09:00:00Z",
+        "start__dateTime": "2026-07-01T10:00:00Z",
+        "end__dateTime": "2026-07-01T11:00:00Z",
+        "summary": "Mailchimp July Newsletter",
+        "description": "Distractor: marketing.",
+        "location": null,
+        "all_day": false,
+        "attendees": [
+          "t.bradley@clearpathclinics.org"
+        ],
+        "organizer_email": "t.bradley@clearpathclinics.org",
+        "conferencing": false,
+        "recurrence_frequency": null,
+        "recurrence_until": null,
+        "recurrence_count": null,
+        "status": "confirmed",
+        "visibility": "default",
+        "transparency": "transparent",
+        "colorId": "1",
+        "reminders__useDefault": true,
+        "reminders_methods": [
+          "email"
+        ],
+        "reminders_minutes": 15,
+        "recurring": false,
+        "guestsCanModify": true,
+        "eventType": "default"
+      }
+    ]
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [],
+    "messages": [],
+    "users": [],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [
+      {
+        "id": "tkt-1001",
+        "subject": "DoLS standard authorisation review overdue - Patient 4471",
+        "description": "Standard auth exceeded 14-day review window (now 17 days). Mean target 9.2 days. Urgent review per SOP v3.2 sec 3.2.",
+        "status": "open",
+        "priority": "urgent",
+        "ticket_type": "incident",
+        "requester_id": "usr-3",
+        "assignee_id": "usr-1",
+        "group_id": "grp-2",
+        "organization_id": "org-2",
+        "channel": "email",
+        "tags": [
+          "dols",
+          "sla-breach"
+        ],
+        "comments": [
+          {
+            "id": "c-1",
+            "body": "Escalated. CASSR notification within 48h per policy.",
+            "public": true,
+            "author_id": "usr-1",
+            "created_at": "2026-06-10T08:30:00Z"
+          }
+        ],
+        "external_id": null,
+        "created_at": "2026-06-10T08:00:00Z",
+        "updated_at": "2026-06-10T08:30:00Z"
+      },
+      {
+        "id": "tkt-1002",
+        "subject": "MSIF 2025-26 final fee rate confirmation - home care 65+",
+        "description": "Confirm dom_18_fee_rate_2526_final and res_65_fee_rate_2526_final. Avg £28.40/hr, 3.2% uplift vs 2024-25.",
+        "status": "pending",
+        "priority": "high",
+        "ticket_type": "task",
+        "requester_id": "usr-2",
+        "assignee_id": "usr-2",
+        "group_id": "grp-3",
+        "organization_id": "org-1",
+        "channel": "web",
+        "tags": [
+          "msif",
+          "fee-reporting"
+        ],
+        "comments": [
+          {
+            "id": "c-2",
+            "body": "Awaiting Finance Director sign-off. Template v1.1 (22 Apr 2026).",
+            "public": true,
+            "author_id": "usr-2",
+            "created_at": "2026-06-12T14:00:00Z"
+          }
+        ],
+        "external_id": null,
+        "created_at": "2026-06-12T09:00:00Z",
+        "updated_at": "2026-06-12T14:00:00Z"
+      },
+      {
+        "id": "tkt-1003",
+        "subject": "Elective backlog: cancer referral exceeds 2-week target",
+        "description": "Referred 2026-05-20; 14-day target breached. Gov response: 75% within 2 weeks by 2026-27.",
+        "status": "open",
+        "priority": "high",
+        "ticket_type": "problem",
+        "requester_id": "usr-1",
+        "assignee_id": null,
+        "group_id": "grp-1",
+        "organization_id": "org-1",
+        "channel": "phone",
+        "tags": [
+          "elective-backlog",
+          "cancer-referral"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-13T11:00:00Z",
+        "updated_at": "2026-06-13T11:00:00Z"
+      },
+      {
+        "id": "tkt-1004",
+        "subject": "Mailchimp newsletter template broken - June",
+        "description": "Distractor: marketing rendering issue.",
+        "status": "solved",
+        "priority": "low",
+        "ticket_type": "question",
+        "requester_id": "usr-4",
+        "assignee_id": "usr-4",
+        "group_id": null,
+        "organization_id": "org-1",
+        "channel": "web",
+        "tags": [
+          "marketing",
+          "mailchimp"
+        ],
+        "comments": [],
+        "external_id": null,
+        "created_at": "2026-06-01T10:00:00Z",
+        "updated_at": "2026-06-02T15:00:00Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "usr-1",
+        "name": "Sarah Okafor",
+        "email": "s.okafor@clearpathclinics.org",
+        "phone": "0191-555-0101",
+        "role": "agent",
+        "organization_id": "org-1",
+        "tags": [
+          "dols"
+        ],
+        "details": "DoLS Authorisation Officer",
+        "notes": null,
+        "external_id": "EMP-2025-031",
+        "verified": true,
+        "created_at": "2025-03-15T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "usr-2",
+        "name": "James Whitfield",
+        "email": "j.whitfield@clearpathclinics.org",
+        "phone": "0191-555-0102",
+        "role": "agent",
+        "organization_id": "org-1",
+        "tags": [
+          "msif"
+        ],
+        "details": "MSIF Compliance Analyst",
+        "notes": null,
+        "external_id": "EMP-2025-045",
+        "verified": true,
+        "created_at": "2025-06-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "usr-3",
+        "name": "Margaret Holt",
+        "email": "m.holt@northumberland.gov.uk",
+        "phone": "0191-555-0200",
+        "role": "end-user",
+        "organization_id": "org-2",
+        "tags": [
+          "cassr"
+        ],
+        "details": "DoLS Data Lead",
+        "notes": null,
+        "external_id": null,
+        "verified": true,
+        "created_at": "2024-03-01T00:00:00Z",
+        "updated_at": "2025-11-01T00:00:00Z"
+      },
+      {
+        "id": "usr-4",
+        "name": "Tom Bradley",
+        "email": "t.bradley@clearpathclinics.org",
+        "phone": "0191-555-0103",
+        "role": "agent",
+        "organization_id": "org-1",
+        "tags": [
+          "marketing"
+        ],
+        "details": "Distractor - Mailchimp",
+        "notes": null,
+        "external_id": "EMP-2026-001",
+        "verified": false,
+        "created_at": "2026-02-01T00:00:00Z",
+        "updated_at": "2026-02-01T00:00:00Z"
+      }
+    ],
+    "organizations": [
+      {
+        "id": "org-1",
+        "name": "ClearPath Regional Clinics",
+        "domain_names": [
+          "clearpathclinics.org"
+        ],
+        "details": "Primary healthcare provider, 153 LA catchment",
+        "notes": "MSIF grant recipient 2025-26",
+        "tags": [
+          "healthcare",
+          "msif"
+        ],
+        "group_id": "grp-1",
+        "shared_tickets": true,
+        "shared_comments": true,
+        "external_id": null,
+        "created_at": "2024-01-01T00:00:00Z",
+        "updated_at": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "org-2",
+        "name": "Northumberland County Council",
+        "domain_names": [
+          "northumberland.gov.uk"
+        ],
+        "details": "CASSR partner - DoLS data",
+        "notes": "ONS E06000057",
+        "tags": [
+          "cassr",
+          "dols"
+        ],
+        "group_id": "grp-2",
+        "shared_tickets": true,
+        "shared_comments": false,
+        "external_id": "E06000057",
+        "created_at": "2024-03-01T00:00:00Z",
+        "updated_at": "2025-12-01T00:00:00Z"
+      }
+    ],
+    "groups": [
+      {
+        "id": "grp-1",
+        "name": "Clinical Support",
+        "description": "Patient-facing queries",
+        "created_at": "2024-01-10T00:00:00Z",
+        "updated_at": "2024-01-10T00:00:00Z"
+      },
+      {
+        "id": "grp-2",
+        "name": "Compliance & DoLS",
+        "description": "DoLS authorisation queries",
+        "created_at": "2024-01-10T00:00:00Z",
+        "updated_at": "2024-06-01T00:00:00Z"
+      },
+      {
+        "id": "grp-3",
+        "name": "MSIF Finance",
+        "description": "Fee reporting",
+        "created_at": "2025-04-01T00:00:00Z",
+        "updated_at": "2025-04-01T00:00:00Z"
+      }
+    ]
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {
+      "create_employee": [
+        {
+          "id": "bhr-001",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Sarah",
+            "last_name": "Okafor",
+            "department": "Clinical Operations",
+            "job_title": "DoLS Authorisation Officer",
+            "start_date": "2025-03-15",
+            "email": "s.okafor@clearpathclinics.org"
+          },
+          "created_at": "2025-03-10T09:00:00Z"
+        },
+        {
+          "id": "bhr-002",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "James",
+            "last_name": "Whitfield",
+            "department": "Finance & MSIF Reporting",
+            "job_title": "MSIF Compliance Analyst",
+            "start_date": "2025-06-01",
+            "email": "j.whitfield@clearpathclinics.org"
+          },
+          "created_at": "2025-05-25T14:30:00Z"
+        },
+        {
+          "id": "bhr-003",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Priya",
+            "last_name": "Chen",
+            "department": "Mental Health Services",
+            "job_title": "Recovery Programme Coordinator",
+            "start_date": "2025-09-01",
+            "email": "p.chen@clearpathclinics.org"
+          },
+          "created_at": "2025-08-20T11:00:00Z"
+        }
+      ],
+      "performance_review": [
+        {
+          "id": "bhr-004",
+          "action_key": "performance_review",
+          "params": {
+            "employee_id": "EMP-2025-031",
+            "reviewer": "Dr. Alan Marsh",
+            "rating": 4,
+            "notes": "Exceeded DoLS 14-day SLA; mean 9.2 days."
+          },
+          "created_at": "2026-01-15T10:00:00Z"
+        }
+      ],
+      "distractor_onboarding": [
+        {
+          "id": "bhr-005",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Mark",
+            "last_name": "Ellison",
+            "department": "Marketing",
+            "job_title": "Mailchimp Campaign Manager",
+            "start_date": "2026-02-01",
+            "email": "m.ellison@clearpathclinics.org"
+          },
+          "created_at": "2026-01-28T08:00:00Z"
+        }
+      ]
+    }
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

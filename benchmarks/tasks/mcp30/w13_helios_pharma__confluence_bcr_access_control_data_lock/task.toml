@@ -1,0 +1,5 @@
+name = "w13_helios_pharma__confluence_bcr_access_control_data_lock"
+verify_mode = "deterministic"
+mcp_mode = "native"
+world_id = "w13_helios_pharma"
+docker_image = "office-mcp-synth:1"

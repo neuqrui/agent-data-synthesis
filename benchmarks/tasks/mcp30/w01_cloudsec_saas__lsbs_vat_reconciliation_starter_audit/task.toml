@@ -1,0 +1,5 @@
+name = "w01_cloudsec_saas__lsbs_vat_reconciliation_starter_audit"
+verify_mode = "deterministic"
+mcp_mode = "api_fetch"
+world_id = "w01_cloudsec_saas"
+docker_image = "office-mcp-synth:1"

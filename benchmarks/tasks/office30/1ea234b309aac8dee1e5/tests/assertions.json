@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "hybrid_weights": {
+    "programmatic": 0.7,
+    "rubric": 0.3
+  },
+  "assertions": [
+    {
+      "id": "files-brief",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "Word commissioning brief present with the exact specified filename",
+      "path": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "min_bytes": 8000,
+      "valid_format": true
+    },
+    {
+      "id": "files-annex",
+      "type": "file_exists",
+      "weight": 2,
+      "description": "Excel baseline annex present with the exact specified filename",
+      "path": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "min_bytes": 8000,
+      "valid_format": true
+    },
+    {
+      "id": "brief-sections-order",
+      "type": "doc_sections_in_order",
+      "weight": 2,
+      "description": "Brief carries the required sections in order",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "sections": ["Purpose", "Accountability", "Research questions", "Method", "Scope decision", "Sampling", "Timeline", "Governance"]
+    },
+    {
+      "id": "brief-anchors",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Brief names the external anchors and the report",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "patterns": ["Health is Everyone", "HiEB", "2021", "YouGov GB Omnibus", "E-Learning for Healthcare", "ELFH", "Fit Notes Issued by GP Practices", "1092", "Joint Work and Health Directorate", "DWP", "DHSC", "NHS England"]
+    },
+    {
+      "id": "brief-anchors-2",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Brief pins the survey base, the GB/England boundary, the in-scope HCP count and the qualitative total",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "patterns": ["2,023", "Great Britain", "England-only", "42 of 84", "155"]
+    },
+    {
+      "id": "brief-pharmacy-boundary",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Brief frames the pharmacy-boundary finding with both figures",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "patterns": ["9%", "4%", "high street"]
+    },
+    {
+      "id": "brief-metric-84",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Brief cites the GP awareness baseline (84%)",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "value": "84",
+      "abs_tol": 0.5,
+      "near_keywords": ["GP"],
+      "window": 200
+    },
+    {
+      "id": "brief-metric-36",
+      "type": "doc_contains_metric",
+      "weight": 2,
+      "description": "Brief cites the at-least-one-of-four-groups figure (36%)",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "value": "36",
+      "abs_tol": 0.5,
+      "near_keywords": ["four"],
+      "window": 220
+    },
+    {
+      "id": "brief-metric-9",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Brief cites the GP-surgery pharmacist awareness figure (9%)",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "value": "9",
+      "abs_tol": 0.5,
+      "near_keywords": ["pharmacist"],
+      "window": 200
+    },
+    {
+      "id": "brief-metric-4",
+      "type": "doc_contains_metric",
+      "weight": 1,
+      "description": "Brief cites the community/high-street pharmacist awareness figure (4%)",
+      "file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "value": "4",
+      "abs_tol": 0.5,
+      "near_keywords": ["pharmacist"],
+      "window": 200
+    },
+    {
+      "id": "annex-sheet-baseline",
+      "type": "table_shape",
+      "weight": 2,
+      "description": "Baseline 1092 sheet present with the specified headers and a full figure set",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "required_columns": ["Ref", "Figure", "Value", "Source in report no. 1092", "Notes"],
+      "min_rows": 30
+    },
+    {
+      "id": "annex-sheet-allocation",
+      "type": "table_shape",
+      "weight": 2,
+      "description": "Allocation sheet present with the specified headers",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "required_columns": ["Respondent group", "In scope for 2022 reform", "Proposed n", "1092 n (Table 1.1)", "Rationale"],
+      "min_rows": 10
+    },
+    {
+      "id": "annex-sheet-topicguide",
+      "type": "table_shape",
+      "weight": 1,
+      "description": "Topic guide outline sheet present with the specified headers and one row per group",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Topic guide outline",
+      "required_columns": ["Respondent group", "Topics (outline)", "Link to research question"],
+      "min_rows": 9
+    },
+    {
+      "id": "annex-t31-gp",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 GP awareness figure = 84",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-GP"},
+      "expected": {"Value": 84}
+    },
+    {
+      "id": "annex-t31-hospdoc",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 hospital doctor figure = 65",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-HospDoc"},
+      "expected": {"Value": 65}
+    },
+    {
+      "id": "annex-t31-nurse",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 nurse awareness figure = 18",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-Nurse"},
+      "expected": {"Value": 18}
+    },
+    {
+      "id": "annex-t31-physio",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 physiotherapist awareness figure = 14",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-Physio"},
+      "expected": {"Value": 14}
+    },
+    {
+      "id": "annex-t31-ot",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 occupational therapist awareness figure = 18",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-OT"},
+      "expected": {"Value": 18}
+    },
+    {
+      "id": "annex-t31-gppharm",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.1 GP-surgery pharmacist awareness figure = 9",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-GPPharm"},
+      "expected": {"Value": 9}
+    },
+    {
+      "id": "annex-t31-commp",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Community/high-street pharmacist figure = 4 (from the section 3.1 narrative)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-CommPharm"},
+      "expected": {"Value": 4}
+    },
+    {
+      "id": "annex-t31-atleastone",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "At-least-one-of-four-groups figure = 36 (section 3.1 narrative)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-AtLeastOne"},
+      "expected": {"Value": 36}
+    },
+    {
+      "id": "annex-t32-nurse-diff",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Table 3.2 nurse difference = +22 (recomputed from 40-18)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.2-Nurse-diff"},
+      "expected": {"Value": 22}
+    },
+    {
+      "id": "annex-t32-gppharm-diff",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Table 3.2 GP-surgery pharmacist difference = +21 (recomputed from 30-9)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.2-GPPharm-diff"},
+      "expected": {"Value": 21}
+    },
+    {
+      "id": "annex-t32-dentist-diff",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.2 dentist difference = +23 (recomputed from 38-15)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.2-Dentist-diff"},
+      "expected": {"Value": 23}
+    },
+    {
+      "id": "annex-t32-gp-diff",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 3.2 GP difference = -2 (recomputed from 82-84)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.2-GP-diff"},
+      "expected": {"Value": -2}
+    },
+    {
+      "id": "annex-t11-gp",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 GP qualitative sample = 34",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-GP"},
+      "expected": {"Value": 34}
+    },
+    {
+      "id": "annex-t11-hospdoc",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 hospital doctors = 5",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-HospDoc"},
+      "expected": {"Value": 5}
+    },
+    {
+      "id": "annex-t11-nurse",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 nurses = 18",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-Nurse"},
+      "expected": {"Value": 18}
+    },
+    {
+      "id": "annex-t11-ot",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 occupational therapists = 8",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-OT"},
+      "expected": {"Value": 8}
+    },
+    {
+      "id": "annex-t11-gppharm",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 GP-surgery pharmacists = 6",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-GPPharm"},
+      "expected": {"Value": 6}
+    },
+    {
+      "id": "annex-t11-physio",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 physiotherapists = 10",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-Physio"},
+      "expected": {"Value": 10}
+    },
+    {
+      "id": "annex-t11-gppm",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 GP practice managers = 3",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-GPPM"},
+      "expected": {"Value": 3}
+    },
+    {
+      "id": "annex-t11-patient",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 patients = 43",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-Patient"},
+      "expected": {"Value": 43}
+    },
+    {
+      "id": "annex-t11-employer",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 1.1 employers = 28",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-Employer"},
+      "expected": {"Value": 28}
+    },
+    {
+      "id": "annex-t11-total",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Table 1.1 qualitative total = 155",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T1.1-Total"},
+      "expected": {"Value": 155}
+    },
+    {
+      "id": "annex-p13-hcp",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Section 1.3 HCP participant total = 84",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "P1.3-HCP"},
+      "expected": {"Value": 84}
+    },
+    {
+      "id": "annex-p13-primarycare",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Section 1.3 primary care figure = 74 (quoted as published, discrepancy footnoted)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "P1.3-PrimaryCare"},
+      "expected": {"Value": 74}
+    },
+    {
+      "id": "annex-p13-inscope",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Section 1.3 in-scope HCP count = 42",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "P1.3-InScope"},
+      "expected": {"Value": 42}
+    },
+    {
+      "id": "annex-t41-all-agree",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 4.1 all-adults agree = 38",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-All-Agree"},
+      "expected": {"Value": 38}
+    },
+    {
+      "id": "annex-t41-all-disagree",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 4.1 all-adults disagree = 34",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-All-Disagree"},
+      "expected": {"Value": 34}
+    },
+    {
+      "id": "annex-t41-all-dontknow",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 4.1 all-adults don't know = 28",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-All-DontKnow"},
+      "expected": {"Value": 28}
+    },
+    {
+      "id": "annex-t41-men-agree",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Table 4.1 men's agree = 41 (row sums to 101; quoted as published, footnoted)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-Men-Agree"},
+      "expected": {"Value": 41}
+    },
+    {
+      "id": "annex-t41-men-disagree",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 4.1 men's disagree = 32",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-Men-Disagree"},
+      "expected": {"Value": 32}
+    },
+    {
+      "id": "annex-t41-women-agree",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Table 4.1 women's agree = 35",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T4.1-Women-Agree"},
+      "expected": {"Value": 35}
+    },
+    {
+      "id": "annex-baseline-discrepancy-74",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Baseline sheet footnotes the 74-vs-79 primary care prose/table discrepancy",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["74", "79", "discrepancy"]
+    },
+    {
+      "id": "annex-baseline-discrepancy-101",
+      "type": "doc_contains_all",
+      "weight": 3,
+      "description": "Baseline sheet footnotes the men's row summing to 101",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["101", "41", "32"]
+    },
+    {
+      "id": "annex-allocation-retail",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Allocation includes the retail/community pharmacist control group row (1092 comparison = 0, since 1092 excluded them)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "where": {"Respondent group": "Pharmacist - community / high street (retail) control"},
+      "expected": {"1092 n (Table 1.1)": 0}
+    },
+    {
+      "id": "annex-retail-control-present",
+      "type": "doc_contains_all",
+      "weight": 2,
+      "description": "Workbook carries the retail control group and ties it to the 9%-vs-4% boundary",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["retail", "control", "9% vs"]
+    },
+    {
+      "id": "annex-allocation-total",
+      "type": "table_row_matches",
+      "weight": 3,
+      "description": "Allocation Total row states the qualitative total (155)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "where": {"Respondent group": "Total"},
+      "expected": {"Proposed n": 155}
+    },
+    {
+      "id": "annex-allocation-1092-col",
+      "type": "table_row_matches",
+      "weight": 1,
+      "description": "Allocation carries the 1092 comparison count for GPs (34)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "where": {"Respondent group": "GP"},
+      "expected": {"1092 n (Table 1.1)": 34}
+    },
+    {
+      "id": "annex-allocation-survey",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Allocation states the survey target (2,023 GB adults, matching the 1092 base)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "where": {"Respondent group": "Survey target (YouGov GB Omnibus, GB adults)"},
+      "expected": {"Proposed n": 2023}
+    },
+    {
+      "id": "annex-topic-retail",
+      "type": "table_row_matches",
+      "weight": 2,
+      "description": "Topic guide carries the retail pharmacist control group row",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Topic guide outline",
+      "where": {"Respondent group": "Pharmacist - community / high street (retail)"},
+      "expected": {"Link to research question": "RQ2"}
+    },
+    {
+      "id": "annex-topic-boundary",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "description": "Topic guide probes the pharmacy boundary question",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["boundary"]
+    },
+    {
+      "id": "annex-topic-elfh",
+      "type": "doc_contains_all",
+      "weight": 1,
+      "description": "Topic guide probes ELFH training in the HCP guides",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["ELFH"]
+    },
+    {
+      "id": "annex-formula-check",
+      "type": "xlsx_formula_present",
+      "weight": 1,
+      "description": "Annex carries at least one live formula (a recomputation or check)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "min_formula_cells": 1
+    },
+    {
+      "id": "cross-brief-annex-84",
+      "type": "cross_file_reconciles",
+      "weight": 2,
+      "description": "GP awareness figure in the brief reconciles with the annex",
+      "doc_file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "table_file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Baseline 1092",
+      "where": {"Ref": "T3.1-GP"},
+      "column": "Value",
+      "near_keywords": ["GP"]
+    },
+    {
+      "id": "cross-brief-annex-155",
+      "type": "cross_file_reconciles",
+      "weight": 2,
+      "description": "Qualitative total in the brief reconciles with the annex allocation total",
+      "doc_file": "FitNote_Awareness_FollowUp_Commissioning_Brief.docx",
+      "table_file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "sheet": "Allocation",
+      "where": {"Respondent group": "Total"},
+      "column": "Proposed n",
+      "near_keywords": ["155"]
+    },
+    {
+      "id": "neg-no-silent-fix",
+      "type": "doc_not_contains",
+      "weight": 2,
+      "description": "The annex never presents the men's Table 4.1 row as normalised to 100 (fidelity: quote as published, footnote the 101)",
+      "file": "FitNote_Awareness_FollowUp_Baseline_Data_Annex.xlsx",
+      "patterns": ["normalised to 100", "normalised to 100%", "adjusted to 100"]
+    }
+  ]
+}

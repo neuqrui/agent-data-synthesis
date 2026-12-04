@@ -1,0 +1,512 @@
+[ {
+  "id" : 405730673,
+  "name" : "School DBN",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "school_dbn",
+  "position" : 1,
+  "renderTypeName" : "text",
+  "tableColumnId" : 79955040,
+  "cachedContents" : {
+    "largest" : "Total",
+    "non_null" : "282",
+    "null" : "0",
+    "top" : [ {
+      "item" : "28Q620",
+      "count" : "11"
+    }, {
+      "item" : "31R455",
+      "count" : "9"
+    }, {
+      "item" : "02M630",
+      "count" : "8"
+    }, {
+      "item" : "31R450",
+      "count" : "7"
+    }, {
+      "item" : "31R600",
+      "count" : "7"
+    }, {
+      "item" : "17K600",
+      "count" : "7"
+    }, {
+      "item" : "24Q600",
+      "count" : "7"
+    }, {
+      "item" : "24Q485",
+      "count" : "6"
+    }, {
+      "item" : "02M551",
+      "count" : "6"
+    }, {
+      "item" : "26Q495",
+      "count" : "6"
+    }, {
+      "item" : "21K620",
+      "count" : "5"
+    }, {
+      "item" : "07X522",
+      "count" : "5"
+    }, {
+      "item" : "28Q505",
+      "count" : "5"
+    }, {
+      "item" : "19K660",
+      "count" : "5"
+    }, {
+      "item" : "31R440",
+      "count" : "5"
+    }, {
+      "item" : "20K445",
+      "count" : "4"
+    }, {
+      "item" : "25Q460",
+      "count" : "4"
+    }, {
+      "item" : "13K430",
+      "count" : "4"
+    }, {
+      "item" : "02M600",
+      "count" : "4"
+    }, {
+      "item" : "31R445",
+      "count" : "4"
+    } ],
+    "smallest" : "02M135",
+    "count" : "282",
+    "cardinality" : "118"
+  },
+  "format" : { }
+}, {
+  "id" : 405730674,
+  "name" : "School Name",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "school_name",
+  "position" : 2,
+  "renderTypeName" : "text",
+  "tableColumnId" : 79955041,
+  "cachedContents" : {
+    "largest" : "World Academy for Total Community Health High School",
+    "non_null" : "281",
+    "null" : "1",
+    "top" : [ {
+      "item" : "Thomas A. Edison Career and Technical Education High School",
+      "count" : "11"
+    }, {
+      "item" : "Tottenville High School",
+      "count" : "9"
+    }, {
+      "item" : "Art and Design High School",
+      "count" : "8"
+    }, {
+      "item" : "Curtis High School",
+      "count" : "7"
+    }, {
+      "item" : "Queens Vocational and Technical High School",
+      "count" : "7"
+    }, {
+      "item" : "Ralph R. McKee Career and Technical Education High School",
+      "count" : "7"
+    }, {
+      "item" : "Clara Barton High School",
+      "count" : "7"
+    }, {
+      "item" : "Grover Cleveland High School",
+      "count" : "6"
+    }, {
+      "item" : "Bayside High School",
+      "count" : "6"
+    }, {
+      "item" : "Urban Assembly New York Harbor School",
+      "count" : "6"
+    }, {
+      "item" : "William E. Grady Career and Technical Education High School",
+      "count" : "5"
+    }, {
+      "item" : "W. H. Maxwell Career and Technical Education High School",
+      "count" : "5"
+    }, {
+      "item" : "New Dorp High School",
+      "count" : "5"
+    }, {
+      "item" : "Bronx Design and Construction Academy",
+      "count" : "5"
+    }, {
+      "item" : "Hillcrest High School",
+      "count" : "5"
+    }, {
+      "item" : "The High School of Fashion Industries",
+      "count" : "4"
+    }, {
+      "item" : "Port Richmond High School",
+      "count" : "4"
+    }, {
+      "item" : "Brooklyn Technical High School",
+      "count" : "4"
+    }, {
+      "item" : "Flushing High School",
+      "count" : "4"
+    }, {
+      "item" : "George Westinghouse Career and Technical Education High School",
+      "count" : "4"
+    } ],
+    "smallest" : "Abraham Lincoln High School",
+    "count" : "282",
+    "cardinality" : "117"
+  },
+  "format" : { }
+}, {
+  "id" : 405730675,
+  "name" : "Is CTE-designated High School",
+  "dataTypeName" : "checkbox",
+  "description" : "",
+  "fieldName" : "is_cte_designated_high_school",
+  "position" : 3,
+  "renderTypeName" : "checkbox",
+  "tableColumnId" : 79955042,
+  "cachedContents" : {
+    "non_null" : "281",
+    "null" : "1",
+    "top" : [ {
+      "item" : false,
+      "count" : "152"
+    }, {
+      "item" : true,
+      "count" : "129"
+    } ],
+    "count" : "282",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 405730676,
+  "name" : "CTE Program Name",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "cte_program_name",
+  "position" : 4,
+  "renderTypeName" : "text",
+  "tableColumnId" : 79955043,
+  "cachedContents" : {
+    "largest" : "Web Page, Digital/Multimedia and Information Resources Design",
+    "non_null" : "281",
+    "null" : "1",
+    "top" : [ {
+      "item" : "Entrepreneurship/Entrepreneurial Studies",
+      "count" : "23"
+    }, {
+      "item" : "Corrections and Criminal Justice, Other",
+      "count" : "22"
+    }, {
+      "item" : "Computer Programming/Programmer, General",
+      "count" : "9"
+    }, {
+      "item" : "Culinary Arts/Chef Training",
+      "count" : "8"
+    }, {
+      "item" : "Computer Systems Networking and Telecommunications",
+      "count" : "7"
+    }, {
+      "item" : "Information Technology",
+      "count" : "7"
+    }, {
+      "item" : "Tourism and Travel Services Management",
+      "count" : "7"
+    }, {
+      "item" : "Computer Installation and Repair Technology/Technician",
+      "count" : "7"
+    }, {
+      "item" : "Accounting and Finance",
+      "count" : "7"
+    }, {
+      "item" : "Engineering Technology, General",
+      "count" : "6"
+    }, {
+      "item" : "Nurse/Nursing Assistant/Aide and Patient Care Assistant",
+      "count" : "6"
+    }, {
+      "item" : "Automobile/Automotive Mechanics Technology/Technician",
+      "count" : "6"
+    }, {
+      "item" : "Drama and Dramatics/Theatre Arts, General",
+      "count" : "5"
+    }, {
+      "item" : "Criminal Justice/Police Science",
+      "count" : "5"
+    }, {
+      "item" : "Computer Software and Media Applications, Other",
+      "count" : "5"
+    }, {
+      "item" : "Architectural Drafting and Architectural CAD/CADD",
+      "count" : "5"
+    }, {
+      "item" : "Robotics Technology/Technician",
+      "count" : "5"
+    }, {
+      "item" : "Graphic Design",
+      "count" : "5"
+    }, {
+      "item" : "Cinematography and Film/Video Production",
+      "count" : "4"
+    }, {
+      "item" : "Dance, General",
+      "count" : "4"
+    } ],
+    "smallest" : "Accounting and Finance",
+    "count" : "282",
+    "cardinality" : "105"
+  },
+  "format" : { }
+}, {
+  "id" : 405730677,
+  "name" : "CTE Program Industry Cluster",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "cte_program_industry_cluster",
+  "position" : 5,
+  "renderTypeName" : "text",
+  "tableColumnId" : 79955044,
+  "cachedContents" : {
+    "largest" : "Transportation, Distribution & Logistics",
+    "non_null" : "281",
+    "null" : "1",
+    "top" : [ {
+      "item" : "Information Technology",
+      "count" : "51"
+    }, {
+      "item" : "Arts, Audio/Video Technology and Communications",
+      "count" : "40"
+    }, {
+      "item" : "Business Management and Administration",
+      "count" : "33"
+    }, {
+      "item" : "Health Science",
+      "count" : "31"
+    }, {
+      "item" : "Law and Public Safety",
+      "count" : "30"
+    }, {
+      "item" : "Manufacturing Production",
+      "count" : "23"
+    }, {
+      "item" : "Hospitality and Tourism",
+      "count" : "17"
+    }, {
+      "item" : "Architecture and Construction",
+      "count" : "17"
+    }, {
+      "item" : "Transportation, Distribution and Logistics",
+      "count" : "14"
+    }, {
+      "item" : "Scientific Research and Engineering",
+      "count" : "10"
+    }, {
+      "item" : "Agriculture, Food and Natural Resources",
+      "count" : "6"
+    }, {
+      "item" : "Marketing Sales and Services",
+      "count" : "5"
+    }, {
+      "item" : "Finance",
+      "count" : "2"
+    }, {
+      "item" : "Government and Public Administration",
+      "count" : "1"
+    }, {
+      "item" : "Transportation, Distribution & Logistics",
+      "count" : "1"
+    } ],
+    "smallest" : "Agriculture, Food and Natural Resources",
+    "count" : "282",
+    "cardinality" : "15"
+  },
+  "format" : { }
+}, {
+  "id" : 405730678,
+  "name" : "Number of Industry Partners",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "number_of_industry_partners",
+  "position" : 6,
+  "renderTypeName" : "number",
+  "tableColumnId" : 79955045,
+  "cachedContents" : {
+    "largest" : "293",
+    "non_null" : "129",
+    "null" : "153",
+    "top" : [ {
+      "item" : "2",
+      "count" : "105"
+    }, {
+      "item" : "1",
+      "count" : "6"
+    }, {
+      "item" : "5",
+      "count" : "5"
+    }, {
+      "item" : "3",
+      "count" : "5"
+    }, {
+      "item" : "4",
+      "count" : "4"
+    }, {
+      "item" : "7",
+      "count" : "3"
+    }, {
+      "item" : "293",
+      "count" : "1"
+    } ],
+    "smallest" : "1",
+    "count" : "282",
+    "cardinality" : "7"
+  },
+  "format" : { }
+}, {
+  "id" : 405730679,
+  "name" : "NYSED Approval Status",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "nysed_approval_status",
+  "position" : 7,
+  "renderTypeName" : "text",
+  "tableColumnId" : 79955046,
+  "cachedContents" : {
+    "largest" : "Pending NYSED approval",
+    "non_null" : "281",
+    "null" : "1",
+    "top" : [ {
+      "item" : "Non-Approved",
+      "count" : "166"
+    }, {
+      "item" : "Approved",
+      "count" : "111"
+    }, {
+      "item" : "Pending NYSED approval",
+      "count" : "4"
+    } ],
+    "smallest" : "Approved",
+    "count" : "282",
+    "cardinality" : "3"
+  },
+  "format" : { }
+}, {
+  "id" : 405730680,
+  "name" : "Enrolled Student Grades",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "enrolled_student_grades",
+  "position" : 8,
+  "renderTypeName" : "number",
+  "tableColumnId" : 79955047,
+  "cachedContents" : {
+    "largest" : "9101112",
+    "non_null" : "266",
+    "null" : "16",
+    "top" : [ {
+      "item" : "9101112",
+      "count" : "212"
+    }, {
+      "item" : "101112",
+      "count" : "32"
+    }, {
+      "item" : "910",
+      "count" : "9"
+    }, {
+      "item" : "91011",
+      "count" : "8"
+    }, {
+      "item" : "1112",
+      "count" : "3"
+    }, {
+      "item" : "12",
+      "count" : "1"
+    }, {
+      "item" : "91112",
+      "count" : "1"
+    } ],
+    "smallest" : "12",
+    "count" : "282",
+    "cardinality" : "7"
+  },
+  "format" : { }
+}, {
+  "id" : 405730681,
+  "name" : "CTE enrolled Student Count",
+  "dataTypeName" : "number",
+  "description" : "",
+  "fieldName" : "cte_enrolled_student_count",
+  "position" : 9,
+  "renderTypeName" : "number",
+  "tableColumnId" : 79955048,
+  "cachedContents" : {
+    "largest" : "62893",
+    "non_null" : "282",
+    "null" : "0",
+    "top" : [ {
+      "item" : "0",
+      "count" : "15"
+    }, {
+      "item" : "78",
+      "count" : "6"
+    }, {
+      "item" : "96",
+      "count" : "4"
+    }, {
+      "item" : "93",
+      "count" : "4"
+    }, {
+      "item" : "332",
+      "count" : "3"
+    }, {
+      "item" : "132",
+      "count" : "3"
+    }, {
+      "item" : "102",
+      "count" : "3"
+    }, {
+      "item" : "138",
+      "count" : "3"
+    }, {
+      "item" : "145",
+      "count" : "3"
+    }, {
+      "item" : "142",
+      "count" : "3"
+    }, {
+      "item" : "112",
+      "count" : "3"
+    }, {
+      "item" : "124",
+      "count" : "3"
+    }, {
+      "item" : "99",
+      "count" : "3"
+    }, {
+      "item" : "220",
+      "count" : "2"
+    }, {
+      "item" : "36",
+      "count" : "2"
+    }, {
+      "item" : "326",
+      "count" : "2"
+    }, {
+      "item" : "179",
+      "count" : "2"
+    }, {
+      "item" : "77",
+      "count" : "2"
+    }, {
+      "item" : "148",
+      "count" : "2"
+    }, {
+      "item" : "262",
+      "count" : "2"
+    } ],
+    "smallest" : "0",
+    "count" : "282",
+    "cardinality" : "195"
+  },
+  "format" : { }
+} ]

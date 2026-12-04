@@ -1,0 +1,17 @@
+version = "1.0"
+
+[task]
+id = "4b186db32f22cd7a796e-4b186db32f22cd7a796e"
+source = "screened-public-files"
+template = "c1_standard_operating_procedure.md"
+seed = "4b186db32f22cd7a796e"
+
+[verifier]
+mode = "hybrid"
+programmatic = "tests/verify.py"
+assertions = "tests/assertions.json"
+rubric = "tests/rubric.md"
+
+[metadata]
+domain = "office"
+teacher = "Qwen3.8-27B"

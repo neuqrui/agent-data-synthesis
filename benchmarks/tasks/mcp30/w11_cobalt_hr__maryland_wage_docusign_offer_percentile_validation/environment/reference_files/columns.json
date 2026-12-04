@@ -1,0 +1,1662 @@
+[ {
+  "id" : 627750632,
+  "name" : "Period Year",
+  "dataTypeName" : "text",
+  "description" : "The only period year that has been added so far is 2024",
+  "fieldName" : "period_year",
+  "position" : 1,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828085,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "2024",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2024",
+      "count" : "6814"
+    } ],
+    "smallest" : "2024",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "decimalSeparator" : ".",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750631,
+  "name" : "Area Name",
+  "dataTypeName" : "text",
+  "description" : "Maryland for statewide and the 13 Local Workforce Development Areas are included.",
+  "fieldName" : "area_name",
+  "position" : 2,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828084,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "Western Maryland LWDA",
+    "null" : "0",
+    "top" : [ {
+      "item" : "Maryland",
+      "count" : "734"
+    }, {
+      "item" : "Baltimore County LWDA",
+      "count" : "581"
+    }, {
+      "item" : "Montgomery LWDA",
+      "count" : "580"
+    }, {
+      "item" : "Baltimore City LWDA",
+      "count" : "559"
+    }, {
+      "item" : "Prince George's LWDA",
+      "count" : "556"
+    }, {
+      "item" : "Anne Arundel LWDA",
+      "count" : "505"
+    }, {
+      "item" : "Western Maryland LWDA",
+      "count" : "455"
+    }, {
+      "item" : "Susquehanna LWDA",
+      "count" : "449"
+    }, {
+      "item" : "Howard LWDA",
+      "count" : "446"
+    }, {
+      "item" : "Southern Maryland LWDA",
+      "count" : "439"
+    }, {
+      "item" : "Frederick LWDA",
+      "count" : "430"
+    }, {
+      "item" : "Lower Shore LWDA",
+      "count" : "403"
+    }, {
+      "item" : "Upper Shore LWDA",
+      "count" : "367"
+    }, {
+      "item" : "Carroll LWDA",
+      "count" : "310"
+    } ],
+    "smallest" : "Anne Arundel LWDA",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750630,
+  "name" : "Occupation Code",
+  "dataTypeName" : "text",
+  "description" : "These are from the U.S. Department of Labor Standard Occupation Codes",
+  "fieldName" : "occupation_code",
+  "position" : 3,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828083,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "53-7199",
+    "null" : "0",
+    "top" : [ {
+      "item" : "51-1011",
+      "count" : "14"
+    }, {
+      "item" : "39-0000",
+      "count" : "14"
+    }, {
+      "item" : "15-0000",
+      "count" : "14"
+    }, {
+      "item" : "47-2073",
+      "count" : "14"
+    }, {
+      "item" : "33-0000",
+      "count" : "14"
+    }, {
+      "item" : "11-1021",
+      "count" : "14"
+    }, {
+      "item" : "13-2051",
+      "count" : "14"
+    }, {
+      "item" : "43-5061",
+      "count" : "14"
+    }, {
+      "item" : "15-1231",
+      "count" : "14"
+    }, {
+      "item" : "53-3033",
+      "count" : "14"
+    }, {
+      "item" : "13-1041",
+      "count" : "14"
+    }, {
+      "item" : "11-9021",
+      "count" : "14"
+    }, {
+      "item" : "29-1122",
+      "count" : "14"
+    }, {
+      "item" : "11-2022",
+      "count" : "14"
+    }, {
+      "item" : "51-9061",
+      "count" : "14"
+    }, {
+      "item" : "17-2051",
+      "count" : "14"
+    }, {
+      "item" : "33-3051",
+      "count" : "14"
+    }, {
+      "item" : "27-3031",
+      "count" : "14"
+    }, {
+      "item" : "43-4171",
+      "count" : "14"
+    }, {
+      "item" : "49-1011",
+      "count" : "14"
+    } ],
+    "smallest" : "00-0000",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750629,
+  "name" : "Occupation Name",
+  "dataTypeName" : "text",
+  "description" : "The name of the occupation",
+  "fieldName" : "occupation_name",
+  "position" : 4,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828082,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "Zoologists and Wildlife Biologists",
+    "null" : "0",
+    "top" : [ {
+      "item" : "Inspectors, Testers, Sorters, Samplers, and Weighers",
+      "count" : "14"
+    }, {
+      "item" : "Sales Managers",
+      "count" : "14"
+    }, {
+      "item" : "Food Servers, Nonrestaurant",
+      "count" : "14"
+    }, {
+      "item" : "Transportation, Storage, and Distribution Managers",
+      "count" : "14"
+    }, {
+      "item" : "Human Resources Managers",
+      "count" : "14"
+    }, {
+      "item" : "Cooks, Institution and Cafeteria",
+      "count" : "14"
+    }, {
+      "item" : "Maintenance and Repair Workers, General",
+      "count" : "14"
+    }, {
+      "item" : "Environmental Scientists and Specialists, Including Health",
+      "count" : "14"
+    }, {
+      "item" : "Architectural and Engineering Managers",
+      "count" : "14"
+    }, {
+      "item" : "Recreation Workers",
+      "count" : "14"
+    }, {
+      "item" : "Construction Managers",
+      "count" : "14"
+    }, {
+      "item" : "Data Entry Keyers",
+      "count" : "14"
+    }, {
+      "item" : "Helpers--Installation, Maintenance, and Repair Workers",
+      "count" : "14"
+    }, {
+      "item" : "Community and Social Service Occupations",
+      "count" : "14"
+    }, {
+      "item" : "Operating Engineers and Other Construction Equipment Operators",
+      "count" : "14"
+    }, {
+      "item" : "Food Preparation Workers",
+      "count" : "14"
+    }, {
+      "item" : "Physicians, All Other",
+      "count" : "14"
+    }, {
+      "item" : "Bartenders",
+      "count" : "14"
+    }, {
+      "item" : "Heating, Air Conditioning, and Refrigeration Mechanics and Installers",
+      "count" : "14"
+    }, {
+      "item" : "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+      "count" : "14"
+    } ],
+    "smallest" : "Accountants and Auditors",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750628,
+  "name" : "Occupation Group",
+  "dataTypeName" : "text",
+  "description" : "The options are total for statewide, major for the larger Standard Occupation Code (SOC) group, and detailed for the SOC below major in the hierarchy of SOC codes.",
+  "fieldName" : "occupation_group",
+  "position" : 5,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828081,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "total",
+    "null" : "0",
+    "top" : [ {
+      "item" : "detailed",
+      "count" : "5404"
+    }, {
+      "item" : "minor",
+      "count" : "1088"
+    }, {
+      "item" : "major",
+      "count" : "308"
+    }, {
+      "item" : "total",
+      "count" : "14"
+    } ],
+    "smallest" : "detailed",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750626,
+  "name" : "Employment",
+  "dataTypeName" : "number",
+  "description" : "The count of people employed in Maryland ",
+  "fieldName" : "employment",
+  "position" : 6,
+  "renderTypeName" : "number",
+  "tableColumnId" : 165828080,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "2746300",
+    "null" : "0",
+    "top" : [ {
+      "item" : "40",
+      "count" : "324"
+    }, {
+      "item" : "50",
+      "count" : "240"
+    }, {
+      "item" : "60",
+      "count" : "233"
+    }, {
+      "item" : "90",
+      "count" : "198"
+    }, {
+      "item" : "80",
+      "count" : "188"
+    }, {
+      "item" : "70",
+      "count" : "185"
+    }, {
+      "item" : "30",
+      "count" : "153"
+    }, {
+      "item" : "120",
+      "count" : "151"
+    }, {
+      "item" : "110",
+      "count" : "145"
+    }, {
+      "item" : "130",
+      "count" : "145"
+    }, {
+      "item" : "100",
+      "count" : "141"
+    }, {
+      "item" : "150",
+      "count" : "134"
+    }, {
+      "item" : "170",
+      "count" : "120"
+    }, {
+      "item" : "140",
+      "count" : "117"
+    }, {
+      "item" : "200",
+      "count" : "88"
+    }, {
+      "item" : "160",
+      "count" : "86"
+    }, {
+      "item" : "180",
+      "count" : "84"
+    }, {
+      "item" : "230",
+      "count" : "78"
+    }, {
+      "item" : "240",
+      "count" : "74"
+    }, {
+      "item" : "210",
+      "count" : "74"
+    } ],
+    "smallest" : "30",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "decimalSeparator" : ".",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750625,
+  "name" : "Hourly Mean Wage",
+  "dataTypeName" : "text",
+  "description" : "The hourly mean (average) wage",
+  "fieldName" : "hourly_mean_wage",
+  "position" : 7,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828079,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "302"
+    }, {
+      "item" : "$25.52",
+      "count" : "8"
+    }, {
+      "item" : "$32.75",
+      "count" : "8"
+    }, {
+      "item" : "$19.15",
+      "count" : "8"
+    }, {
+      "item" : "$27.56",
+      "count" : "7"
+    }, {
+      "item" : "$25.43",
+      "count" : "7"
+    }, {
+      "item" : "$35.63",
+      "count" : "7"
+    }, {
+      "item" : "$20.64",
+      "count" : "7"
+    }, {
+      "item" : "$21.00",
+      "count" : "7"
+    }, {
+      "item" : "$19.04",
+      "count" : "6"
+    }, {
+      "item" : "$30.43",
+      "count" : "6"
+    }, {
+      "item" : "$17.71",
+      "count" : "6"
+    }, {
+      "item" : "$23.01",
+      "count" : "6"
+    }, {
+      "item" : "$28.49",
+      "count" : "6"
+    }, {
+      "item" : "$17.06",
+      "count" : "6"
+    }, {
+      "item" : "$19.39",
+      "count" : "6"
+    }, {
+      "item" : "$24.76",
+      "count" : "6"
+    }, {
+      "item" : "$17.84",
+      "count" : "6"
+    }, {
+      "item" : "$20.72",
+      "count" : "6"
+    }, {
+      "item" : "$18.26",
+      "count" : "6"
+    } ],
+    "smallest" : "$100.33",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750624,
+  "name" : "Annual  Mean Wage",
+  "dataTypeName" : "text",
+  "description" : "The annual mean (average) wage",
+  "fieldName" : "annual_mean_wage",
+  "position" : 8,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828078,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "11"
+    }, {
+      "item" : "$61,440",
+      "count" : "4"
+    }, {
+      "item" : "$42,925",
+      "count" : "4"
+    }, {
+      "item" : "$68,680",
+      "count" : "3"
+    }, {
+      "item" : "$80,428",
+      "count" : "3"
+    }, {
+      "item" : "$68,762",
+      "count" : "3"
+    }, {
+      "item" : "$45,620",
+      "count" : "3"
+    }, {
+      "item" : "$49,910",
+      "count" : "3"
+    }, {
+      "item" : "$80,874",
+      "count" : "3"
+    }, {
+      "item" : "$45,240",
+      "count" : "3"
+    }, {
+      "item" : "$58,330",
+      "count" : "3"
+    }, {
+      "item" : "$60,390",
+      "count" : "3"
+    }, {
+      "item" : "$66,592",
+      "count" : "3"
+    }, {
+      "item" : "$49,160",
+      "count" : "3"
+    }, {
+      "item" : "$53,086",
+      "count" : "3"
+    }, {
+      "item" : "$85,580",
+      "count" : "3"
+    }, {
+      "item" : "$48,700",
+      "count" : "3"
+    }, {
+      "item" : "$54,799",
+      "count" : "3"
+    }, {
+      "item" : "$73,169",
+      "count" : "3"
+    }, {
+      "item" : "$45,885",
+      "count" : "2"
+    } ],
+    "smallest" : "$100,051",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750516,
+  "name" : "Hourly Entry Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_entry_wage",
+  "position" : 9,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828028,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$15.00",
+      "count" : "344"
+    }, {
+      "item" : "C",
+      "count" : "299"
+    }, {
+      "item" : "$15.01",
+      "count" : "27"
+    }, {
+      "item" : "$15.02",
+      "count" : "22"
+    }, {
+      "item" : "$15.03",
+      "count" : "22"
+    }, {
+      "item" : "$15.06",
+      "count" : "16"
+    }, {
+      "item" : "$15.05",
+      "count" : "15"
+    }, {
+      "item" : "$15.07",
+      "count" : "15"
+    }, {
+      "item" : "$15.09",
+      "count" : "13"
+    }, {
+      "item" : "$18.86",
+      "count" : "13"
+    }, {
+      "item" : "$16.71",
+      "count" : "12"
+    }, {
+      "item" : "$15.08",
+      "count" : "12"
+    }, {
+      "item" : "$17.09",
+      "count" : "12"
+    }, {
+      "item" : "$15.52",
+      "count" : "12"
+    }, {
+      "item" : "$15.76",
+      "count" : "11"
+    }, {
+      "item" : "$15.50",
+      "count" : "11"
+    }, {
+      "item" : "$16.66",
+      "count" : "11"
+    }, {
+      "item" : "$16.10",
+      "count" : "11"
+    }, {
+      "item" : "$18.33",
+      "count" : "11"
+    }, {
+      "item" : "$16.25",
+      "count" : "11"
+    } ],
+    "smallest" : "$102.68",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750541,
+  "name" : "Annual Entry Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_entry_wage",
+  "position" : 10,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828053,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$31,200",
+      "count" : "331"
+    }, {
+      "item" : "C",
+      "count" : "8"
+    }, {
+      "item" : "$31,201",
+      "count" : "7"
+    }, {
+      "item" : "$31,210",
+      "count" : "5"
+    }, {
+      "item" : "$31,244",
+      "count" : "5"
+    }, {
+      "item" : "$31,205",
+      "count" : "5"
+    }, {
+      "item" : "$31,250",
+      "count" : "5"
+    }, {
+      "item" : "$35,770",
+      "count" : "4"
+    }, {
+      "item" : "$59,740",
+      "count" : "4"
+    }, {
+      "item" : "$31,220",
+      "count" : "4"
+    }, {
+      "item" : "$31,270",
+      "count" : "4"
+    }, {
+      "item" : "$31,214",
+      "count" : "4"
+    }, {
+      "item" : "$31,202",
+      "count" : "4"
+    }, {
+      "item" : "$52,345",
+      "count" : "3"
+    }, {
+      "item" : "$46,501",
+      "count" : "3"
+    }, {
+      "item" : "$31,204",
+      "count" : "3"
+    }, {
+      "item" : "$43,420",
+      "count" : "3"
+    }, {
+      "item" : "$39,890",
+      "count" : "3"
+    }, {
+      "item" : "$44,340",
+      "count" : "3"
+    }, {
+      "item" : "$31,253",
+      "count" : "3"
+    } ],
+    "smallest" : "$100,001",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750520,
+  "name" : "Hourly Experience Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_experience_wage",
+  "position" : 11,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828032,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "322"
+    }, {
+      "item" : "$23.16",
+      "count" : "8"
+    }, {
+      "item" : "$21.87",
+      "count" : "7"
+    }, {
+      "item" : "$27.03",
+      "count" : "7"
+    }, {
+      "item" : "$27.18",
+      "count" : "7"
+    }, {
+      "item" : "$24.12",
+      "count" : "6"
+    }, {
+      "item" : "$22.67",
+      "count" : "6"
+    }, {
+      "item" : "$26.16",
+      "count" : "6"
+    }, {
+      "item" : "$25.02",
+      "count" : "6"
+    }, {
+      "item" : "$31.91",
+      "count" : "6"
+    }, {
+      "item" : "$41.09",
+      "count" : "6"
+    }, {
+      "item" : "$32.69",
+      "count" : "6"
+    }, {
+      "item" : "$22.65",
+      "count" : "6"
+    }, {
+      "item" : "$25.35",
+      "count" : "6"
+    }, {
+      "item" : "$27.15",
+      "count" : "6"
+    }, {
+      "item" : "$23.72",
+      "count" : "6"
+    }, {
+      "item" : "$19.40",
+      "count" : "6"
+    }, {
+      "item" : "$30.02",
+      "count" : "6"
+    }, {
+      "item" : "$24.43",
+      "count" : "6"
+    }, {
+      "item" : "$38.54",
+      "count" : "5"
+    } ],
+    "smallest" : "$100.06",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750546,
+  "name" : "Annual Experience Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_experience_wage",
+  "position" : 12,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828057,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "31"
+    }, {
+      "item" : "$84,826",
+      "count" : "4"
+    }, {
+      "item" : "$34,225",
+      "count" : "3"
+    }, {
+      "item" : "$97,458",
+      "count" : "3"
+    }, {
+      "item" : "$53,678",
+      "count" : "3"
+    }, {
+      "item" : "$60,535",
+      "count" : "3"
+    }, {
+      "item" : "$39,030",
+      "count" : "3"
+    }, {
+      "item" : "$37,301",
+      "count" : "3"
+    }, {
+      "item" : "$77,194",
+      "count" : "3"
+    }, {
+      "item" : "$71,824",
+      "count" : "2"
+    }, {
+      "item" : "$64,537",
+      "count" : "2"
+    }, {
+      "item" : "$40,870",
+      "count" : "2"
+    }, {
+      "item" : "$96,300",
+      "count" : "2"
+    }, {
+      "item" : "$63,510",
+      "count" : "2"
+    }, {
+      "item" : "$94,225",
+      "count" : "2"
+    }, {
+      "item" : "$96,050",
+      "count" : "2"
+    }, {
+      "item" : "$44,516",
+      "count" : "2"
+    }, {
+      "item" : "$111,400",
+      "count" : "2"
+    }, {
+      "item" : "$91,400",
+      "count" : "2"
+    }, {
+      "item" : "$35,920",
+      "count" : "2"
+    } ],
+    "smallest" : "$100,021",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750524,
+  "name" : "Hourly 10th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_10th_percentile",
+  "position" : 13,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828036,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$15.00",
+      "count" : "1084"
+    }, {
+      "item" : "C",
+      "count" : "302"
+    }, {
+      "item" : "$17.00",
+      "count" : "25"
+    }, {
+      "item" : "$15.15",
+      "count" : "17"
+    }, {
+      "item" : "$18.00",
+      "count" : "16"
+    }, {
+      "item" : "$17.91",
+      "count" : "16"
+    }, {
+      "item" : "$19.23",
+      "count" : "16"
+    }, {
+      "item" : "$25.00",
+      "count" : "15"
+    }, {
+      "item" : "$16.86",
+      "count" : "15"
+    }, {
+      "item" : "$21.70",
+      "count" : "14"
+    }, {
+      "item" : "$16.64",
+      "count" : "14"
+    }, {
+      "item" : "$26.88",
+      "count" : "14"
+    }, {
+      "item" : "$16.05",
+      "count" : "14"
+    }, {
+      "item" : "$16.91",
+      "count" : "13"
+    }, {
+      "item" : "$15.16",
+      "count" : "13"
+    }, {
+      "item" : "$15.26",
+      "count" : "13"
+    }, {
+      "item" : "$39.79",
+      "count" : "13"
+    }, {
+      "item" : "$15.29",
+      "count" : "12"
+    }, {
+      "item" : "$23.22",
+      "count" : "12"
+    }, {
+      "item" : "$16.71",
+      "count" : "12"
+    } ],
+    "smallest" : "$100.84",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750549,
+  "name" : "Annual 10th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_10th_percentile",
+  "position" : 14,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828060,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$31,200",
+      "count" : "1129"
+    }, {
+      "item" : "$31,508",
+      "count" : "13"
+    }, {
+      "item" : "$55,910",
+      "count" : "12"
+    }, {
+      "item" : "C",
+      "count" : "11"
+    }, {
+      "item" : "$82,763",
+      "count" : "11"
+    }, {
+      "item" : "$39,990",
+      "count" : "10"
+    }, {
+      "item" : "$33,790",
+      "count" : "10"
+    }, {
+      "item" : "$47,840",
+      "count" : "10"
+    }, {
+      "item" : "$37,440",
+      "count" : "10"
+    }, {
+      "item" : "$52,000",
+      "count" : "10"
+    }, {
+      "item" : "$35,360",
+      "count" : "9"
+    }, {
+      "item" : "$35,231",
+      "count" : "7"
+    }, {
+      "item" : "$32,056",
+      "count" : "7"
+    }, {
+      "item" : "$33,280",
+      "count" : "7"
+    }, {
+      "item" : "$34,606",
+      "count" : "7"
+    }, {
+      "item" : "$66,139",
+      "count" : "7"
+    }, {
+      "item" : "$51,435",
+      "count" : "6"
+    }, {
+      "item" : "$34,557",
+      "count" : "6"
+    }, {
+      "item" : "$61,549",
+      "count" : "6"
+    }, {
+      "item" : "$68,390",
+      "count" : "6"
+    } ],
+    "smallest" : "$100,183",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750528,
+  "name" : "Hourly 25th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_25th_percentile",
+  "position" : 15,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828040,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$15.00",
+      "count" : "488"
+    }, {
+      "item" : "C",
+      "count" : "311"
+    }, {
+      "item" : "$17.44",
+      "count" : "15"
+    }, {
+      "item" : "$16.00",
+      "count" : "14"
+    }, {
+      "item" : "$20.38",
+      "count" : "13"
+    }, {
+      "item" : "$23.23",
+      "count" : "13"
+    }, {
+      "item" : "$25.00",
+      "count" : "12"
+    }, {
+      "item" : "$26.88",
+      "count" : "12"
+    }, {
+      "item" : "$47.69",
+      "count" : "12"
+    }, {
+      "item" : "$24.00",
+      "count" : "12"
+    }, {
+      "item" : "$17.00",
+      "count" : "12"
+    }, {
+      "item" : "$17.12",
+      "count" : "12"
+    }, {
+      "item" : "$17.22",
+      "count" : "11"
+    }, {
+      "item" : "$17.30",
+      "count" : "11"
+    }, {
+      "item" : "$17.50",
+      "count" : "11"
+    }, {
+      "item" : "$16.94",
+      "count" : "11"
+    }, {
+      "item" : "$22.68",
+      "count" : "11"
+    }, {
+      "item" : "$18.24",
+      "count" : "11"
+    }, {
+      "item" : "$22.92",
+      "count" : "11"
+    }, {
+      "item" : "$18.99",
+      "count" : "11"
+    } ],
+    "smallest" : "$100.94",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750552,
+  "name" : "Annual 25th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_25th_percentile",
+  "position" : 16,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828063,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$31,200",
+      "count" : "508"
+    }, {
+      "item" : "C",
+      "count" : "20"
+    }, {
+      "item" : "$33,280",
+      "count" : "12"
+    }, {
+      "item" : "$52,000",
+      "count" : "10"
+    }, {
+      "item" : "$99,195",
+      "count" : "10"
+    }, {
+      "item" : "$39,990",
+      "count" : "7"
+    }, {
+      "item" : "$82,763",
+      "count" : "7"
+    }, {
+      "item" : "$47,840",
+      "count" : "7"
+    }, {
+      "item" : "$102,502",
+      "count" : "7"
+    }, {
+      "item" : "$42,390",
+      "count" : "6"
+    }, {
+      "item" : "$41,600",
+      "count" : "6"
+    }, {
+      "item" : "$36,273",
+      "count" : "5"
+    }, {
+      "item" : "$55,910",
+      "count" : "5"
+    }, {
+      "item" : "$56,160",
+      "count" : "5"
+    }, {
+      "item" : "$35,360",
+      "count" : "5"
+    }, {
+      "item" : "$50,055",
+      "count" : "5"
+    }, {
+      "item" : "$48,310",
+      "count" : "5"
+    }, {
+      "item" : "$55,594",
+      "count" : "5"
+    }, {
+      "item" : "$79,066",
+      "count" : "5"
+    }, {
+      "item" : "$45,710",
+      "count" : "5"
+    } ],
+    "smallest" : "$100,010",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750531,
+  "name" : "Hourly Median Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_median_wage",
+  "position" : 17,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828043,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "354"
+    }, {
+      "item" : "$15.00",
+      "count" : "113"
+    }, {
+      "item" : "$62.38",
+      "count" : "19"
+    }, {
+      "item" : "$25.00",
+      "count" : "16"
+    }, {
+      "item" : "$47.69",
+      "count" : "13"
+    }, {
+      "item" : "$31.87",
+      "count" : "12"
+    }, {
+      "item" : "$73.72",
+      "count" : "12"
+    }, {
+      "item" : "$16.67",
+      "count" : "12"
+    }, {
+      "item" : "$17.52",
+      "count" : "11"
+    }, {
+      "item" : "$49.28",
+      "count" : "10"
+    }, {
+      "item" : "$18.00",
+      "count" : "10"
+    }, {
+      "item" : "$17.44",
+      "count" : "10"
+    }, {
+      "item" : "$17.12",
+      "count" : "10"
+    }, {
+      "item" : "$29.99",
+      "count" : "9"
+    }, {
+      "item" : "$23.33",
+      "count" : "9"
+    }, {
+      "item" : "$50.87",
+      "count" : "9"
+    }, {
+      "item" : "$22.44",
+      "count" : "9"
+    }, {
+      "item" : "$26.88",
+      "count" : "9"
+    }, {
+      "item" : "$16.71",
+      "count" : "9"
+    }, {
+      "item" : "$28.00",
+      "count" : "9"
+    } ],
+    "smallest" : "$100.08",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750556,
+  "name" : "Annual Median Wage",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_median_wage",
+  "position" : 18,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828067,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "$31,200",
+      "count" : "115"
+    }, {
+      "item" : "C",
+      "count" : "64"
+    }, {
+      "item" : "$129,750",
+      "count" : "17"
+    }, {
+      "item" : "$153,338",
+      "count" : "12"
+    }, {
+      "item" : "$99,195",
+      "count" : "11"
+    }, {
+      "item" : "$52,000",
+      "count" : "9"
+    }, {
+      "item" : "$47,840",
+      "count" : "8"
+    }, {
+      "item" : "$105,810",
+      "count" : "8"
+    }, {
+      "item" : "$58,240",
+      "count" : "8"
+    }, {
+      "item" : "$33,280",
+      "count" : "8"
+    }, {
+      "item" : "$66,289",
+      "count" : "8"
+    }, {
+      "item" : "$34,665",
+      "count" : "7"
+    }, {
+      "item" : "$102,502",
+      "count" : "7"
+    }, {
+      "item" : "$82,763",
+      "count" : "7"
+    }, {
+      "item" : "$128,939",
+      "count" : "7"
+    }, {
+      "item" : "$133,682",
+      "count" : "7"
+    }, {
+      "item" : "$112,424",
+      "count" : "6"
+    }, {
+      "item" : "$153,317",
+      "count" : "6"
+    }, {
+      "item" : "$49,194",
+      "count" : "6"
+    }, {
+      "item" : "$162,614",
+      "count" : "6"
+    } ],
+    "smallest" : "$100,018",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750535,
+  "name" : "Hourly 75th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_75th_percentile",
+  "position" : 19,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828047,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "394"
+    }, {
+      "item" : "$92.25",
+      "count" : "31"
+    }, {
+      "item" : "$73.72",
+      "count" : "30"
+    }, {
+      "item" : "$87.12",
+      "count" : "24"
+    }, {
+      "item" : "$61.99",
+      "count" : "18"
+    }, {
+      "item" : "$66.16",
+      "count" : "16"
+    }, {
+      "item" : "$62.38",
+      "count" : "15"
+    }, {
+      "item" : "$64.27",
+      "count" : "14"
+    }, {
+      "item" : "$71.83",
+      "count" : "14"
+    }, {
+      "item" : "$60.49",
+      "count" : "13"
+    }, {
+      "item" : "$73.71",
+      "count" : "11"
+    }, {
+      "item" : "$80.42",
+      "count" : "11"
+    }, {
+      "item" : "$30.00",
+      "count" : "10"
+    }, {
+      "item" : "$15.00",
+      "count" : "10"
+    }, {
+      "item" : "$24.00",
+      "count" : "10"
+    }, {
+      "item" : "$75.95",
+      "count" : "10"
+    }, {
+      "item" : "$68.05",
+      "count" : "9"
+    }, {
+      "item" : "$37.10",
+      "count" : "9"
+    }, {
+      "item" : "$23.47",
+      "count" : "9"
+    }, {
+      "item" : "$38.78",
+      "count" : "9"
+    } ],
+    "smallest" : "$100.02",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750585,
+  "name" : "Annual 75th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_75th_percentile",
+  "position" : 20,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828071,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "107"
+    }, {
+      "item" : "$153,338",
+      "count" : "30"
+    }, {
+      "item" : "$191,880",
+      "count" : "29"
+    }, {
+      "item" : "$181,210",
+      "count" : "24"
+    }, {
+      "item" : "$128,939",
+      "count" : "18"
+    }, {
+      "item" : "$129,750",
+      "count" : "15"
+    }, {
+      "item" : "$137,613",
+      "count" : "14"
+    }, {
+      "item" : "$149,406",
+      "count" : "13"
+    }, {
+      "item" : "$133,682",
+      "count" : "13"
+    }, {
+      "item" : "$125,819",
+      "count" : "13"
+    }, {
+      "item" : "$157,976",
+      "count" : "10"
+    }, {
+      "item" : "$31,200",
+      "count" : "10"
+    }, {
+      "item" : "$153,317",
+      "count" : "8"
+    }, {
+      "item" : "$167,274",
+      "count" : "8"
+    }, {
+      "item" : "$145,475",
+      "count" : "8"
+    }, {
+      "item" : "$141,544",
+      "count" : "7"
+    }, {
+      "item" : "$121,888",
+      "count" : "7"
+    }, {
+      "item" : "$122,325",
+      "count" : "6"
+    }, {
+      "item" : "$107,578",
+      "count" : "6"
+    }, {
+      "item" : "$109,117",
+      "count" : "6"
+    } ],
+    "smallest" : "$100,003",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+}, {
+  "id" : 627750538,
+  "name" : "Hourly 90th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "hourly_90th_percentile",
+  "position" : 21,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828050,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "519"
+    }, {
+      "item" : "$92.25",
+      "count" : "90"
+    }, {
+      "item" : "$87.12",
+      "count" : "40"
+    }, {
+      "item" : "$73.72",
+      "count" : "39"
+    }, {
+      "item" : "$80.42",
+      "count" : "17"
+    }, {
+      "item" : "$38.70",
+      "count" : "16"
+    }, {
+      "item" : "$64.27",
+      "count" : "15"
+    }, {
+      "item" : "$71.83",
+      "count" : "12"
+    }, {
+      "item" : "$68.05",
+      "count" : "11"
+    }, {
+      "item" : "$61.99",
+      "count" : "11"
+    }, {
+      "item" : "$110.61",
+      "count" : "11"
+    }, {
+      "item" : "$66.16",
+      "count" : "10"
+    }, {
+      "item" : "$34.95",
+      "count" : "9"
+    }, {
+      "item" : "$91.96",
+      "count" : "9"
+    }, {
+      "item" : "$69.94",
+      "count" : "9"
+    }, {
+      "item" : "$51.86",
+      "count" : "8"
+    }, {
+      "item" : "$28.84",
+      "count" : "8"
+    }, {
+      "item" : "$22.49",
+      "count" : "8"
+    }, {
+      "item" : "$25.00",
+      "count" : "8"
+    }, {
+      "item" : "$27.10",
+      "count" : "8"
+    } ],
+    "smallest" : "$100.20",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : { }
+}, {
+  "id" : 627750621,
+  "name" : "Annual 90th Percentile",
+  "dataTypeName" : "text",
+  "description" : "",
+  "fieldName" : "annual_90th_percentile",
+  "position" : 22,
+  "renderTypeName" : "text",
+  "tableColumnId" : 165828075,
+  "cachedContents" : {
+    "non_null" : "6814",
+    "largest" : "C",
+    "null" : "0",
+    "top" : [ {
+      "item" : "C",
+      "count" : "239"
+    }, {
+      "item" : "$191,880",
+      "count" : "90"
+    }, {
+      "item" : "$181,210",
+      "count" : "40"
+    }, {
+      "item" : "$153,338",
+      "count" : "34"
+    }, {
+      "item" : "$167,274",
+      "count" : "14"
+    }, {
+      "item" : "$230,069",
+      "count" : "11"
+    }, {
+      "item" : "$80,496",
+      "count" : "10"
+    }, {
+      "item" : "$133,682",
+      "count" : "10"
+    }, {
+      "item" : "$137,613",
+      "count" : "10"
+    }, {
+      "item" : "$141,544",
+      "count" : "9"
+    }, {
+      "item" : "$128,939",
+      "count" : "9"
+    }, {
+      "item" : "$191,277",
+      "count" : "9"
+    }, {
+      "item" : "$149,406",
+      "count" : "9"
+    }, {
+      "item" : "$145,475",
+      "count" : "8"
+    }, {
+      "item" : "$52,000",
+      "count" : "8"
+    }, {
+      "item" : "$129,750",
+      "count" : "7"
+    }, {
+      "item" : "$107,867",
+      "count" : "7"
+    }, {
+      "item" : "$107,578",
+      "count" : "6"
+    }, {
+      "item" : "$59,981",
+      "count" : "5"
+    }, {
+      "item" : "$75,296",
+      "count" : "5"
+    } ],
+    "smallest" : "$100,008",
+    "count" : "6814",
+    "cardinality" : "6814"
+  },
+  "format" : {
+    "precisionStyle" : "currency",
+    "decimalSeparator" : ".",
+    "currencyStyle" : "USD",
+    "groupSeparator" : ","
+  }
+} ]

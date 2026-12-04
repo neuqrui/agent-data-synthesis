@@ -1,0 +1,788 @@
+[ {
+  "id" : 614420636,
+  "name" : "the_geom",
+  "dataTypeName" : "point",
+  "fieldName" : "the_geom",
+  "position" : 1,
+  "renderTypeName" : "point",
+  "tableColumnId" : 160226956,
+  "cachedContents" : {
+    "non_null" : "2",
+    "null" : "0",
+    "top" : [ {
+      "item" : {
+        "coordinates" : [ -75.950653600285, 39.626383199994 ],
+        "type" : "Point"
+      },
+      "count" : "1"
+    }, {
+      "item" : {
+        "coordinates" : [ -77.785912400376, 39.629569700105 ],
+        "type" : "Point"
+      },
+      "count" : "1"
+    } ],
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420637,
+  "name" : "GIS Object ID",
+  "dataTypeName" : "number",
+  "fieldName" : "objectid",
+  "position" : 2,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226957,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "2",
+    "null" : "0",
+    "top" : [ {
+      "item" : "1",
+      "count" : "1"
+    }, {
+      "item" : "2",
+      "count" : "1"
+    } ],
+    "smallest" : "1",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420638,
+  "name" : "Alternative Fuel Type",
+  "dataTypeName" : "text",
+  "fieldName" : "fuel_type_code",
+  "position" : 3,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226958,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "LNG",
+    "null" : "0",
+    "top" : [ {
+      "item" : "LNG",
+      "count" : "2"
+    } ],
+    "smallest" : "LNG",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420639,
+  "name" : "Station Name",
+  "dataTypeName" : "text",
+  "fieldName" : "station_name",
+  "position" : 4,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226959,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "Clean Energy - Northeast Flying J #784",
+    "null" : "0",
+    "top" : [ {
+      "item" : "Clean Energy - Hagerstown Pilot  #179",
+      "count" : "1"
+    }, {
+      "item" : "Clean Energy - Northeast Flying J #784",
+      "count" : "1"
+    } ],
+    "smallest" : "Clean Energy - Hagerstown Pilot  #179",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420640,
+  "name" : "Street Address",
+  "dataTypeName" : "text",
+  "fieldName" : "street_address",
+  "position" : 5,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226960,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "1 Center Dr",
+    "null" : "0",
+    "top" : [ {
+      "item" : "1 Center Dr",
+      "count" : "1"
+    }, {
+      "item" : "16921 Halfway Blvd",
+      "count" : "1"
+    } ],
+    "smallest" : "16921 Halfway Blvd",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420641,
+  "name" : "Intersection Information",
+  "dataTypeName" : "text",
+  "fieldName" : "intersection_directions",
+  "position" : 6,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226961,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "I-95 Exit 100",
+    "null" : "0",
+    "top" : [ {
+      "item" : "I-81, Exit 5B",
+      "count" : "1"
+    }, {
+      "item" : "I-95 Exit 100",
+      "count" : "1"
+    } ],
+    "smallest" : "I-81, Exit 5B",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420642,
+  "name" : "City",
+  "dataTypeName" : "text",
+  "fieldName" : "city",
+  "position" : 7,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226962,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "Northeast",
+    "null" : "0",
+    "top" : [ {
+      "item" : "Northeast",
+      "count" : "1"
+    }, {
+      "item" : "Hagerstown",
+      "count" : "1"
+    } ],
+    "smallest" : "Hagerstown",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420643,
+  "name" : "State",
+  "dataTypeName" : "text",
+  "fieldName" : "state",
+  "position" : 8,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226963,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "MD",
+    "null" : "0",
+    "top" : [ {
+      "item" : "MD",
+      "count" : "2"
+    } ],
+    "smallest" : "MD",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420644,
+  "name" : "ZIP Code",
+  "dataTypeName" : "text",
+  "fieldName" : "zip",
+  "position" : 9,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226964,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "21901",
+    "null" : "0",
+    "top" : [ {
+      "item" : "21740",
+      "count" : "1"
+    }, {
+      "item" : "21901",
+      "count" : "1"
+    } ],
+    "smallest" : "21740",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420645,
+  "name" : "ZIP Plus4 Information",
+  "dataTypeName" : "text",
+  "fieldName" : "plus4",
+  "position" : 10,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226965,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420646,
+  "name" : "Phone Number",
+  "dataTypeName" : "text",
+  "fieldName" : "station_phone",
+  "position" : 11,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226966,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "866-809-4869",
+    "null" : "0",
+    "top" : [ {
+      "item" : "866-809-4869",
+      "count" : "2"
+    } ],
+    "smallest" : "866-809-4869",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420647,
+  "name" : "Status Code",
+  "dataTypeName" : "text",
+  "fieldName" : "status_code",
+  "position" : 12,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226967,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "P",
+    "null" : "0",
+    "top" : [ {
+      "item" : "P",
+      "count" : "2"
+    } ],
+    "smallest" : "P",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420648,
+  "name" : "Date Expected to Open",
+  "dataTypeName" : "date",
+  "fieldName" : "expected_date",
+  "position" : 13,
+  "renderTypeName" : "date",
+  "tableColumnId" : 160226968,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "2016-12-15T00:00:00.000Z",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2016-06-15T00:00:00.000Z",
+      "count" : "1"
+    }, {
+      "item" : "2016-12-15T00:00:00.000Z",
+      "count" : "1"
+    } ],
+    "smallest" : "2016-06-15T00:00:00.000Z",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420649,
+  "name" : "Groups with Access",
+  "dataTypeName" : "text",
+  "fieldName" : "groups_with_access_code",
+  "position" : 14,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226969,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "PLANNED - not yet accessible (Public - Credit card at all times)",
+    "null" : "0",
+    "top" : [ {
+      "item" : "PLANNED - not yet accessible (Public - Credit card at all times)",
+      "count" : "1"
+    }, {
+      "item" : "PLANNED - not yet accessible (Public - Card key at all times)",
+      "count" : "1"
+    } ],
+    "smallest" : "PLANNED - not yet accessible (Public - Card key at all times)",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420650,
+  "name" : "Hours of Operation",
+  "dataTypeName" : "text",
+  "fieldName" : "access_days_time",
+  "position" : 15,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226970,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "24 hours daily; call 866-809-4869 for required Clean Energy card",
+    "null" : "0",
+    "top" : [ {
+      "item" : "24 hours daily; call 866-809-4869 for required Clean Energy card",
+      "count" : "1"
+    }, {
+      "item" : "24 hours daily; call 866-809-4869 for Clean Energy card",
+      "count" : "1"
+    } ],
+    "smallest" : "24 hours daily; call 866-809-4869 for Clean Energy card",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420651,
+  "name" : "Payments Accepted",
+  "dataTypeName" : "text",
+  "fieldName" : "cards_accepted",
+  "position" : 16,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226971,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "CleanEnergy",
+    "null" : "0",
+    "top" : [ {
+      "item" : "A D M V CleanEnergy FuelMan Voyager Wright_Exp Comdata EFS Speedway Tchek TCH",
+      "count" : "1"
+    }, {
+      "item" : "CleanEnergy",
+      "count" : "1"
+    } ],
+    "smallest" : "A D M V CleanEnergy FuelMan Voyager Wright_Exp Comdata EFS Speedway Tchek TCH",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420652,
+  "name" : "Biodiesel Blends",
+  "dataTypeName" : "text",
+  "fieldName" : "bd_blends",
+  "position" : 17,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226972,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420653,
+  "name" : "CNG Dispensing Capability",
+  "dataTypeName" : "text",
+  "fieldName" : "ng_fill_type_code",
+  "position" : 18,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226973,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420654,
+  "name" : "CNG PSI Pressures",
+  "dataTypeName" : "number",
+  "fieldName" : "ng_psi",
+  "position" : 19,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226974,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420655,
+  "name" : "Number of Level 1 EVSE Outlets",
+  "dataTypeName" : "number",
+  "fieldName" : "ev_level1_evse_num",
+  "position" : 20,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226975,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420656,
+  "name" : "Number of EVSE Level 2 Outlets",
+  "dataTypeName" : "number",
+  "fieldName" : "ev_level2_evse_num",
+  "position" : 21,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226976,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420657,
+  "name" : "Number of DC Fast Chargers",
+  "dataTypeName" : "number",
+  "fieldName" : "ev_dc_fast_count",
+  "position" : 22,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226977,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420658,
+  "name" : "Number of Other EVSE Connectors",
+  "dataTypeName" : "text",
+  "fieldName" : "ev_other_info",
+  "position" : 23,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226978,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420659,
+  "name" : "Name of EVSE Network",
+  "dataTypeName" : "text",
+  "fieldName" : "ev_network",
+  "position" : 24,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226979,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420660,
+  "name" : "URL of EVSE Network",
+  "dataTypeName" : "text",
+  "fieldName" : "ev_network_web",
+  "position" : 25,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226980,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420661,
+  "name" : "Accuracy Level of Station Coordinates",
+  "dataTypeName" : "text",
+  "fieldName" : "geocode_status",
+  "position" : 26,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226981,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "200-8",
+    "null" : "0",
+    "top" : [ {
+      "item" : "200-8",
+      "count" : "2"
+    } ],
+    "smallest" : "200-8",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420662,
+  "name" : "Latitude",
+  "dataTypeName" : "number",
+  "fieldName" : "latitude",
+  "position" : 27,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226982,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "39.6295697",
+    "null" : "0",
+    "top" : [ {
+      "item" : "39.6295697",
+      "count" : "1"
+    }, {
+      "item" : "39.6263832",
+      "count" : "1"
+    } ],
+    "smallest" : "39.6263832",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420663,
+  "name" : "Longitude",
+  "dataTypeName" : "number",
+  "fieldName" : "longitude",
+  "position" : 28,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226983,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "-75.9506536",
+    "null" : "0",
+    "top" : [ {
+      "item" : "-75.9506536",
+      "count" : "1"
+    }, {
+      "item" : "-77.7859124",
+      "count" : "1"
+    } ],
+    "smallest" : "-77.7859124",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420664,
+  "name" : "Date Station Details Last Confirmed",
+  "dataTypeName" : "date",
+  "fieldName" : "date_last_confirmed",
+  "position" : 29,
+  "renderTypeName" : "date",
+  "tableColumnId" : 160226984,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "2016-01-07T00:00:00.000Z",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2016-01-07T00:00:00.000Z",
+      "count" : "2"
+    } ],
+    "smallest" : "2016-01-07T00:00:00.000Z",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420665,
+  "name" : "Station ID",
+  "dataTypeName" : "number",
+  "fieldName" : "id",
+  "position" : 30,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226985,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "63663",
+    "null" : "0",
+    "top" : [ {
+      "item" : "63663",
+      "count" : "1"
+    }, {
+      "item" : "43631",
+      "count" : "1"
+    } ],
+    "smallest" : "43631",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420666,
+  "name" : "Time Station Details Last Updated",
+  "dataTypeName" : "text",
+  "fieldName" : "updated_at",
+  "position" : 31,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226986,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "2016-06-20 18:39:01 UTC",
+    "null" : "0",
+    "top" : [ {
+      "item" : "2016-01-13 18:01:03 UTC",
+      "count" : "1"
+    }, {
+      "item" : "2016-06-20 18:39:01 UTC",
+      "count" : "1"
+    } ],
+    "smallest" : "2016-01-13 18:01:03 UTC",
+    "count" : "2",
+    "cardinality" : "2"
+  },
+  "format" : { }
+}, {
+  "id" : 614420667,
+  "name" : "Owner Type",
+  "dataTypeName" : "text",
+  "fieldName" : "owner_type_code",
+  "position" : 32,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226987,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "P",
+    "null" : "0",
+    "top" : [ {
+      "item" : "P",
+      "count" : "2"
+    } ],
+    "smallest" : "P",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420668,
+  "name" : "Federal Agency that Owns Station (Coded)",
+  "dataTypeName" : "number",
+  "fieldName" : "federal_agency_id",
+  "position" : 33,
+  "renderTypeName" : "number",
+  "tableColumnId" : 160226988,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420669,
+  "name" : "Federal Agency that Owns Station",
+  "dataTypeName" : "text",
+  "fieldName" : "federal_agency_name",
+  "position" : 34,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226989,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420670,
+  "name" : "Date Opened",
+  "dataTypeName" : "date",
+  "fieldName" : "open_date",
+  "position" : 35,
+  "renderTypeName" : "date",
+  "tableColumnId" : 160226990,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420671,
+  "name" : "Station URL",
+  "dataTypeName" : "text",
+  "fieldName" : "hydrogen_status_link",
+  "position" : 36,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226991,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420672,
+  "name" : "NG Vehicle Class",
+  "dataTypeName" : "text",
+  "fieldName" : "ng_vehicle_class",
+  "position" : 37,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226992,
+  "cachedContents" : {
+    "non_null" : "2",
+    "largest" : "HD",
+    "null" : "0",
+    "top" : [ {
+      "item" : "HD",
+      "count" : "2"
+    } ],
+    "smallest" : "HD",
+    "count" : "2",
+    "cardinality" : "1"
+  },
+  "format" : { }
+}, {
+  "id" : 614420673,
+  "name" : "LPG Primary",
+  "dataTypeName" : "text",
+  "fieldName" : "lpg_primary",
+  "position" : 38,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226993,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420674,
+  "name" : "E85 Blender Pump",
+  "dataTypeName" : "text",
+  "fieldName" : "e85_blender_pump",
+  "position" : 39,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226994,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+}, {
+  "id" : 614420675,
+  "name" : "EVSE Connector Types",
+  "dataTypeName" : "text",
+  "fieldName" : "ev_connector_types",
+  "position" : 40,
+  "renderTypeName" : "text",
+  "tableColumnId" : 160226995,
+  "cachedContents" : {
+    "non_null" : "0",
+    "null" : "2",
+    "count" : "2",
+    "cardinality" : "0"
+  },
+  "format" : { }
+} ]

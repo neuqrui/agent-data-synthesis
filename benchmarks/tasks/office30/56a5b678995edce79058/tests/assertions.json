@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "hybrid_weights": { "programmatic": 0.85, "rubric": 0.15 },
+  "assertions": [
+    {
+      "id": "reg_exists",
+      "type": "file_exists",
+      "path": "dmss_resource_register.json",
+      "min_bytes": 20000,
+      "valid_format": true,
+      "description": "The normalised resource register JSON exists and is non-trivial in size."
+    },
+    {
+      "id": "memo_exists",
+      "type": "file_exists",
+      "path": "dmss_findings_memo.md",
+      "min_bytes": 2000,
+      "valid_format": true,
+      "description": "The findings memo exists."
+    },
+    {
+      "id": "script_exists",
+      "type": "file_exists",
+      "path": "audit_dmss.py",
+      "min_bytes": 1000,
+      "valid_format": true,
+      "description": "The audit script exists."
+    },
+    {
+      "id": "memo_sections",
+      "type": "doc_sections_in_order",
+      "file": "dmss_findings_memo.md",
+      "sections": [
+        "Purpose",
+        "Scope and method",
+        "Entity reconciliation",
+        "Tier mapping and the gap",
+        "Discrepancies found in the review",
+        "Authority rules",
+        "Limitations"
+      ],
+      "description": "The memo carries the seven required headings in the required order."
+    },
+    {
+      "id": "memo_47_to_42_9",
+      "type": "doc_contains_metric",
+      "file": "dmss_findings_memo.md",
+      "value": "42.9",
+      "abs_tol": 0.05,
+      "near_keywords": ["47"],
+      "description": "The memo recomputes the 9/21 brochure figure to 42.9% against the review's stated 47%."
+    },
+    {
+      "id": "memo_34_to_34_7",
+      "type": "doc_contains_metric",
+      "file": "dmss_findings_memo.md",
+      "value": "34.7",
+      "abs_tol": 0.05,
+      "near_keywords": ["34"],
+      "description": "The memo recomputes the 41/118 response rate to 34.7% against the review's stated 34%."
+    },
+    {
+      "id": "memo_42_vs_41",
+      "type": "doc_contains_metric",
+      "file": "dmss_findings_memo.md",
+      "value": "42",
+      "abs_tol": 0.05,
+      "near_keywords": ["41"],
+      "description": "The memo flags that the e-survey breakdown sums to 42 against the stated total of 41."
+    },
+    {
+      "id": "memo_underserved_specialist",
+      "type": "doc_contains_all",
+      "file": "dmss_findings_memo.md",
+      "patterns": ["specialist", "underserved"],
+      "description": "The memo names the specialist tier as the underserved tier."
+    },
+    {
+      "id": "memo_section_numbering",
+      "type": "doc_contains_all",
+      "file": "dmss_findings_memo.md",
+      "patterns": ["section 5", "section 8"],
+      "description": "The memo records the review's top-level numbering jumping from section 5 to section 8 (no section 6 or 7)."
+    },
+    {
+      "id": "memo_entity_variants",
+      "type": "doc_contains_all",
+      "file": "dmss_findings_memo.md",
+      "patterns": [
+        "ATD 4th World",
+        "Child Poverty Action Group",
+        "CPAG",
+        "Centre for Excellence and Outcomes",
+        "C4EO",
+        "Improvement and Development Agency",
+        "Turn2Us",
+        "National Energy Action",
+        "Day Care Trust"
+      ],
+      "description": "The memo reconciles all seven entity-variant families across the two files."
+    },
+    {
+      "id": "reg_section_one_orgs",
+      "type": "doc_contains_all",
+      "file": "dmss_resource_register.json",
+      "patterns": [
+        "ATD Fourth World",
+        "Capacity",
+        "Child Poverty Action Group",
+        "Child Poverty Solutions Wales",
+        "Church Action on Poverty",
+        "Citizens Advice",
+        "Daycare Trust",
+        "Gingerbread",
+        "Inclusion",
+        "National Energy Action",
+        "Reading Local Authority",
+        "SCIE",
+        "Shelter",
+        "TAC",
+        "Tameside",
+        "Turn2us"
+      ],
+      "description": "The register carries all 16 section-one organisations under canonical names."
+    },
+    {
+      "id": "reg_section_two_orgs",
+      "type": "doc_contains_all",
+      "file": "dmss_resource_register.json",
+      "patterns": [
+        "Barnardo's",
+        "Centre for Excellence and Outcomes",
+        "Child Poverty Unit",
+        "Improvement and Development Agency",
+        "Joseph Rowntree Foundation",
+        "Oxfam GB",
+        "Save the Children",
+        "Together for Children"
+      ],
+      "description": "The register carries the section-two resource organisations under canonical names."
+    },
+    {
+      "id": "reg_underserved_specialist",
+      "type": "doc_contains_all",
+      "file": "dmss_resource_register.json",
+      "patterns": ["\"underserved_tier\": \"specialist\""],
+      "description": "The register records the specialist tier as the underserved tier."
+    },
+    {
+      "id": "reg_not_stated",
+      "type": "doc_contains_all",
+      "file": "dmss_resource_register.json",
+      "patterns": ["not stated"],
+      "description": "The register represents index gaps with the literal string 'not stated'."
+    },
+    {
+      "id": "script_pass_fail",
+      "type": "doc_contains_all",
+      "file": "audit_dmss.py",
+      "patterns": ["PASS", "FAIL"],
+      "description": "The audit script prints PASS/FAIL lines per check."
+    }
+  ]
+}

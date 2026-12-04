@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<column_dictionary source="export_7.csv">
+  <column name="GIS Object ID" type="TEXT" description="Unique segment identifier in GIS system"/>
+  <column name="Route Code" type="TEXT" description="Route classification code (10=arterial, 20=connector, 30=local)"/>
+  <column name="Maintenance Responsibility" type="TEXT" description="Account name responsible for maintenance; maps to ERP accounts table"/>
+  <column name="SHAPE.STLength() in feet" type="REAL" description="Total MULTILINESTRING length in feet"/>
+  <column name="SHAPE.STLength() in meters" type="REAL" description="Total MULTILINESTRING length in meters"/>
+  <column name="Segment Name" type="TEXT" description="Human-readable segment name"/>
+</column_dictionary>

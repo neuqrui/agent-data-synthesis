@@ -1,0 +1,29 @@
+{
+  "world_id": "w07_brightleaf_edu",
+  "company_name": "BrightLeaf University Systems",
+  "industry": "Higher Education & EdTech",
+  "environments": [
+    {
+      "plugin_id": "automationbench_saas",
+      "config": {
+        "apps": [
+          "notion",
+          "google_sheets",
+          "google_calendar",
+          "gmail",
+          "slack"
+        ],
+        "distractor_app": "salesforce",
+        "mode": "native",
+        "server_name": "saas"
+      }
+    },
+    {
+      "plugin_id": "wiki_kb",
+      "config": {
+        "mode": "readwrite",
+        "server_name": "wiki_kb"
+      }
+    }
+  ]
+}

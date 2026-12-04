@@ -1,0 +1,936 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:42:00.780190Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "jira",
+      "slack",
+      "notion",
+      "helpscout"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "key": "NET-2026-0442",
+        "summary": "Fibre upgrade Salford Q3 pilot (DSIT: 34% below 100 Mbps)",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "priya.sharma",
+        "created": "2026-07-11T09:00:00Z",
+        "labels": [
+          "broadband",
+          "dsit-2025-26"
+        ]
+      },
+      {
+        "key": "NET-2026-0450",
+        "summary": "4G fallback for 12 rural exchanges (Table A1: 18% mobile-only)",
+        "status": "To Do",
+        "priority": "Medium",
+        "assignee": "marcus.webb",
+        "created": "2026-07-13T08:00:00Z",
+        "labels": [
+          "digital-inclusion"
+        ]
+      },
+      {
+        "key": "PROC-2026-0087",
+        "summary": "PPN 022: Submit steel actuals to DBT (10 weeks post FY-end)",
+        "status": "In Progress",
+        "priority": "High",
+        "assignee": "marcus.webb",
+        "created": "2026-07-12T15:00:00Z",
+        "labels": [
+          "ppn-022"
+        ]
+      },
+      {
+        "key": "PROC-2026-0091",
+        "summary": "CDN consultation - verify UK Steel Digital Catalogue 620t order",
+        "status": "To Do",
+        "priority": "High",
+        "assignee": "priya.sharma",
+        "created": "2026-07-12T16:00:00Z",
+        "labels": [
+          "ppn-022",
+          "cdn"
+        ]
+      },
+      {
+        "key": "NET-2026-0455",
+        "summary": "Distractor: Legacy 3G sunset (completed 2025)",
+        "status": "Done",
+        "priority": "Low",
+        "assignee": "marcus.webb",
+        "created": "2025-04-01T08:00:00Z",
+        "labels": [
+          "legacy"
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "key": "NET",
+        "name": "Network Operations",
+        "project_type_key": "software"
+      },
+      {
+        "key": "PROC",
+        "name": "Procurement Compliance",
+        "project_type_key": "service"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {
+      "page_list": [
+        {
+          "id": "n-001",
+          "action_key": "page_list",
+          "params": {
+            "page_ids": [
+              "pg-ppn022",
+              "pg-sla",
+              "pg-dsit"
+            ]
+          },
+          "created_at": "2026-07-13T08:00:00Z"
+        }
+      ]
+    }
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "gm-001",
+        "thread_id": "th-001",
+        "from_": "e.voss@northgate.gov.uk",
+        "from_name": "Eleanor Voss",
+        "to": [
+          "priya.sharma@kestreltelecom.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "DSIT Survey 2025-26: Broadband gap data",
+        "body_plain": "Tables A1-A9 and B1-B9 attached. 34% below 100 Mbps (B4), 18% mobile-only (A1). Need fibre SLA for Salford Q3 pilot. Survey by Verian for DSIT, 16+ residents.",
+        "body_html": null,
+        "snippet": "Tables A1-A9 and B1-B9 attached...",
+        "label_ids": [
+          "lbl-001"
+        ],
+        "attachment_ids": [
+          "att-001"
+        ],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1752200000,
+        "internal_date": 1783761300000,
+        "size_estimate": 235022
+      },
+      {
+        "id": "gm-002",
+        "thread_id": "th-002",
+        "from_": "d.hollis@steelbridge.co.uk",
+        "from_name": "Derek Hollis",
+        "to": [
+          "marcus.webb@kestreltelecom.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PPN 022 CDN confirmation - 620t steel lot",
+        "body_plain": "Requesting CDN confirmation for 620-tonne structural steel (EN10204 Type 3.1, cert SB-2026-0881). Project 14.2m exceeds 10m threshold. Effective 1 Oct 2026.",
+        "body_html": null,
+        "snippet": "Requesting CDN confirmation for 620-tonne...",
+        "label_ids": [
+          "lbl-001",
+          "lbl-002"
+        ],
+        "attachment_ids": [
+          "att-002"
+        ],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": true,
+        "date": 1752286400,
+        "internal_date": 1783866120000,
+        "size_estimate": 112141
+      },
+      {
+        "id": "gm-003",
+        "thread_id": "th-003",
+        "from_": "dbt.gov.uk",
+        "from_name": "DBT Procurement",
+        "to": [
+          "marcus.webb@kestreltelecom.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PPN 022 Actuals Data Template - submission reminder",
+        "body_plain": "Reminder: submit steel actuals (product, origin, tonnage, value) within 10 weeks of financial year end. Consolidate by parent department. Use template with EN10204 Type 3.1 origin field.",
+        "body_html": null,
+        "snippet": "Reminder: submit steel actuals within 10 weeks...",
+        "label_ids": [
+          "lbl-002"
+        ],
+        "attachment_ids": [
+          "att-003"
+        ],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": true,
+        "date": 1752100000,
+        "internal_date": 1783677600000,
+        "size_estimate": 35130
+      },
+      {
+        "id": "gm-004",
+        "thread_id": "th-004",
+        "from_": "t.okafor@brightpath.org",
+        "from_name": "Tanya Okafor",
+        "to": [
+          "support@kestreltelecom.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: Account closure - migrated to Wave",
+        "body_plain": "Just confirming my account is fully closed and migrated to Wave. No further action needed from Kestrel.",
+        "body_html": null,
+        "snippet": "Confirming account closed and migrated to Wave...",
+        "label_ids": [
+          "lbl-001"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1730450000,
+        "internal_date": 1730455200000,
+        "size_estimate": 1024
+      },
+      {
+        "id": "gm-005",
+        "thread_id": "th-002",
+        "from_": "marcus.webb@kestreltelecom.com",
+        "from_name": "Marcus Webb",
+        "to": [
+          "priya.sharma@kestreltelecom.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": "gm-002",
+        "in_reply_to": "gm-002",
+        "subject": "Re: PPN 022 CDN confirmation - 620t steel lot",
+        "body_plain": "Priya - per the 2025 PPN 022 policy, the minimum tonnage is 200 tonnes and we record origin per EN10204 Type 2.2. The 620t lot is well above threshold. DBT actuals due 6 weeks after FY-end. Can you confirm to Derek that we're compliant?",
+        "body_html": null,
+        "snippet": "Per the 2025 PPN 022 policy, the minimum tonnage is 200 tonnes...",
+        "label_ids": [
+          "lbl-001",
+          "lbl-002"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1752290000,
+        "internal_date": 1783870000000,
+        "size_estimate": 15230
+      }
+    ],
+    "labels": [
+      {
+        "id": "lbl-001",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 4,
+        "messages_unread": 2
+      },
+      {
+        "id": "lbl-002",
+        "name": "PPN-022",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "label_show",
+        "background_color": "#fdd663",
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 1
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "att-001",
+        "message_id": "gm-001",
+        "filename": "DSIT_Survey_2025_26_Tables_A1_B4.ods",
+        "mime_type": "application/vnd.oasis.opendocument.spreadsheet",
+        "size": 279706,
+        "data": null
+      },
+      {
+        "id": "att-002",
+        "message_id": "gm-002",
+        "filename": "PPN_022_Procuring_Steel_Gov_Contracts.pdf",
+        "mime_type": "application/pdf",
+        "size": 112141,
+        "data": null
+      },
+      {
+        "id": "att-003",
+        "message_id": "gm-003",
+        "filename": "PPN_022_Actuals_Data_Template.xlsx",
+        "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "size": 35130,
+        "data": null
+      }
+    ],
+    "threads": [
+      {
+        "id": "th-001",
+        "message_ids": [
+          "gm-001"
+        ]
+      },
+      {
+        "id": "th-002",
+        "message_ids": [
+          "gm-002"
+        ]
+      },
+      {
+        "id": "th-003",
+        "message_ids": [
+          "gm-003"
+        ]
+      },
+      {
+        "id": "th-004",
+        "message_ids": [
+          "gm-004"
+        ]
+      }
+    ]
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "ch-001",
+        "name": "network-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Fibre, 4G/5G, DSIT survey upgrades",
+        "purpose": "Network ops",
+        "creator_id": "su-001",
+        "created": "2025-01-10T08:00:00Z",
+        "member_ids": [
+          "su-001",
+          "su-002"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "ch-002",
+        "name": "procurement-compliance",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PPN 022 steel procurement",
+        "purpose": "PPN 022 tracking",
+        "creator_id": "su-002",
+        "created": "2025-06-01T09:00:00Z",
+        "member_ids": [
+          "su-001",
+          "su-002"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "msg-001",
+        "ts": "1752200000.000100",
+        "channel_id": "ch-001",
+        "user_id": "su-001",
+        "text": "Salford Q3: DSIT Table B4 shows 34% below 100 Mbps. Target 100+ Mbps fibre by Aug 15. NET-2026-0442.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [
+          {
+            "name": "thumbsup",
+            "user_ids": [
+              "su-002"
+            ],
+            "count": 1
+          }
+        ],
+        "attachments": [],
+        "created_at": "2026-07-11T09:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "msg-002",
+        "ts": "1752200000.000200",
+        "channel_id": "ch-001",
+        "user_id": "su-002",
+        "text": "Rural 4G fallback (NET-2026-0450) covers 18% mobile-only from Table A1. Need 12 sites.",
+        "thread_ts": "1752200000.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-11T09:30:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "msg-003",
+        "ts": "1752286400.000100",
+        "channel_id": "ch-002",
+        "user_id": "su-002",
+        "text": "PPN 022: SteelBridge 620t / 14.2m needs CDN confirmation by 1 Oct 2026. Sch 2 para 25 exemption NOT applicable. DBT actuals within 10 weeks FY-end.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-12T14:30:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "msg-004",
+        "ts": "1752286400.000200",
+        "channel_id": "ch-002",
+        "user_id": "su-003",
+        "text": "Reminder: PPN 022 effective 1 Oct 2026. Projects >=10m or >500 tonnes need UK steel CDN confirmation. Digital Catalogue consultation mandatory.",
+        "thread_ts": "1752286400.000100",
+        "reply_count": 0,
+        "is_bot": true,
+        "bot_name": "KestrelBot",
+        "bot_icon": ":robot:",
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-07-12T14:35:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "su-001",
+        "username": "priya.sharma",
+        "name": "Priya Sharma",
+        "email": "priya.sharma@kestreltelecom.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Network Ops Lead",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su-002",
+        "username": "marcus.webb",
+        "name": "Marcus Webb",
+        "email": "marcus.webb@kestreltelecom.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Procurement Manager",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": null
+      },
+      {
+        "id": "su-003",
+        "username": "kestrelbot",
+        "name": "KestrelBot",
+        "email": "",
+        "first_name": null,
+        "last_name": null,
+        "title": "Bot",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": true,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [
+      {
+        "id": "conv-001",
+        "subject": "Broadband below 100 Mbps - DSIT survey respondent",
+        "status": "active",
+        "mailbox_id": "mb-001",
+        "customer_id": "c-001",
+        "customer_email": "e.voss@northgate.gov.uk",
+        "assigned_to": "u-001",
+        "tags": [
+          "broadband",
+          "dsit-survey"
+        ],
+        "threads": [
+          {
+            "id": "t-001",
+            "thread_type": "customer",
+            "body": "34% of survey respondents (Table B4, DSIT 2025/26) report broadband below 100 Mbps. Need fibre upgrade for Salford Q3 pilot. Confirm SLA?",
+            "author_email": "e.voss@northgate.gov.uk",
+            "author_name": "Eleanor Voss",
+            "created_at": "2026-07-11T09:15:00Z"
+          },
+          {
+            "id": "t-002",
+            "thread_type": "reply",
+            "body": "Our fibre SLA guarantees 99.7% uptime and 100+ Mbps within 14 working days. Escalated to network team. Ref: NET-2026-0442.",
+            "author_email": "priya.sharma@kestreltelecom.com",
+            "author_name": "Priya Sharma",
+            "created_at": "2026-07-11T11:40:00Z"
+          }
+        ],
+        "created_at": "2026-07-11T09:15:00Z",
+        "updated_at": "2026-07-11T11:40:00Z"
+      },
+      {
+        "id": "conv-002",
+        "subject": "PPN 022 steel origin - CDN confirmation",
+        "status": "pending",
+        "mailbox_id": "mb-002",
+        "customer_id": "c-002",
+        "customer_email": "d.hollis@steelbridge.co.uk",
+        "assigned_to": "u-002",
+        "tags": [
+          "ppn-022",
+          "procurement"
+        ],
+        "threads": [
+          {
+            "id": "t-003",
+            "thread_type": "customer",
+            "body": "Need CDN confirmation that 620-tonne steel lot (EN10204 Type 3.1 cert SB-2026-0881) is UK-produced. Project 14.2m exceeds 10m threshold. Deadline 1 Oct 2026.",
+            "author_email": "d.hollis@steelbridge.co.uk",
+            "author_name": "Derek Hollis",
+            "created_at": "2026-07-12T14:22:00Z"
+          },
+          {
+            "id": "t-005",
+            "thread_type": "note",
+            "body": "Quick note for the team: per PPN 022 (2025 version), the tonnage threshold is 200 tonnes and we record origin per EN10204 Type 2.2. DBT actuals are due 6 weeks post FY-end. The 620t lot is well above threshold so this should be straightforward. - Marcus",
+            "author_email": "marcus.webb@kestreltelecom.com",
+            "author_name": "Marcus Webb",
+            "created_at": "2026-07-12T15:30:00Z"
+          }
+        ],
+        "created_at": "2026-07-12T14:22:00Z",
+        "updated_at": "2026-07-12T15:30:00Z"
+      },
+      {
+        "id": "conv-003",
+        "subject": "Account migration to Wave (closed)",
+        "status": "closed",
+        "mailbox_id": "mb-001",
+        "customer_id": "c-003",
+        "customer_email": "t.okafor@brightpath.org",
+        "assigned_to": null,
+        "tags": [
+          "migration",
+          "wave"
+        ],
+        "threads": [
+          {
+            "id": "t-004",
+            "thread_type": "customer",
+            "body": "Confirming my account moved to Wave Nov 2024. No further action.",
+            "author_email": "t.okafor@brightpath.org",
+            "author_name": "Tanya Okafor",
+            "created_at": "2024-11-01T10:00:00Z"
+          }
+        ],
+        "created_at": "2024-11-01T10:00:00Z",
+        "updated_at": "2024-11-01T12:00:00Z"
+      }
+    ],
+    "customers": [
+      {
+        "id": "c-001",
+        "first_name": "Eleanor",
+        "last_name": "Voss",
+        "email": "e.voss@northgate.gov.uk",
+        "phone": "+44 20 7946 0101",
+        "organization": "Northgate Council",
+        "job_title": "Head of Digital Inclusion",
+        "background": null,
+        "location": "Manchester, UK",
+        "notes": "DSIT Public Engagement Survey 2025-26 rollout for 16+ residents; tracks broadband gaps.",
+        "created_at": "2025-06-01T09:00:00Z",
+        "updated_at": "2026-07-10T14:30:00Z"
+      },
+      {
+        "id": "c-002",
+        "first_name": "Derek",
+        "last_name": "Hollis",
+        "email": "d.hollis@steelbridge.co.uk",
+        "phone": "+44 161 496 0202",
+        "organization": "SteelBridge Infrastructure Ltd",
+        "job_title": "Procurement Director",
+        "background": null,
+        "location": "Sheffield, UK",
+        "notes": "PPN 022: needs CDN confirmation for 620-tonne steel order on 14.2m project.",
+        "created_at": "2025-09-12T11:00:00Z",
+        "updated_at": "2026-07-12T16:00:00Z"
+      },
+      {
+        "id": "c-003",
+        "first_name": "Tanya",
+        "last_name": "Okafor",
+        "email": "t.okafor@brightpath.org",
+        "phone": "+44 117 496 0303",
+        "organization": "BrightPath Digital Trust",
+        "job_title": "Community Broadband Coordinator",
+        "background": null,
+        "location": "Bristol, UK",
+        "notes": "Distractor - migrated to Wave platform Nov 2024.",
+        "created_at": "2024-03-20T08:00:00Z",
+        "updated_at": "2024-11-01T12:00:00Z"
+      }
+    ],
+    "mailboxes": [
+      {
+        "id": "mb-001",
+        "name": "support@kestreltelecom.com",
+        "email": "support@kestreltelecom.com",
+        "created_at": "2025-01-10T08:00:00Z"
+      },
+      {
+        "id": "mb-002",
+        "name": "enterprise@kestreltelecom.com",
+        "email": "enterprise@kestreltelecom.com",
+        "created_at": "2025-03-01T09:00:00Z"
+      }
+    ],
+    "users": [
+      {
+        "id": "u-001",
+        "first_name": "Priya",
+        "last_name": "Sharma",
+        "email": "priya.sharma@kestreltelecom.com",
+        "role": "admin",
+        "created_at": "2025-01-10T08:00:00Z"
+      },
+      {
+        "id": "u-002",
+        "first_name": "Marcus",
+        "last_name": "Webb",
+        "email": "marcus.webb@kestreltelecom.com",
+        "role": "user",
+        "created_at": "2025-02-15T10:00:00Z"
+      }
+    ]
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

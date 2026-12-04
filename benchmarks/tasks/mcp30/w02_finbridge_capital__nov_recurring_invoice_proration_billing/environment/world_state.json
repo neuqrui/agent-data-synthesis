@@ -1,0 +1,1484 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:33:45.128791Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "gmail",
+      "hubspot",
+      "quickbooks",
+      "google_sheets",
+      "slack"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {}
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [],
+    "projects": []
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "GM001",
+        "thread_id": "TH001",
+        "from_": "ops@meridiansf.com",
+        "from_name": "Elena Vasquez",
+        "to": [
+          "schen@finbridge.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PSND reconciliation request - Oct 2026",
+        "body_plain": "Hi Sarah, our report shows PSND at 3041.2bn but ONS says 3058.3bn. Please reconcile per Appendix N before Q1 review.",
+        "body_html": null,
+        "snippet": "PSND reconciliation request",
+        "label_ids": [
+          "LBL001"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": true,
+        "has_attachments": false,
+        "date": 1763625600000,
+        "internal_date": 1763625600000,
+        "size_estimate": 2048
+      },
+      {
+        "id": "GM002",
+        "thread_id": "TH002",
+        "from_": "finance@hartwellpt.org",
+        "from_name": "David Hartwell",
+        "to": [
+          "jokafor@finbridge.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Gilt ladder rebalance - debt interest 11.2bn/mo",
+        "body_plain": "James, central govt debt interest hit 11.2bn in Oct. Need to rebalance our 72% gilt allocation. Can we schedule?",
+        "body_html": null,
+        "snippet": "Gilt ladder rebalance",
+        "label_ids": [
+          "LBL001"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1763452800000,
+        "internal_date": 1763452800000,
+        "size_estimate": 1536
+      },
+      {
+        "id": "GM003",
+        "thread_id": "TH003",
+        "from_": "contact@ashfordcp.co.uk",
+        "from_name": "Priya Sharma",
+        "to": [
+          "schen@finbridge.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Budget 2025 Renewables Obligation - 75% Exchequer fund",
+        "body_plain": "Sarah, following up on the RO fund. Table 4.1 shows 75% domestic share via Exchequer over Spending Review. Need decile impact by 2028-29.",
+        "body_html": null,
+        "snippet": "Budget 2025 RO fund",
+        "label_ids": [
+          "LBL002"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1763539200000,
+        "internal_date": 1763539200000,
+        "size_estimate": 3072
+      },
+      {
+        "id": "GM004",
+        "thread_id": "TH004",
+        "from_": "info@northgatemb.com",
+        "from_name": "Tom Griffiths",
+        "to": [
+          "schen@finbridge.co.uk"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: account closure confirmation",
+        "body_plain": "Confirming our migration is complete. No further action needed.",
+        "body_html": null,
+        "snippet": "account closure",
+        "label_ids": [
+          "LBL003"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1751328000000,
+        "internal_date": 1751328000000,
+        "size_estimate": 512
+      }
+    ],
+    "labels": [
+      {
+        "id": "LBL001",
+        "name": "Client-Active",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelshow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 2,
+        "messages_unread": 1
+      },
+      {
+        "id": "LBL002",
+        "name": "Advisory-Projects",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelshow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      },
+      {
+        "id": "LBL003",
+        "name": "Archived",
+        "label_type": "user",
+        "message_list_visibility": "hide",
+        "label_list_visibility": "labelshow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 1,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [
+      {
+        "id": "GS001",
+        "title": "PSND Monthly Tracker 2026",
+        "drive": "FinBridge-Finance",
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Month",
+          "PSND_bn",
+          "PSND_pct_GDP",
+          "Net_Borrowing_bn",
+          "Debt_Interest_bn",
+          "PSNW_bn"
+        ]
+      },
+      {
+        "id": "GS002",
+        "title": "Budget 2025 Policy Costings",
+        "drive": "FinBridge-Advisory",
+        "spreadsheet_to_copy": null,
+        "headers": [
+          "Measure",
+          "Theme",
+          "2025-26_m",
+          "2026-27_m",
+          "2027-28_m",
+          "2028-29_m",
+          "2029-30_m",
+          "2030-31_m"
+        ]
+      }
+    ],
+    "worksheets": [
+      {
+        "id": "GSW001",
+        "spreadsheet_id": "GS001",
+        "title": "PSA1_Summary",
+        "headers": [
+          "Month",
+          "PSND_bn",
+          "PSND_pct_GDP",
+          "Net_Borrowing_bn",
+          "Debt_Interest_bn",
+          "PSNW_bn"
+        ],
+        "overwrite": true,
+        "copy_to": null
+      },
+      {
+        "id": "GSW002",
+        "spreadsheet_id": "GS002",
+        "title": "Table_4_1",
+        "headers": [
+          "Measure",
+          "Theme",
+          "2025-26_m",
+          "2026-27_m",
+          "2027-28_m",
+          "2028-29_m",
+          "2029-30_m",
+          "2030-31_m"
+        ],
+        "overwrite": true,
+        "copy_to": null
+      }
+    ],
+    "rows": [
+      {
+        "id": "GS-R001",
+        "spreadsheet_id": "GS001",
+        "worksheet_id": "GSW001",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "GS-R002",
+        "spreadsheet_id": "GS001",
+        "worksheet_id": "GSW001",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "GS-R003",
+        "spreadsheet_id": "GS002",
+        "worksheet_id": "GSW002",
+        "row_id": 1,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": true,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      },
+      {
+        "id": "GS-R004",
+        "spreadsheet_id": "GS002",
+        "worksheet_id": "GSW002",
+        "row_id": 2,
+        "cells": {},
+        "background_color": null,
+        "text_color": null,
+        "text_format_bold": false,
+        "text_format_italic": false,
+        "text_format_strikethrough": false,
+        "timezone": false
+      }
+    ]
+  },
+  "hubspot": {
+    "contacts": [
+      {
+        "id": "HS-C001",
+        "email": "ops@meridiansf.com",
+        "firstname": "Elena",
+        "lastname": "Vasquez",
+        "phone": "02071234501",
+        "company": "Meridian Sovereign Fund",
+        "jobtitle": "CFO",
+        "lifecyclestage": "customer",
+        "lead_score": 92,
+        "properties": {},
+        "created_at": "2025-03-15T09:00:00Z",
+        "updated_at": "2026-11-20T14:30:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 1500000.0,
+        "notes": "PSND exposure review Q1 2027"
+      },
+      {
+        "id": "HS-C002",
+        "email": "finance@hartwellpt.org",
+        "firstname": "David",
+        "lastname": "Hartwell",
+        "phone": "02071234502",
+        "company": "Hartwell Pension Trust",
+        "jobtitle": "Treasury Director",
+        "lifecyclestage": "customer",
+        "lead_score": 85,
+        "properties": {},
+        "created_at": "2025-06-01T10:00:00Z",
+        "updated_at": "2026-11-18T09:15:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 980000.0,
+        "notes": "Gilt 72% debt interest tracking"
+      },
+      {
+        "id": "HS-C003",
+        "email": "contact@ashfordcp.co.uk",
+        "firstname": "Priya",
+        "lastname": "Sharma",
+        "phone": "02071234503",
+        "company": "Ashford Capital Partners",
+        "jobtitle": "Head of Strategy",
+        "lifecyclestage": "customer",
+        "lead_score": 88,
+        "properties": {},
+        "created_at": "2025-09-10T11:00:00Z",
+        "updated_at": "2026-11-22T16:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 2200000.0,
+        "notes": "Budget2025 RO advisory"
+      },
+      {
+        "id": "HS-C004",
+        "email": "info@northgatemb.com",
+        "firstname": "Tom",
+        "lastname": "Griffiths",
+        "phone": "02071234504",
+        "company": "Northgate Municipal Bonds",
+        "jobtitle": "MD",
+        "lifecyclestage": "lead",
+        "lead_score": 12,
+        "properties": {},
+        "created_at": "2024-01-20T08:00:00Z",
+        "updated_at": "2026-07-01T12:00:00Z",
+        "utm_source": null,
+        "utm_campaign": null,
+        "utm_medium": null,
+        "linkedin_url": null,
+        "open_ticket": null,
+        "industry": null,
+        "company_size": null,
+        "last_email_days_ago": null,
+        "last_login_days_ago": null,
+        "demo_requested": null,
+        "demo_scheduled": null,
+        "nps_score": null,
+        "support_tickets_30d": null,
+        "csm_email": null,
+        "payment_status": null,
+        "payment_retry_count": null,
+        "lifetime_value": 0.0,
+        "notes": "Distractor dormant Jul2026"
+      }
+    ],
+    "companies": [
+      {
+        "id": "HS-AC001",
+        "name": "Meridian Sovereign Fund",
+        "domain": "meridiansf.com",
+        "industry": "Asset Management",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 450000000.0,
+        "employee_count": 320,
+        "properties": {},
+        "created_at": "2025-03-15T09:00:00Z",
+        "updated_at": "2026-11-20T14:30:00Z"
+      },
+      {
+        "id": "HS-AC002",
+        "name": "Hartwell Pension Trust",
+        "domain": "hartwellpt.org",
+        "industry": "Pension Management",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 120000000.0,
+        "employee_count": 85,
+        "properties": {},
+        "created_at": "2025-06-01T10:00:00Z",
+        "updated_at": "2026-11-18T09:15:00Z"
+      },
+      {
+        "id": "HS-AC003",
+        "name": "Ashford Capital Partners",
+        "domain": "ashfordcp.co.uk",
+        "industry": "Private Equity",
+        "phone": null,
+        "city": "London",
+        "state": null,
+        "country": "UK",
+        "lifecyclestage": "customer",
+        "annual_revenue": 780000000.0,
+        "employee_count": 540,
+        "properties": {},
+        "created_at": "2025-09-10T11:00:00Z",
+        "updated_at": "2026-11-22T16:00:00Z"
+      }
+    ],
+    "deals": [
+      {
+        "id": "HS-D001",
+        "dealname": "Meridian PSND Structured Product",
+        "dealstage": "closed_won",
+        "pipeline": "New Business",
+        "amount": 350000.0,
+        "closedate": "2026-10-15T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "HS-C001"
+        ],
+        "associated_company_ids": [
+          "HS-AC001"
+        ],
+        "description": "PSND 3058.3bn mandate",
+        "properties": {},
+        "created_at": "2026-07-01T09:00:00Z",
+        "updated_at": "2026-10-15T16:00:00Z",
+        "days_in_stage": null
+      },
+      {
+        "id": "HS-D002",
+        "dealname": "Hartwell Gilt Ladder Rebalance",
+        "dealstage": "in_progress",
+        "pipeline": "Existing Client",
+        "amount": 120000.0,
+        "closedate": "2027-01-31T00:00:00",
+        "dealtype": "existingbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "HS-C002"
+        ],
+        "associated_company_ids": [
+          "HS-AC002"
+        ],
+        "description": "Oct2026 PSF Bulletin rebalance",
+        "properties": {},
+        "created_at": "2026-11-01T09:00:00Z",
+        "updated_at": "2026-11-20T10:00:00Z",
+        "days_in_stage": null
+      },
+      {
+        "id": "HS-D003",
+        "dealname": "Ashford Budget2025 Decile Study",
+        "dealstage": "in_progress",
+        "pipeline": "New Business",
+        "amount": 480000.0,
+        "closedate": "2027-02-28T00:00:00",
+        "dealtype": "newbusiness",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "HS-C003"
+        ],
+        "associated_company_ids": [
+          "HS-AC003"
+        ],
+        "description": "Distributional impact 2028-29",
+        "properties": {},
+        "created_at": "2026-10-15T09:00:00Z",
+        "updated_at": "2026-11-22T16:00:00Z",
+        "days_in_stage": null
+      }
+    ],
+    "tickets": [
+      {
+        "id": "HS-T001",
+        "subject": "PSND data discrepancy in client report",
+        "content": "Oct2026 PSND 3058.3bn vs report 3041.2bn - reconcile per Appendix N",
+        "hs_pipeline": "0",
+        "hs_pipeline_stage": "open",
+        "hs_ticket_priority": "HIGH",
+        "hubspot_owner_id": null,
+        "associated_contact_ids": [
+          "HS-C001"
+        ],
+        "properties": {},
+        "created_at": "2026-11-19T08:00:00Z",
+        "updated_at": "2026-11-20T10:00:00Z",
+        "company_name": "Meridian Sovereign Fund",
+        "company_phone": null,
+        "customer_email": null,
+        "complexity": null,
+        "notes": null
+      }
+    ],
+    "engagements": [
+      {
+        "id": "HS-E001",
+        "engagement_type": "EMAIL",
+        "body": "Sent Oct 2026 PSF Bulletin summary to Meridian",
+        "timestamp": "2026-11-21T09:00:00Z",
+        "associated_contact_ids": [
+          "HS-C001"
+        ],
+        "associated_company_ids": [
+          "HS-AC001"
+        ],
+        "associated_deal_ids": [
+          "HS-D001"
+        ],
+        "created_at": "2026-11-21T09:00:00Z"
+      },
+      {
+        "id": "HS-E002",
+        "engagement_type": "MEETING",
+        "body": "Gilt ladder review with Hartwell Treasury",
+        "timestamp": "2026-11-18T14:00:00Z",
+        "associated_contact_ids": [
+          "HS-C002"
+        ],
+        "associated_company_ids": [
+          "HS-AC002"
+        ],
+        "associated_deal_ids": [
+          "HS-D002"
+        ],
+        "created_at": "2026-11-18T14:00:00Z"
+      }
+    ]
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "SL-C001",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "FinBridge AM general",
+        "purpose": "Company-wide",
+        "creator_id": "SL-U001",
+        "created": "2024-01-01T00:00:00",
+        "member_ids": [
+          "SL-U001",
+          "SL-U002"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "SL-C002",
+        "name": "psnd-monitoring",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PSND 3058.3bn 95.8%GDP tracking",
+        "purpose": "Daily PSND/gilt monitoring",
+        "creator_id": "SL-U001",
+        "created": "2025-03-01T00:00:00",
+        "member_ids": [
+          "SL-U001",
+          "SL-U002"
+        ],
+        "channel_type": "private"
+      },
+      {
+        "id": "SL-C003",
+        "name": "budget-2025-advisory",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Budget 2025 policy costings & decile analysis",
+        "purpose": "Ashford project",
+        "creator_id": "SL-U002",
+        "created": "2025-09-15T00:00:00",
+        "member_ids": [
+          "SL-U001",
+          "SL-U002"
+        ],
+        "channel_type": "private"
+      }
+    ],
+    "messages": [
+      {
+        "id": "SL-M001",
+        "ts": "1763625600.000100",
+        "channel_id": "SL-C002",
+        "user_id": "SL-U001",
+        "text": "Oct 2026 PSF Bulletin: PSND 3058.3bn (95.8% GDP), net borrowing 17.0bn, debt interest 11.2bn. Meridian report discrepancy flagged.",
+        "thread_ts": null,
+        "reply_count": 1,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-20T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "SL-M002",
+        "ts": "1763625600.000200",
+        "channel_id": "SL-C002",
+        "user_id": "SL-U002",
+        "text": "Reconciling per Appendix N: GGGD to PSNDexBoE to PSNDex to PSNW chain. Will update by EOD.",
+        "thread_ts": "1763625600.000100",
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-20T10:05:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "SL-M003",
+        "ts": "1763539200.000100",
+        "channel_id": "SL-C003",
+        "user_id": "SL-U001",
+        "text": "Ashford decile analysis: lowest deciles benefit most as % net income 2028-29. Tax increases concentrated top decile per Figure 1.A.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": "2026-11-19T10:00:00Z",
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "SL-U001",
+        "username": "schen",
+        "name": "Sarah Chen",
+        "email": "schen@finbridge.co.uk",
+        "first_name": "Sarah",
+        "last_name": "Chen",
+        "title": "Managing Director",
+        "phone": "02071234701",
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      },
+      {
+        "id": "SL-U002",
+        "username": "jokafor",
+        "name": "James Okafor",
+        "email": "jokafor@finbridge.co.uk",
+        "first_name": "James",
+        "last_name": "Okafor",
+        "title": "Senior Analyst",
+        "phone": "02071234702",
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": "Europe/London",
+        "tz_label": "GMT"
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {}
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [
+      {
+        "id": "CUST001",
+        "display_name": "Meridian Sovereign Fund",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Meridian Sovereign Fund",
+        "email": "ops@meridiansf.com",
+        "phone": "02071234501",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "125000.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "PSND 3058.3bn 95.8%GDP Oct2026",
+        "billing_address": {
+          "line1": "12 Threadneedle St",
+          "line2": null,
+          "city": "London",
+          "state_code": null,
+          "postal_code": "EC2R 8AH",
+          "country": "UK"
+        },
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2025-03-15T09:00:00Z",
+        "last_updated_time": "2026-11-20T14:30:00Z"
+      },
+      {
+        "id": "CUST002",
+        "display_name": "Hartwell Pension Trust",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Hartwell Pension Trust",
+        "email": "finance@hartwellpt.org",
+        "phone": "02071234502",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "87500.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "Gilt-heavy; debt interest 11.2bn/mo",
+        "billing_address": {
+          "line1": "45 Bishopsgate",
+          "line2": null,
+          "city": "London",
+          "state_code": null,
+          "postal_code": "EC2N 4AG",
+          "country": "UK"
+        },
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2025-06-01T10:00:00Z",
+        "last_updated_time": "2026-11-18T09:15:00Z"
+      },
+      {
+        "id": "CUST003",
+        "display_name": "Ashford Capital Partners",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Ashford Capital Partners",
+        "email": "contact@ashfordcp.co.uk",
+        "phone": "02071234503",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": true,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "210000.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "Budget2025 Renewables Obligation advisory",
+        "billing_address": {
+          "line1": "88 Cheapside",
+          "line2": null,
+          "city": "London",
+          "state_code": null,
+          "postal_code": "EC2V 6DN",
+          "country": "UK"
+        },
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2025-09-10T11:00:00Z",
+        "last_updated_time": "2026-11-22T16:00:00Z"
+      },
+      {
+        "id": "CUST004",
+        "display_name": "Northgate Municipal Bonds",
+        "given_name": null,
+        "middle_name": null,
+        "family_name": null,
+        "title": null,
+        "suffix": null,
+        "company_name": "Northgate Municipal Bonds",
+        "email": "info@northgatemb.com",
+        "phone": "02071234504",
+        "mobile": null,
+        "fax": null,
+        "alternate_phone": null,
+        "website": null,
+        "active": false,
+        "taxable": true,
+        "bill_with_parent": false,
+        "balance": "0.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "notes": "DORMANT migrated Q3 2026",
+        "billing_address": {
+          "line1": "10 Moorgate",
+          "line2": null,
+          "city": "London",
+          "state_code": null,
+          "postal_code": "EC2R 6AY",
+          "country": "UK"
+        },
+        "shipping_address": null,
+        "preferred_delivery_method": "Print",
+        "preferred_payment_method": null,
+        "terms": null,
+        "customer_type": null,
+        "tax_code": null,
+        "tax_registration_number": null,
+        "resale_number": null,
+        "job": false,
+        "print_on_check_name": null,
+        "created_time": "2024-01-20T08:00:00Z",
+        "last_updated_time": "2026-07-01T12:00:00Z"
+      }
+    ],
+    "vendors": [
+      {
+        "id": "VEND001",
+        "display_name": "Bloomberg Terminal Services",
+        "company_name": "Bloomberg LP",
+        "email": "billing@bloomberg.com",
+        "phone": "02071234601",
+        "website": null,
+        "active": true,
+        "balance": "45000.0",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2025-01-10T09:00:00Z",
+        "last_updated_time": "2026-11-01T10:00:00Z"
+      },
+      {
+        "id": "VEND002",
+        "display_name": "ONS Data Licensing",
+        "company_name": "Office for National Statistics",
+        "email": "licensing@ons.gov.uk",
+        "phone": "02071234602",
+        "website": null,
+        "active": true,
+        "balance": "12000.0",
+        "vendor_1099": false,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "billing_address": null,
+        "print_on_check_name": null,
+        "created_time": "2025-02-01T09:00:00Z",
+        "last_updated_time": "2026-10-15T11:00:00Z"
+      }
+    ],
+    "items": [
+      {
+        "id": "ITEM001",
+        "name": "Portfolio Management Monthly",
+        "type": "Service",
+        "description": "PM incl PSND/gilt tracking ESA2010",
+        "purchase_description": null,
+        "unit_price": "15000.0",
+        "purchase_cost": "0",
+        "active": true,
+        "taxable": true,
+        "sku": null,
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Management Fees",
+        "income_account_id": "ACC001",
+        "expense_account_name": "Cost of Goods Sold",
+        "expense_account_id": "80",
+        "created_time": "2025-01-01T00:00:00Z",
+        "last_updated_time": "2025-01-01T00:00:00Z"
+      },
+      {
+        "id": "ITEM002",
+        "name": "Budget Policy Advisory",
+        "type": "Service",
+        "description": "Budget2025 costings decile analysis",
+        "purchase_description": null,
+        "unit_price": "25000.0",
+        "purchase_cost": "0",
+        "active": true,
+        "taxable": true,
+        "sku": null,
+        "qty_on_hand": "0",
+        "track_qty_on_hand": false,
+        "income_account_name": "Advisory Fees",
+        "income_account_id": "ACC002",
+        "expense_account_name": "Cost of Goods Sold",
+        "expense_account_id": "80",
+        "created_time": "2025-01-01T00:00:00Z",
+        "last_updated_time": "2025-01-01T00:00:00Z"
+      }
+    ],
+    "invoices": [
+      {
+        "id": "INV001",
+        "doc_number": "FB-2026-1101",
+        "customer_id": "CUST001",
+        "customer_name": "Meridian Sovereign Fund",
+        "txn_date": "2026-11-01",
+        "due_date": "2026-11-30",
+        "total_amt": "15000.0",
+        "balance": "15000.0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "15000.0",
+            "description": null,
+            "item_id": "ITEM001",
+            "item_name": "Portfolio Management Monthly",
+            "qty": "1.0",
+            "unit_price": "15000.0",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-11-01T09:00:00Z",
+        "last_updated_time": "2026-11-01T09:00:00Z"
+      },
+      {
+        "id": "INV002",
+        "doc_number": "FB-2026-1102",
+        "customer_id": "CUST002",
+        "customer_name": "Hartwell Pension Trust",
+        "txn_date": "2026-11-05",
+        "due_date": "2026-12-05",
+        "total_amt": "15000.0",
+        "balance": "0.0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "15000.0",
+            "description": null,
+            "item_id": "ITEM001",
+            "item_name": "Portfolio Management Monthly",
+            "qty": "1.0",
+            "unit_price": "15000.0",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-11-05T09:00:00Z",
+        "last_updated_time": "2026-11-10T14:00:00Z"
+      },
+      {
+        "id": "INV003",
+        "doc_number": "FB-2026-1103",
+        "customer_id": "CUST003",
+        "customer_name": "Ashford Capital Partners",
+        "txn_date": "2026-11-10",
+        "due_date": "2026-12-10",
+        "total_amt": "25000.0",
+        "balance": "25000.0",
+        "deposit": "0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "bill_email": null,
+        "message": null,
+        "note": null,
+        "line_items": [
+          {
+            "line_num": 1,
+            "amount": "25000.0",
+            "description": null,
+            "item_id": "ITEM002",
+            "item_name": "Budget Policy Advisory",
+            "qty": "1.0",
+            "unit_price": "25000.0",
+            "tax_code": null,
+            "service_date": null
+          }
+        ],
+        "billing_address": null,
+        "shipping_address": null,
+        "email_status": "sent",
+        "print_status": "NotSet",
+        "allow_ipn_payment": false,
+        "allow_online_ach_payment": false,
+        "allow_online_cc_payment": false,
+        "tax_total": "0",
+        "sent": true,
+        "voided": false,
+        "created_time": "2026-11-10T09:00:00Z",
+        "last_updated_time": "2026-11-10T09:00:00Z"
+      }
+    ],
+    "bills": [
+      {
+        "id": "BILL001",
+        "doc_number": "BL-2026-1101",
+        "vendor_id": "VEND001",
+        "vendor_name": "Bloomberg Terminal Services",
+        "txn_date": "2026-11-01",
+        "due_date": "2026-11-30",
+        "total_amt": "45000.0",
+        "balance": "45000.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "memo": null,
+        "line_description": "Q4 terminal licensing",
+        "line_amount": "45000.0",
+        "ap_account_name": "Software Licenses",
+        "ap_account_id": "ACC010",
+        "created_time": "2026-11-01T08:00:00Z",
+        "last_updated_time": "2026-11-01T08:00:00Z"
+      },
+      {
+        "id": "BILL002",
+        "doc_number": "BL-2026-1102",
+        "vendor_id": "VEND002",
+        "vendor_name": "ONS Data Licensing",
+        "txn_date": "2026-10-15",
+        "due_date": "2026-11-15",
+        "total_amt": "12000.0",
+        "balance": "0.0",
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "memo": null,
+        "line_description": "PSF Bulletin PESA data",
+        "line_amount": "12000.0",
+        "ap_account_name": "Data Subscriptions",
+        "ap_account_id": "ACC011",
+        "created_time": "2026-10-15T08:00:00Z",
+        "last_updated_time": "2026-11-01T10:00:00Z"
+      }
+    ],
+    "payments": [
+      {
+        "id": "PAY001",
+        "customer_id": "CUST002",
+        "customer_name": "Hartwell Pension Trust",
+        "total_amt": "15000.0",
+        "unapplied_amt": "0.0",
+        "txn_date": "2026-11-10",
+        "payment_method": "Bank Transfer",
+        "payment_number": null,
+        "deposit_account_id": null,
+        "invoice_id": "INV002",
+        "note": null,
+        "currency_code": "GBP",
+        "currency_name": "Pound Sterling",
+        "created_time": "2026-11-10T14:00:00Z",
+        "last_updated_time": "2026-11-10T14:00:00Z"
+      }
+    ],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [
+      {
+        "id": "ACC001",
+        "name": "Management Fees",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "45000.0"
+      },
+      {
+        "id": "ACC002",
+        "name": "Advisory Fees",
+        "account_type": "Income",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "25000.0"
+      },
+      {
+        "id": "ACC010",
+        "name": "Software Licenses",
+        "account_type": "Expense",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "45000.0"
+      },
+      {
+        "id": "ACC011",
+        "name": "Data Subscriptions",
+        "account_type": "Expense",
+        "active": true,
+        "currency_code": "GBP",
+        "balance": "12000.0"
+      }
+    ],
+    "employees": [
+      {
+        "id": "EMP001",
+        "display_name": "Sarah Chen",
+        "given_name": "Sarah",
+        "family_name": "Chen",
+        "email": "schen@finbridge.co.uk",
+        "phone": "02071234701",
+        "active": true,
+        "created_time": "2024-01-01T00:00:00Z",
+        "last_updated_time": "2026-01-01T00:00:00Z"
+      },
+      {
+        "id": "EMP002",
+        "display_name": "James Okafor",
+        "given_name": "James",
+        "family_name": "Okafor",
+        "email": "jokafor@finbridge.co.uk",
+        "phone": "02071234702",
+        "active": true,
+        "created_time": "2024-06-01T00:00:00Z",
+        "last_updated_time": "2026-01-01T00:00:00Z"
+      }
+    ]
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}

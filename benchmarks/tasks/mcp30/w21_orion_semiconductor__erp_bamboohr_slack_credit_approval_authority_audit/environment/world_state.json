@@ -1,0 +1,807 @@
+{
+  "meta": {
+    "schema_version": "0.1.0",
+    "current_time": "2026-12-02T17:54:18.970177Z",
+    "no_same_sender_noise": false,
+    "allowed_services": [
+      "confluence",
+      "slack",
+      "jira",
+      "bamboohr",
+      "gmail"
+    ]
+  },
+  "airtable": {
+    "actions": {},
+    "bases": []
+  },
+  "asana": {
+    "actions": {}
+  },
+  "basecamp3": {
+    "actions": {}
+  },
+  "confluence": {
+    "actions": {
+      "create_page": [
+        {
+          "id": "confluence_43cc70b22ea84a4ab648a18bf03d0dc8",
+          "action_key": "create_page",
+          "params": {
+            "title": "Foundry Capex Policy 2026",
+            "space": "ORION-FIN",
+            "body": "See wiki_kb for full policy."
+          },
+          "created_at": "2026-06-01T08:00:00Z"
+        }
+      ]
+    }
+  },
+  "google_drive": {
+    "actions": {},
+    "folders": [],
+    "files": []
+  },
+  "jira": {
+    "actions": {},
+    "issues": [
+      {
+        "key": "ORION-101",
+        "project": "ORION",
+        "summary": "7nm gate-all-around layout review",
+        "status": "In Progress",
+        "assignee": "w.chen@orionsemi.com",
+        "priority": "High",
+        "created": "2026-06-01T09:00:00Z"
+      },
+      {
+        "key": "ORION-102",
+        "project": "ORION",
+        "summary": "PF2 equity IRR model for fab expansion",
+        "status": "To Do",
+        "assignee": "a.okafor@orionsemi.com",
+        "priority": "Medium",
+        "created": "2026-06-03T14:00:00Z"
+      },
+      {
+        "key": "FAB-201",
+        "project": "FAB",
+        "summary": "Wet-bench OJEU procurement milestone tracking",
+        "status": "Done",
+        "assignee": "y.tanaka@orionsemi.com",
+        "priority": "High",
+        "created": "2026-05-20T08:00:00Z"
+      },
+      {
+        "key": "FAB-202",
+        "project": "FAB",
+        "summary": "DCMS trade-in-goods compliance for EU export",
+        "status": "In Progress",
+        "assignee": "m.lee@orionsemi.com",
+        "priority": "Medium",
+        "created": "2026-06-05T11:00:00Z"
+      },
+      {
+        "key": "FIN-301",
+        "project": "FIN",
+        "summary": "PFI portfolio capital value reconciliation £54.7bn",
+        "status": "In Review",
+        "assignee": "a.okafor@orionsemi.com",
+        "priority": "High",
+        "created": "2026-06-02T10:00:00Z"
+      },
+      {
+        "key": "FIN-302",
+        "project": "FIN",
+        "summary": "Distractor: Legacy Mailchimp campaign audit",
+        "status": "To Do",
+        "assignee": "m.lee@orionsemi.com",
+        "priority": "Low",
+        "created": "2026-06-04T16:00:00Z"
+      }
+    ],
+    "projects": [
+      {
+        "key": "ORION",
+        "name": "Orion Chip Design",
+        "lead": "w.chen@orionsemi.com"
+      },
+      {
+        "key": "FAB",
+        "name": "Foundry Operations",
+        "lead": "y.tanaka@orionsemi.com"
+      },
+      {
+        "key": "FIN",
+        "name": "Finance & Procurement",
+        "lead": "a.okafor@orionsemi.com"
+      }
+    ]
+  },
+  "linkedin_leadgen_forms": {
+    "actions": {}
+  },
+  "monday": {
+    "actions": {}
+  },
+  "notion": {
+    "actions": {}
+  },
+  "pipefy": {
+    "actions": {},
+    "cards": []
+  },
+  "trello": {
+    "actions": {}
+  },
+  "buffer": {
+    "channels": [],
+    "posts": [],
+    "ideas": []
+  },
+  "calendly": {
+    "users": [],
+    "event_types": [],
+    "scheduled_events": [],
+    "invitees": [],
+    "availability_schedules": [],
+    "current_user_id": null
+  },
+  "canva": {
+    "designs": [],
+    "assets": [],
+    "jobs": [],
+    "folders": []
+  },
+  "chatgpt": {
+    "assistants": [],
+    "conversations": [],
+    "messages": [],
+    "completions": [],
+    "files": [],
+    "vector_stores": [],
+    "generated_images": [],
+    "transcriptions": [],
+    "mock_responses": {}
+  },
+  "docusign": {
+    "envelopes": [],
+    "templates": [],
+    "workspaces": [],
+    "documents": [],
+    "recipients": []
+  },
+  "facebook_conversions": {
+    "events": []
+  },
+  "facebook_lead_ads": {
+    "ads": [],
+    "leads": [],
+    "reports": []
+  },
+  "facebook_pages": {
+    "pages": [],
+    "posts": [],
+    "photos": [],
+    "videos": [],
+    "insights": []
+  },
+  "gmail": {
+    "messages": [
+      {
+        "id": "G001",
+        "thread_id": "T001",
+        "from_": "a.okafor@orionsemi.com",
+        "from_name": "Adaeze Okafor",
+        "to": [
+          "w.chen@orionsemi.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Re: PF2 IRR model approval threshold",
+        "body_plain": "Per policy, equity IRR below 10% requires CFO sign-off. NE at 12.4% is clear. Midlands at 9.8% needs escalation.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "L002"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1717200000,
+        "internal_date": 1717200000,
+        "size_estimate": 1000
+      },
+      {
+        "id": "G002",
+        "thread_id": "T002",
+        "from_": "m.lee@orionsemi.com",
+        "from_name": "Min-Ji Lee",
+        "to": [
+          "y.tanaka@orionsemi.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "DCMS trade-in-services: Creative Industries",
+        "body_plain": "Export £1.8bn, import £0.9bn. SIC 59/60 codes. Suppressed cells marked 'c'.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "L003"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1717203600,
+        "internal_date": 1717203600,
+        "size_estimate": 1000
+      },
+      {
+        "id": "G003",
+        "thread_id": "T003",
+        "from_": "vendor@orionsemi.com",
+        "from_name": "Vendor Bot",
+        "to": [
+          "a.okafor@orionsemi.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "PFI portfolio summary 694 projects £54.7bn",
+        "body_plain": "Quarterly reconciliation: 694 active PFI projects, total capital value £54.7bn, 15 GoUK departments.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "L002"
+        ],
+        "attachment_ids": [],
+        "is_read": true,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1717207200,
+        "internal_date": 1717207200,
+        "size_estimate": 1000
+      },
+      {
+        "id": "G004",
+        "thread_id": "T004",
+        "from_": "marketing@orionsemi.com",
+        "from_name": "Marketing",
+        "to": [
+          "w.chen@orionsemi.com"
+        ],
+        "cc": [],
+        "bcc": [],
+        "reply_to": null,
+        "in_reply_to": null,
+        "subject": "Distractor: Mailchimp Q3 campaign",
+        "body_plain": "This is a distractor email unrelated to semiconductor ops.",
+        "body_html": null,
+        "snippet": null,
+        "label_ids": [
+          "L001"
+        ],
+        "attachment_ids": [],
+        "is_read": false,
+        "is_starred": false,
+        "has_attachments": false,
+        "date": 1717210800,
+        "internal_date": 1717210800,
+        "size_estimate": 1000
+      }
+    ],
+    "labels": [
+      {
+        "id": "L001",
+        "name": "INBOX",
+        "label_type": "system",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "L002",
+        "name": "Capex-Approvals",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      },
+      {
+        "id": "L003",
+        "name": "Trade-Compliance",
+        "label_type": "user",
+        "message_list_visibility": "show",
+        "label_list_visibility": "labelShow",
+        "background_color": null,
+        "text_color": null,
+        "messages_total": 0,
+        "messages_unread": 0
+      }
+    ],
+    "drafts": [],
+    "attachments": [
+      {
+        "id": "A001",
+        "message_id": "G003",
+        "filename": "PFI_PF2_Summary_Note_2023.pdf",
+        "mime_type": "application/pdf",
+        "size": 621451,
+        "data": null
+      },
+      {
+        "id": "A002",
+        "message_id": "G002",
+        "filename": "DCMS_Trade_Services_2021.ods",
+        "mime_type": "application/vnd.oasis.opendocument.spreadsheet",
+        "size": 708091,
+        "data": null
+      }
+    ],
+    "threads": []
+  },
+  "google_ads": {
+    "customer_lists": [],
+    "campaigns": [],
+    "conversions": [],
+    "reports": []
+  },
+  "google_calendar": {
+    "calendars": [],
+    "events": []
+  },
+  "google_sheets": {
+    "spreadsheets": [],
+    "worksheets": [],
+    "rows": []
+  },
+  "hubspot": {
+    "contacts": [],
+    "companies": [],
+    "deals": [],
+    "tickets": [],
+    "engagements": []
+  },
+  "instagram": {
+    "media": []
+  },
+  "linkedin": {
+    "profiles": [],
+    "connections": [],
+    "companies": [],
+    "posts": [],
+    "jobs": [],
+    "groups": [],
+    "invitations": [],
+    "messages": [],
+    "mutual_connections": [],
+    "current_user_id": null
+  },
+  "linkedin_ads": {
+    "audiences": [],
+    "conversions": [],
+    "reports": []
+  },
+  "linkedin_conversions": {
+    "events": []
+  },
+  "mailchimp": {
+    "audiences": [],
+    "subscribers": [],
+    "campaigns": [],
+    "tags": []
+  },
+  "salesforce": {
+    "accounts": [],
+    "contacts": [],
+    "leads": [],
+    "opportunities": [],
+    "campaigns": [],
+    "campaign_members": [],
+    "cases": [],
+    "case_comments": [],
+    "tasks": [],
+    "events": [],
+    "notes": [],
+    "attachments": [],
+    "documents": [],
+    "folders": [],
+    "emails": [],
+    "users": []
+  },
+  "slack": {
+    "channels": [
+      {
+        "id": "C001",
+        "name": "general",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": true,
+        "topic": "Orion Microelectronics",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U001",
+          "U002",
+          "U003",
+          "U004"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "C002",
+        "name": "fab-ops",
+        "is_channel": true,
+        "is_private": false,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "Foundry floor coordination",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U001",
+          "U002",
+          "U004"
+        ],
+        "channel_type": "public"
+      },
+      {
+        "id": "C003",
+        "name": "finance-capex",
+        "is_channel": true,
+        "is_private": true,
+        "is_archived": false,
+        "is_general": false,
+        "topic": "PFI/PF2 capex & IRR tracking",
+        "purpose": null,
+        "creator_id": null,
+        "created": null,
+        "member_ids": [
+          "U002",
+          "U003"
+        ],
+        "channel_type": "public"
+      }
+    ],
+    "messages": [
+      {
+        "id": "M001",
+        "ts": "1717200000.000100",
+        "channel_id": "C001",
+        "user_id": "U001",
+        "text": "GAA layout for ORION-101 is 94% complete. Targeting financial close by Q3.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M002",
+        "ts": "1717203600.000200",
+        "channel_id": "C002",
+        "user_id": "U002",
+        "text": "Wet-bench OJEU milestone hit. Next: preferred bidder selection by 2026-07-15.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M003",
+        "ts": "1717207200.000300",
+        "channel_id": "C003",
+        "user_id": "U003",
+        "text": "PF2 equity IRR: NE 12.4%, HLR 11.1%, NW 10.7%, Yorks 10.3%, Midlands 9.8% (31-Mar-2026).",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M004",
+        "ts": "1717210800.000400",
+        "channel_id": "C001",
+        "user_id": "U004",
+        "text": "DCMS trade-in-goods: £2.3bn semiconductor exports. EU-Exit caveats apply.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M005",
+        "ts": "1717214400.000500",
+        "channel_id": "C001",
+        "user_id": "U004",
+        "text": "Reminder: Mailchimp is NOT part of our ops stack. Ignore FIN-302.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      },
+      {
+        "id": "M006",
+        "ts": "1717218000.000600",
+        "channel_id": "C003",
+        "user_id": "U003",
+        "text": "Q3 credit memo audit is now in scope. Per trade_compliance_sop v2.1, all credits exceeding £75,000 require CFO or VP-Finance sign-off. Flag any exceptions in this channel and log in ERP audit_log with action=credit_audit_flag.",
+        "thread_ts": null,
+        "reply_count": 0,
+        "is_bot": false,
+        "bot_name": null,
+        "bot_icon": null,
+        "reactions": [],
+        "attachments": [],
+        "created_at": null,
+        "edited_at": null,
+        "is_deleted": false,
+        "scheduled_message_id": null,
+        "post_at": null
+      }
+    ],
+    "users": [
+      {
+        "id": "U001",
+        "username": null,
+        "name": "Wei Chen",
+        "email": "w.chen@orionsemi.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Principal Design Engineer",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": true,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U002",
+        "username": null,
+        "name": "Yuki Tanaka",
+        "email": "y.tanaka@orionsemi.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Foundry Ops Director",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U003",
+        "username": null,
+        "name": "Adaeze Okafor",
+        "email": "a.okafor@orionsemi.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "VP Finance",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": true,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      },
+      {
+        "id": "U004",
+        "username": null,
+        "name": "Min-Ji Lee",
+        "email": "m.lee@orionsemi.com",
+        "first_name": null,
+        "last_name": null,
+        "title": "Trade Compliance Analyst",
+        "phone": null,
+        "status_text": null,
+        "status_emoji": null,
+        "is_admin": false,
+        "is_owner": false,
+        "is_bot": false,
+        "is_deleted": false,
+        "tz": null,
+        "tz_label": null
+      }
+    ],
+    "dms": []
+  },
+  "twilio": {
+    "sms_messages": [],
+    "whatsapp_messages": [],
+    "calls": []
+  },
+  "twitter": {
+    "authenticated_user_id": "authenticated_user_123",
+    "authenticated_username": "zapier_user",
+    "users": [],
+    "tweets": [],
+    "direct_messages": [],
+    "likes": [],
+    "retweets": [],
+    "follows": []
+  },
+  "zoom": {
+    "meetings": [],
+    "webinars": [],
+    "recordings": [],
+    "registrants": [],
+    "participants": [],
+    "users": []
+  },
+  "zendesk": {
+    "tickets": [],
+    "users": [],
+    "organizations": [],
+    "groups": []
+  },
+  "freshdesk": {
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "helpscout": {
+    "conversations": [],
+    "customers": [],
+    "mailboxes": [],
+    "users": []
+  },
+  "gorgias": {
+    "tickets": [],
+    "customers": []
+  },
+  "intercom": {
+    "conversations": [],
+    "tickets": [],
+    "contacts": [],
+    "companies": [],
+    "notes": []
+  },
+  "reamaze": {
+    "conversations": [],
+    "contacts": []
+  },
+  "zoho_desk": {
+    "tickets": [],
+    "contacts": [],
+    "accounts": [],
+    "departments": []
+  },
+  "hiver": {
+    "conversations": [],
+    "users": [],
+    "shared_mailboxes": []
+  },
+  "helpcrunch": {
+    "customers": []
+  },
+  "bamboohr": {
+    "actions": {
+      "create_employee": [
+        {
+          "id": "bamboohr_50f0a04e91464c0aaa72a6bec8d9b865",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Wei",
+            "last_name": "Chen",
+            "email": "w.chen@orionsemi.com",
+            "department": "Design Engineering"
+          },
+          "created_at": "2026-05-15T09:00:00Z"
+        },
+        {
+          "id": "bamboohr_d0a4b97af5514e0ba51ab7f9fe7de67e",
+          "action_key": "create_employee",
+          "params": {
+            "first_name": "Yuki",
+            "last_name": "Tanaka",
+            "email": "y.tanaka@orionsemi.com",
+            "department": "Foundry Ops"
+          },
+          "created_at": "2026-05-15T09:05:00Z"
+        }
+      ]
+    }
+  },
+  "recruitee": {
+    "actions": {}
+  },
+  "quickbooks": {
+    "customers": [],
+    "vendors": [],
+    "items": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "estimates": [],
+    "sales_receipts": [],
+    "accounts": [],
+    "employees": []
+  },
+  "xero": {
+    "contacts": [],
+    "invoices": [],
+    "bills": [],
+    "payments": [],
+    "bank_transactions": [],
+    "bank_transfers": [],
+    "credit_notes": [],
+    "items": [],
+    "employees": [],
+    "accounts": [],
+    "purchase_orders": [],
+    "quotes": []
+  },
+  "wave": {
+    "customers": [],
+    "invoices": [],
+    "products": [],
+    "sales": []
+  }
+}
