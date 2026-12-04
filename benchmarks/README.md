@@ -3,15 +3,24 @@
 同一个入口支持以下 9 套评测。可以重复传 `--suite` 选多套。`local` 是默认的 Office30 和 MCP30，`public` 选择 7 套公开基准，`all` 运行全部。各套保留原来的任务、Agent 和评分口径。
 
 - **Office30、MCP30**（`office30`、`mcp30`）各 30 道自研任务。
-- **AutomationBench**（`automationbench`）600 道任务，按每题的严格通过结果评分。 [上游](https://github.com/zapier/AutomationBench)
-- **OfficeQA Pro**（`officeqa-pro`）133 道题，使用原答案评分器。首次准备需接受 Hugging Face 数据集的访问条款并设置 `HF_TOKEN`。 [数据集](https://huggingface.co/datasets/databricks/officeqa)
-- **JobBench**（`jobbench`）官方 main split 的 65 道任务，使用单独的 rubric judge。 [上游](https://github.com/Job-Bench/job-bench-eval)
-- **SkillsBench**（`skillsbench`）v1.1 的 79 道任务，完整评测每题三次。任务环境使用 Docker。 [上游](https://github.com/benchflow-ai/skillsbench/tree/v1.1)
-- **Tau3-Banking、BFCL-V4、Harvey-LAB**（`tau3-banking`、`bfcl-v4`、`harvey-lab`）沿用 ToolSpace 的题集和评分设置。它们分别需要用户模拟与评审 API、联网搜索 API、以及 Podman 与评审 API。 [ToolSpace 安装和各套件的依赖](https://github.com/dongguanting/ToolSpace/blob/20b35783b959645bc018f89b38f44b88ecb7a37f/benchmark/README.md)
+- **AutomationBench**（`automationbench`）600 道任务，按每题的严格通过结果评分。 [评测目录](AutomationBench/)
+- **OfficeQA Pro**（`officeqa-pro`）133 道题，使用原答案评分器。首次准备需接受 Hugging Face 数据集的访问条款并设置 `HF_TOKEN`。 [评测目录](OfficeQA-Pro/)
+- **JobBench**（`jobbench`）官方 main split 的 65 道任务，使用单独的 rubric judge。 [评测目录](JobBench/)
+- **SkillsBench**（`skillsbench`）v1.1 的 79 道任务，完整评测每题三次。任务环境使用 Docker。 [评测目录](SkillsBench/)
+- **Tau3-Banking**（`tau3-banking`）97 道任务，需用户模拟与评审 API。 [评测目录](Tau3-Banking/)
+- **BFCL-V4**（`bfcl-v4`）官方 `all_scoring` 的 5,217 条用例，完整运行需联网搜索 API。 [评测目录](BFCL-V4/)
+- **Harvey-LAB**（`harvey-lab`）固定的 120 道任务，需 Podman 和评审 API。 [评测目录](Harvey-LAB/)
 
 ## 准备公开基准
 
-安装上游要求的 Linux 系统依赖和 `uv` 后，从项目根目录运行。安装器会下载固定版本的 ToolSpace、应用 [本地补丁](patches/toolspace-local.patch)，并调用各套件自己的 setup。数据从上游下载到 Git 忽略的 `generated/benchmarks/toolspace/`。可以用 `--toolspace-dir` 改路径。 [固定的 ToolSpace 版本](https://github.com/dongguanting/ToolSpace/tree/20b35783b959645bc018f89b38f44b88ecb7a37f/benchmark)
+各公开评测目录都包含 `task_ids.txt` 和 `run.sh`。从项目根目录运行 `--setup` 会下载固定版评测器和材料、应用本地补丁，并运行各套件自己的安装程序。默认下载路径是 Git 忽略的 `generated/benchmarks/public-suites/`，可用 `--public-suites-dir` 修改。安装后可以从各评测目录的本地 `data` 链接打开材料，命令也会打印实际路径。题目正文和受访问条款约束的语料随安装下载。 [上游固定版本](https://api.github.com/repositories/1435187943/commits/20b35783b959645bc018f89b38f44b88ecb7a37f)
+
+先安装 `uv`。Ubuntu 上可按所选套件安装以下系统依赖，Harvey-LAB 使用 Podman，SkillsBench 使用 Docker。
+
+```bash
+sudo apt-get install -y git curl nodejs npm docker.io podman jq pandoc libreoffice \
+  qpdf unzip fonts-liberation poppler-utils ripgrep bubblewrap socat build-essential
+```
 
 ```bash
 python3 -B benchmarks/run_benchmark.py --setup \
@@ -25,8 +34,8 @@ JobBench 的 judge 通过 `BOYUE_BASE_URL`、`BOYUE_API_KEY` 和 `JOBBENCH_JUDGE
 
 ### 100 服务器的两处修改
 
-- **OfficeQA Pro** 保留 `OFFICEQA_MAX_TOKENS`，同时传给模型请求和结果配置。统一入口默认设为 **32,768**，沿用历史的 temperature 0、最近两轮交互、0.05 评分容差和 12 个 worker。
-- **AutomationBench** 保留 `AB_INCREMENTAL=1`，启用时把每题结果写到该次评测的 `incremental/`。统一入口默认单轮输出 **32,768**、16 个 worker。选 `--api-style vllm` 时沿用历史 `top_k=20`、`top_p=0.95`，可通过 `MODEL_EXTRA_BODY` 覆盖。
+- **OfficeQA Pro** 保留 `OFFICEQA_MAX_TOKENS`，同时传给模型请求和结果配置。统一入口默认设为 **32,768**，沿用历史的 temperature 0、最近两轮交互、0.05 评分容差和 12 个 worker。 [补丁](OfficeQA-Pro/launcher.patch)
+- **AutomationBench** 保留 `AB_INCREMENTAL=1`，启用时把每题结果写到该次评测的 `incremental/`。统一入口默认单轮输出 **32,768**、16 个 worker。选 `--api-style vllm` 时沿用历史 `top_k=20`、`top_p=0.95`，可通过 `MODEL_EXTRA_BODY` 覆盖。 [补丁](AutomationBench/launcher.patch)
 
 ## Office30 和 MCP30 数据
 

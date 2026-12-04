@@ -15,7 +15,7 @@ ROOT = HERE.parent
 sys.path.insert(0, str(ROOT / "data-synthesis/workflow"))
 
 import run as workflow
-import toolspace
+import public_suites
 from infer import discover_tasks, task_key
 from review import inventory
 
@@ -23,8 +23,8 @@ DEFAULT_MAX_TOKENS = 32768
 DEFAULT_TIMEOUTS = {"office30": 1800, "mcp30": 1200}
 SUITE_GROUPS = {
     "local": tuple(DEFAULT_TIMEOUTS),
-    "public": tuple(toolspace.SUITES),
-    "all": (*DEFAULT_TIMEOUTS, *toolspace.SUITES),
+    "public": tuple(public_suites.SUITES),
+    "all": (*DEFAULT_TIMEOUTS, *public_suites.SUITES),
 }
 
 
@@ -62,7 +62,7 @@ def checked_suites() -> dict[str, Path]:
 def parse_args():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--suite", action="append",
-                        choices=(*SUITE_GROUPS, *DEFAULT_TIMEOUTS, *toolspace.SUITES),
+                        choices=(*SUITE_GROUPS, *DEFAULT_TIMEOUTS, *public_suites.SUITES),
                         help="benchmark or group, repeatable (default: local)")
     parser.add_argument("--model", help="served model ID")
     parser.add_argument("--base-url", help="OpenAI-compatible API base URL")
@@ -76,8 +76,8 @@ def parse_args():
     parser.add_argument("--workers", type=int, help="overwrite the benchmark's default concurrency")
     parser.add_argument("--timeout", type=int, help="seconds per task for Office30 or MCP30")
     parser.add_argument("--limit", type=int, help="limit selected tasks in each benchmark")
-    parser.add_argument("--toolspace-dir", type=Path, default=ROOT / "generated/benchmarks/toolspace",
-                        help="directory for the pinned ToolSpace checkout")
+    parser.add_argument("--public-suites-dir", type=Path, default=ROOT / "generated/benchmarks/public-suites",
+                        help="directory for the pinned public benchmark checkout")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--setup", action="store_true", help="install the selected benchmark dependencies")
     mode.add_argument("--check-data", action="store_true", help="validate selected benchmark data without model calls")
@@ -110,24 +110,32 @@ def inference_command(args, path: Path, output: Path, suite: str) -> list[str]:
     return command
 
 
-def toolspace_command(args, root: Path, suite: str, output: Path | None = None) -> int:
-    command = toolspace.suite_command(root, suite, setup=args.setup, check=args.check_data,
+def public_command(args, root: Path, suite: str, output: Path | None = None) -> int:
+    command = public_suites.suite_command(root, suite, setup=args.setup, check=args.check_data,
                                       output=output, limit=None if args.setup else args.limit)
     name = output.parent.name if output else "data-check"
     name = "benchmark-" + workflow.digest({"name": name})[:12]
-    env = toolspace.suite_environment(args, suite, name)
-    return subprocess.run(command, env=env, cwd=root, check=False).returncode
+    env = public_suites.suite_environment(args, suite, name)
+    status = subprocess.run(command, env=env, cwd=root, check=False).returncode
+    if status == 0 and (args.setup or args.check_data):
+        data = public_suites.data_location(root, suite, env)
+        if args.setup:
+            data = public_suites.expose_data(suite, data)
+        print(f"{suite} data: {data}", flush=True)
+    return status
 
 
 def main() -> int:
     args = parse_args()
     chosen = selected_suites(args.suite)
     local = [suite for suite in chosen if suite in DEFAULT_TIMEOUTS]
-    external = [suite for suite in chosen if suite in toolspace.SUITES]
+    external = [suite for suite in chosen if suite in public_suites.SUITES]
+    for suite in external:
+        public_suites.check_index(suite)
     suites = checked_suites() if local else {}
     if args.check_data and local:
         print("Verified 30 Office and 30 MCP task packages and their holdout IDs.")
-    toolspace_root = toolspace.checkout_at(args.toolspace_dir.resolve(), install=args.setup) if external else None
+    public_root = public_suites.checkout_at(args.public_suites_dir.resolve(), install=args.setup) if external else None
 
     if args.setup or args.check_data:
         failures = []
@@ -136,7 +144,7 @@ def main() -> int:
             if code:
                 failures.append("office30")
         for suite in external:
-            if toolspace_command(args, toolspace_root, suite):
+            if public_command(args, public_root, suite):
                 failures.append(suite)
         return report_failures(failures)
     workflow.configure_api(args)
@@ -163,7 +171,7 @@ def main() -> int:
             if suite in suites:
                 code = subprocess.run(inference_command(args, suites[suite], destination, suite), check=False, cwd=ROOT).returncode
             else:
-                code = toolspace_command(args, toolspace_root, suite, destination)
+                code = public_command(args, public_root, suite, destination)
             if code:
                 failures.append(suite)
     return report_failures(failures)

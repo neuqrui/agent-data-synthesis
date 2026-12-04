@@ -84,7 +84,7 @@ python3 -B data-synthesis/workflow/run.py audit \
 
 ## Benchmark 评测
 
-统一入口支持 Office30、MCP30、AutomationBench、OfficeQA Pro、JobBench、SkillsBench、Tau3-Banking、BFCL-V4 和 Harvey-LAB。100 服务器上的 OfficeQA Pro 输出上限配置和 AutomationBench 逐题落盘功能随安装补丁保留。 [任务、准备命令与 Qwen safe-parser 配置](benchmarks/README.md)
+统一入口支持 9 套评测，每套公开基准有独立目录和任务索引。 [AutomationBench](benchmarks/AutomationBench/) · [OfficeQA Pro](benchmarks/OfficeQA-Pro/) · [JobBench](benchmarks/JobBench/) · [SkillsBench](benchmarks/SkillsBench/) · [完整评测指南](benchmarks/README.md)
 
 ## 项目结构
 

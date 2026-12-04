@@ -21,23 +21,3 @@
      if len(selected) != 600:
          cmd += ["--tasks", ",".join(map(_task_name, selected))]
      if os.getenv("MODEL_REASONING_EFFORT"):
---- a/benchmark/OfficeQA-Pro/run.py
-+++ b/benchmark/OfficeQA-Pro/run.py
-@@ -46,7 +46,7 @@
-     env.update(
-         MODEL_NAME=env["MODEL"],
-         MODEL_TEMPERATURE="0",
--        MODEL_MAX_TOKENS="8192",
-+        MODEL_MAX_TOKENS=os.getenv("OFFICEQA_MAX_TOKENS", "8192"),
-         OFFICEQA_MAX_STEPS="200",
-         OFFICEQA_CONTEXT_WINDOW="2",
-         MODEL_REASONING_EFFORT=env.get("MODEL_REASONING_EFFORT", "max"),
-@@ -62,7 +62,7 @@
-             "temperature": 0,
-             "max_steps": 200,
-             "task_timeout": 2700,
--            "max_tokens": 8192,
-+            "max_tokens": int(os.getenv("OFFICEQA_MAX_TOKENS", "8192")),
-             "context_window": 2,
-             "reasoning_effort": env["MODEL_REASONING_EFFORT"],
-             "tolerance": 0.05,

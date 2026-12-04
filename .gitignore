@@ -10,6 +10,7 @@ datasets/
 .seed-cache/
 seed-release/
 generated/
+benchmarks/*/data
 runs/
 logs/
 *.tar
