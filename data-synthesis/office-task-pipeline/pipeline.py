@@ -729,6 +729,8 @@ def write_opencode_config(
             },
         ],
     }
+    if os.getenv("OPENCODE_DISABLE_PRUNE") == "1":
+        config["compaction"] = {"auto": True, "prune": False}
     if mcp_servers:
         config["mcp"] = {"servers": mcp_servers}
     if system_prompt is not None:

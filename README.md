@@ -2,6 +2,12 @@
 
 从已审核的材料组包生成 Office 文件任务，或用现有 MCP Server 和组包生成可重置的业务世界与工具任务。两条路线共用审题、推理和轨迹复核。Office 的模板匹配、Designer 和 Writer 沿用 [K2-Horizon §5.9](https://arxiv.org/html/2611.21003v1#S5.SS9) 的阶段设计。MCP 的环境插件和业务世界结构见 [MCP 设计](docs/mcp-design.md)。
 
+## General Work 后训练实验
+
+[实验复现](general-work/README.md) · [数据卡](general-work/DATASET.md) · [训练曲线与逐题得分](general-work/results) · [第 5 章](https://neuqrui.github.io/Agentic-rl-recipe/#practice-overview)
+
+我们用 Qwen3.8-27B 采集 Office 和 MCP 轨迹，筛出 472 条示范对 Qwen3.5-4B 做 SFT，再在 398 个可重置任务上运行 GRPO。实验页汇总了同一条训练路线的四个 checkpoint。下文的通用合成工具也支持替换出题与解题模型。
+
 ## 数据合成流程图
 
 ![横向三阶段数据合成流程图, Office 与 MCP 汇入共享审题, 再独立推理并复核](docs/images/synthesis-workflow.svg)

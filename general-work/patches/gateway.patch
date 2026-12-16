@@ -1,0 +1,80 @@
+diff --git a/tests/uni_agent/gateway/adapters/test_openai_adapter.py b/tests/uni_agent/gateway/adapters/test_openai_adapter.py
+index e678ace..eff49b2 100644
+--- a/tests/uni_agent/gateway/adapters/test_openai_adapter.py
++++ b/tests/uni_agent/gateway/adapters/test_openai_adapter.py
+@@ -278,3 +278,48 @@ def test_openai_to_internal_treats_null_tool_calls_as_absent():
+         allowed_sampling_keys=ALLOWED_SAMPLING_KEYS,
+     )
+     assert req["messages"][1] == {"role": "assistant", "content": "FIRST"}
++
++
++@pytest.mark.cpu
++@pytest.mark.level0
++def test_openai_to_internal_treats_empty_reasoning_content_as_absent():
++    """OpenCode echoes ``reasoning_content: ""`` on assistant turns that had no
++    reasoning; empty/null values must lower identically to absent so chain
++    prefix matching does not spuriously roll back, while non-empty reasoning is
++    preserved and non-string values still raise MalformedRequestError."""
++    from uni_agent.gateway.adapters.openai_chat import openai_to_internal
++    from uni_agent.gateway.adapters.types import MalformedRequestError
++
++    for empty_val in ("", None):
++        req = openai_to_internal(
++            {
++                "messages": [
++                    {"role": "user", "content": "hi"},
++                    {"role": "assistant", "content": "FIRST", "reasoning_content": empty_val},
++                    {"role": "user", "content": "more"},
++                ]
++            },
++            base_sampling_params={},
++            allowed_sampling_keys=ALLOWED_SAMPLING_KEYS,
++        )
++        assert req["messages"][1] == {"role": "assistant", "content": "FIRST"}
++
++    with_reasoning = openai_to_internal(
++        {
++            "messages": [
++                {"role": "user", "content": "hi"},
++                {"role": "assistant", "content": "FIRST", "reasoning_content": "step by step"},
++                {"role": "user", "content": "more"},
++            ]
++        },
++        base_sampling_params={},
++        allowed_sampling_keys=ALLOWED_SAMPLING_KEYS,
++    )
++    assert with_reasoning["messages"][1]["reasoning_content"] == "step by step"
++
++    with pytest.raises(MalformedRequestError):
++        openai_to_internal(
++            {"messages": [{"role": "assistant", "content": "x", "reasoning_content": 123}]},
++            base_sampling_params={},
++            allowed_sampling_keys=ALLOWED_SAMPLING_KEYS,
++        )
+diff --git a/uni_agent/gateway/adapters/openai_chat.py b/uni_agent/gateway/adapters/openai_chat.py
+index 1592ece..bd4a989 100644
+--- a/uni_agent/gateway/adapters/openai_chat.py
++++ b/uni_agent/gateway/adapters/openai_chat.py
+@@ -194,7 +194,8 @@ def _normalize_message(message: Any) -> dict[str, Any]:
+         reasoning_content = message["reasoning_content"]
+         if reasoning_content is not None and not isinstance(reasoning_content, str):
+             raise MalformedRequestError("message.reasoning_content must be a string or null")
+-        normalized["reasoning_content"] = reasoning_content
++        if reasoning_content:
++            normalized["reasoning_content"] = reasoning_content
+     return normalized
+
+
+diff --git a/uni_agent/gateway/session/codec.py b/uni_agent/gateway/session/codec.py
+index 0261512..a42fd15 100644
+--- a/uni_agent/gateway/session/codec.py
++++ b/uni_agent/gateway/session/codec.py
+@@ -550,6 +550,8 @@ class MessageCodec:
+         """Canonicalize one message before session prefix comparison."""
+         normalized = dict(message)
+         normalized.pop("tool_call_id", None)
++        if not normalized.get("reasoning_content"):
++            normalized.pop("reasoning_content", None)
+         tool_calls = normalized.get("tool_calls")
+         if not isinstance(tool_calls, list):
+             return normalized

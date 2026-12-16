@@ -1,0 +1,112 @@
+--- a/verl/trainer/ppo/v1/trainer_base.py
++++ b/verl/trainer/ppo/v1/trainer_base.py
+@@ -1600,6 +1600,8 @@
+         if self.config.trainer.critic_warmup <= self.global_steps:
+             actor_global_mini_batch_size = self.config.actor_rollout_ref.actor.ppo_mini_batch_size
+             actor_global_mini_batch_size *= self.config.actor_rollout_ref.rollout.n
++            if self.config.trainer.v1.get("pad_actor_batch_to_dp", False):
++                actor_global_mini_batch_size += (-actor_global_mini_batch_size) % dp_size
+             required_multiple = math.lcm(required_multiple, actor_global_mini_batch_size)
+
+         # Notice lcm(a, b, c) == lcm(lcm(a, b), c), so it is optimal.
+@@ -1742,13 +1744,14 @@
+
+     def _compute_advantage(self, batch: KVBatchMeta, metrics: dict) -> KVBatchMeta:
+         """Compute the advantage of the batch."""
+-        fields = ["uid", "response_mask", "rm_scores", "rollout_log_probs", "old_log_probs", "ref_log_prob", "values"]
++        fields = ["uid", "response_mask", "rm_scores", "num_turns", "rollout_log_probs", "old_log_probs", "ref_log_prob", "values"]
+         data = tq.kv_batch_get(keys=batch.keys, partition_id=batch.partition_id, select_fields=fields)
+
+         response_mask = data["response_mask"]
+         data = DataProto(batch=data.to_padded_tensor())
+         data.batch["token_level_scores"] = data.batch["rm_scores"]
+         data.non_tensor_batch["uid"] = np.array(data.batch.pop("uid").tolist(), dtype=object)
++        _ltp_num_turns = np.array(data.batch.pop("num_turns").tolist(), dtype=np.float64) if "num_turns" in data.batch.keys() else None
+
+         # 1. apply kl penalty to rewards
+         if self.config.algorithm.use_kl_in_reward:
+@@ -1758,6 +1761,21 @@
+             metrics.update(kl_metrics)
+         else:
+             data.batch["token_level_rewards"] = data.batch["token_level_scores"]
++
++        # 1b. Optional MiniMax-M4 within-group bounded joint length + turn penalty
++        _ltp_max = float(os.getenv("GRPO_LENGTH_TURN_PENALTY_MAX", "0") or "0")
++        if _ltp_max > 0.0 and _ltp_num_turns is not None:
++            from examples.office_grpo.length_turn_penalty import apply_group_length_turn_penalty
++            data.batch["token_level_rewards"], _ltp_metrics = apply_group_length_turn_penalty(
++                data.batch["token_level_rewards"],
++                data.batch["response_mask"],
++                data.non_tensor_batch["uid"],
++                _ltp_num_turns,
++                max_penalty=_ltp_max,
++                quantile=float(os.getenv("GRPO_LENGTH_TURN_PENALTY_QUANTILE", "0.25")),
++                pos_threshold=float(os.getenv("GRPO_LENGTH_TURN_PENALTY_POS_THRESHOLD", "0.50")),
++            )
++            metrics.update(_ltp_metrics)
+
+         # 2. Compute rollout correction: IS weights, rejection sampling, and metrics
+         # Only runs in decoupled mode (computes once per batch using stable π_old)
+@@ -1828,6 +1846,9 @@
+         """Update the actor network."""
+         ppo_mini_batch_size = self.config.actor_rollout_ref.actor.ppo_mini_batch_size
+         ppo_mini_batch_size = ppo_mini_batch_size * self.config.actor_rollout_ref.rollout.n
++        if self.config.trainer.v1.get("pad_actor_batch_to_dp", False):
++            # _balance_batch already appended only loss-masked rows for this update.
++            ppo_mini_batch_size = len(batch)
+         calculate_entropy = self.config.actor_rollout_ref.actor.calculate_entropy or (
+             self.config.actor_rollout_ref.actor.entropy_coeff != 0.0
+         )
+--- a/verl/utils/config.py
++++ b/verl/utils/config.py
+@@ -132,7 +132,18 @@
+     # number of GPUs total
+     n_gpus = config.trainer.n_gpus_per_node * config.trainer.nnodes
+
+-    if not config.actor_rollout_ref.actor.use_dynamic_bsz:
++    # A single GRPO actor update may pad to the DP multiple with loss-masked samples.
++    pad_actor_batch = config.trainer.get("v1", {}).get("pad_actor_batch_to_dp", False)
++    if pad_actor_batch and (
++        not config.trainer.get("use_v1", False)
++        or config.trainer.v1.trainer_mode != "colocate_async"
++        or not config.trainer.balance_batch
++        or use_critic
++        or config.actor_rollout_ref.actor.ppo_mini_batch_size != config.data.train_batch_size
++    ):
++        raise ValueError("DP padding requires a balanced colocated V1 run with one actor mini-batch and no critic")
++
++    if not config.actor_rollout_ref.actor.use_dynamic_bsz and not pad_actor_batch:
+         if config.actor_rollout_ref.actor.strategy == "megatron":
+             model_parallel_size = (
+                 config.actor_rollout_ref.actor.megatron.tensor_model_parallel_size
+--- a/verl/utils/tracking.py
++++ b/verl/utils/tracking.py
+@@ -141,13 +141,21 @@
+
+             if config is None:
+                 config = {}  # make sure config is not None, otherwise **config will raise error
+-            swanlab.init(
+-                project=project_name,
+-                experiment_name=experiment_name,
+-                config={"FRAMEWORK": "verl", **config},
+-                logdir=SWANLAB_LOG_DIR,
+-                mode=SWANLAB_MODE,
+-            )
++            init_kwargs = {
++                "project": project_name,
++                "experiment_name": experiment_name,
++                "config": {"FRAMEWORK": "verl", **config},
++                "logdir": SWANLAB_LOG_DIR,
++                "mode": SWANLAB_MODE,
++            }
++            # Resume the same cloud run when the caller passes the existing id.
++            run_id = os.environ.get("SWANLAB_RUN_ID") or None
++            resume = os.environ.get("SWANLAB_RESUME") or None
++            if run_id:
++                init_kwargs["id"] = run_id
++            if resume:
++                init_kwargs["resume"] = resume
++            swanlab.init(**init_kwargs)
+             self.logger["swanlab"] = swanlab
+
+         if "vemlp_wandb" in default_backend:
