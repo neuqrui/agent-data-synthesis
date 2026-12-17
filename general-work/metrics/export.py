@@ -19,12 +19,12 @@ def save(out, keys, series):
         writer.writerows([s, *(series[k][s] for k in keys)] for s in steps)
 
 
-def swanlab(path):
+def swanlab(path, keys=RL):
     from swanlab.proto.swanlab.record.v1.record_pb2 import Record
     from swanlab.sdk.internal.core_python.store import DataStoreReader
     reader = DataStoreReader()
     reader.open(path)
-    data = {k: {} for k in RL}
+    data = {k: {} for k in keys}
     try:
         while (raw := reader.scan()) is not None:
             rec = Record.FromString(raw)

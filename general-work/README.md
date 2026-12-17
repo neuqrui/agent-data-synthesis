@@ -107,3 +107,27 @@ python3 -m pip install tensorboard swanlab==0.8.4
 python3 general-work/metrics/export.py --sft /path/to/events-directory \
     --rl /path/to/run.swanlab --out generated/exported-metrics
 ```
+
+### 异步采样与稳定性
+
+[stability.csv](results/stability.csv) 按运行和 step 保留 205 条记录，列名沿用 SwanLab 的指标名。四次运行的 step 独立计数。
+
+| Run | 步数 | 实验设置 |
+| --- | ---: | --- |
+| oyiofo3u | 15 | DAPO，学习率 1e-5 |
+| tj1foggo | 74 | MCP 191，40K 上下文，单轮 4K |
+| pf8jzkui | 18 | 混合任务，262K 上下文，单轮 8K |
+| 9x5qpga7 | 98 | LenPen96K，主实验 |
+
+对参与更新的轨迹，记更新前的策略版本为 v，轨迹起止版本为 a、b。三个指标分别为 `trajectory_spans` = b − a + 1、`trajectory_staleness` = v − b 和 `trajectory_staleness_worst` = v − a。每步分别保留平均值和最大值。跨步统计时对每个 step 等权平均。
+
+淘汰事件只在记录到事件的 step 填值。按派发时间淘汰的 prompt 见 `off_policy/evicted_samples`，执行失败另记在 `rollout_failure/evicted_samples`。主实验的长度惩罚前后得分请读取 rl.csv，stability.csv 中的 `critic/score/mean` 是 verl 的独立统计项。
+
+从本地 SwanLab 文件重新导出时，可重复传入 `--run`。
+
+```bash
+python3 general-work/metrics/stability.py \
+    --run oyiofo3u /path/to/dapo.swanlab --run tj1foggo /path/to/mcp.swanlab \
+    --run pf8jzkui /path/to/long.swanlab --run 9x5qpga7 /path/to/lenpen.swanlab \
+    --out generated/exported-metrics/stability.csv
+```
