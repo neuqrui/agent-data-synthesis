@@ -4,10 +4,10 @@ import hashlib
 from pathlib import Path
 
 from huggingface_hub import HfApi, CommitOperationAdd
+from splits import FILES, training_ids
 
 HERE = Path(__file__).resolve().parent
 REPO = "neuqrui/general-work-qwen38-27b"
-FILES = {"office.jsonl.gz", "mcp.jsonl.gz", "manifest.jsonl", "sft_order.json", "sft.parquet", "tasks.tar.gz"}
 
 
 def publish(root, upload):
@@ -22,6 +22,7 @@ def publish(root, upload):
         with path.open("rb") as stream:
             if hashlib.file_digest(stream, "sha256").hexdigest() != digest:
                 raise ValueError(name)
+    training_ids(root)
     paths = {name: root / name for name in FILES}
     paths.update({"README.md": HERE / "DATASET.md", "SHA256SUMS": sums})
     print(REPO, sorted(paths))

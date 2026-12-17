@@ -1,50 +1,54 @@
-"""Verify and unpack General Work, validate split provenance and rebuild RL parquet."""
+"""Verify the General Work release, unpack train and eval separately and check RL inputs."""
 import argparse
 import hashlib
 import json
 import tarfile
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pyarrow.parquet as pq
 from examples.office_grpo.mcp_grpo import prepare
+from splits import ARCHIVES, FILES, evaluation_ids, training_ids
 
 ROOT = Path(__file__).resolve().parents[1]
-FILES = {"manifest.jsonl", "sft_order.json", "sft.parquet", "tasks.tar.gz", "office.jsonl.gz", "mcp.jsonl.gz"}
 
 
 def unpack(root):
-    checks = {}
-    for line in (root / "SHA256SUMS").read_text().splitlines():
-        digest, name = line.split()
-        checks[name] = digest
+    checks = {name: digest for digest, name in
+              (line.split() for line in (root / "SHA256SUMS").read_text().splitlines())}
     if checks.keys() != FILES:
         raise ValueError("Unexpected release manifest")
     for name in FILES:
         with (root / name).open("rb") as f:
             if hashlib.file_digest(f, "sha256").hexdigest() != checks[name]:
                 raise ValueError(f"Checksum mismatch for {name}")
-    with tarfile.open(root / "tasks.tar.gz") as archive:
-        for item in archive:
-            if not item.isfile() or item.name.split("/")[0] not in {"train", "eval"}:
-                raise ValueError(item.name)
-            archive.extract(item, root, filter="data")
+    for name, prefix in ARCHIVES.items():
+        with tarfile.open(root / name) as archive:
+            for item in archive:
+                parts = Path(item.name).parts
+                if not item.isfile() or not parts or parts[0] != prefix or ".." in parts:
+                    raise ValueError(item.name)
+                archive.extract(item, root, filter="data")
 
 
 def validate(root):
-    sft = pq.read_table(root / "sft.parquet", columns=["task_id"])["task_id"].to_pylist()
-    if len(set(sft)) != 472 or sft != json.loads((root / "sft_order.json").read_text()):
-        raise ValueError("Unexpected SFT membership or order")
-    prepare(root / "manifest.jsonl", root / "train", root / "rl/train.parquet", 398)
-    ids = {json.loads(x)["task_id"] for x in (root / "manifest.jsonl").read_text().splitlines()}
-    if not ids <= set(sft):
-        raise ValueError("Unexpected RL tasks")
-    for suite, n, seen in [("office30", 30, 0), ("mcp23", 23, 23)]:
+    order, ids = training_ids(root)
+    manifest = {json.loads(x)["task_dir"] for x in (root / "manifest.jsonl").read_text().splitlines()}
+    packages = {str(p.parent.relative_to(root)) for p in (root / "train").glob("*/*/task.toml")}
+    if packages != manifest:
+        raise ValueError("Training archive differs from manifest")
+    with TemporaryDirectory() as tmp:
+        rebuilt = Path(tmp) / "train.parquet"
+        prepare(root / "manifest.jsonl", root / "train", rebuilt, len(ids))
+        if not pq.read_table(rebuilt).equals(pq.read_table(root / "rl/train.parquet")):
+            raise ValueError("RL Parquet differs from the task instructions")
+    for suite, expected in evaluation_ids().items():
         tasks = sorted((root / "eval" / suite).glob("*/task.toml"))
-        task_ids = {p.parent.name for p in tasks}
-        if len(tasks) != n or ids & task_ids or len(set(sft) & task_ids) != seen:
+        if {p.parent.name for p in tasks} != expected:
             raise ValueError(f"Unexpected {suite} split")
         (root / f"{suite}.txt").write_text("".join(f"{p.parent.resolve()}\n" for p in tasks))
-        print(f"{suite}: {n} tasks, {seen} seen in SFT, 0 in RL")
+        print(f"{suite}: {len(tasks)} tasks, 0 seen in SFT, 0 in RL")
+    print(f"Verified {len(order)} SFT rows and {len(ids)} RL tasks")
 
 
 if __name__ == "__main__":

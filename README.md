@@ -4,9 +4,9 @@
 
 ## General Work 后训练实验
 
-[实验复现](general-work/README.md) · [数据卡](general-work/DATASET.md) · [训练曲线与逐题得分](general-work/results) · [第 5 章](https://neuqrui.github.io/Agentic-rl-recipe/#practice-overview)
+[训练与评测数据](https://huggingface.co/datasets/neuqrui/general-work-qwen38-27b) · [实验复现](general-work/README.md) · [数据卡](general-work/DATASET.md) · [训练曲线与逐题得分](general-work/results) · [第 5 章](https://neuqrui.github.io/Agentic-rl-recipe/#practice-overview)
 
-我们用 Qwen3.8-27B 采集 Office 和 MCP 轨迹，筛出 472 条示范对 Qwen3.5-4B 做 SFT，再在 398 个可重置任务上运行 GRPO。实验页汇总了同一条训练路线的四个 checkpoint。下文的通用合成工具也支持替换出题与解题模型。
+我们用 Qwen3.8-27B 采集 Office 和 MCP 轨迹。公开版包含 449 条 SFT 示范和 398 个 GRPO 任务，两阶段都排除了 MCP 23 和 Office 30。实验页保留原始 SFT v3（472 条）的训练曲线与评测结果。下文的通用合成工具也支持替换出题与解题模型。
 
 ## 数据合成流程图
 

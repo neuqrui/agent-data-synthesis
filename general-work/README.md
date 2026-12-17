@@ -1,8 +1,10 @@
 # General Work · Qwen3.5-4B
 
-[第 5 章](https://neuqrui.github.io/Agentic-rl-recipe/#practice-overview) · [原始材料](https://huggingface.co/datasets/neuqrui/agent-data-synthesis-seeds) · [27B 数据卡](DATASET.md) · [训练日志和逐题分数](results/)
+[第 5 章](https://neuqrui.github.io/Agentic-rl-recipe/#practice-overview) · [原始材料](https://huggingface.co/datasets/neuqrui/agent-data-synthesis-seeds) · [27B 数据与任务包](https://huggingface.co/datasets/neuqrui/general-work-qwen38-27b) · [数据卡](DATASET.md) · [训练日志和逐题分数](results/)
 
-同一条训练路线的四个 checkpoint。4B Base 是初始模型。SFT v3 指第 3 个 epoch 结束的 Step 177。LenPen96K 从这份权重开始，RL 步数从头计数。
+**公开训练集**包含 449 条示范（Office 207、MCP 242）和 398 个 RL 任务（Office 207、MCP 191）。MCP 23 与 Office 30 单独存放在 eval.tar.gz，与两个训练集均无 task ID 重叠。
+
+**历史结果**对应原始 472 条 SFT v3，其中有 23 条与 MCP 评测任务同 ID。公开版尚未重新训练。4B Base 是初始模型。SFT v3 指第 3 个 epoch 结束的 Step 177。LenPen96K 从这份权重开始，RL 步数从头计数。
 
 ## 先复算结果
 
@@ -27,23 +29,24 @@ python3 general-work/metrics/windows.py --out generated/chapter-5-curves
 
 ## 1　原始资料与任务合成
 
-用 `bash scripts/download-seeds.sh` 下载 2,695 个材料包。按[合成指南](../README.md)分别用独立目录运行 office 和 mcp 两条路线。先用 synthesize 生成任务和评分器，再用 infer 连接 Qwen3.8-27B，最后用 audit 复核。当前通用流水线支持其他出题模型。历史实验的准确划分以[数据卡](DATASET.md)中的入选标记和顺序为准。
+用 `bash scripts/download-seeds.sh` 下载 2,695 个材料包。按[合成指南](../README.md)分别用独立目录运行 office 和 mcp 两条路线。先用 synthesize 生成任务和评分器，再用 infer 连接 Qwen3.8-27B，最后用 audit 复核。当前通用流水线支持其他出题模型。公开训练集的划分和筛选规则见[数据卡](DATASET.md)。
 
 - [Office](../data-synthesis/office-task-pipeline/) 负责任务模板、文件处理、OpenCode 执行和轨迹导出。[MCP](../data-synthesis/mcp-world-pipeline/) 提供业务世界和服务适配器。
 - [run_audit_400.py](run_audit_400.py) 是送入 RL 前的二次审题工具。它会在指定的任务副本内写回评分规则，使用 host 网络访问本机的 27B 服务。对新数据可用 `AUDIT_PORTS=8035 python3 general-work/run_audit_400.py --root /path/to/copy --limit 4`，副本根目录下应有 office 和 mcp。历史训练包已完成审题，无需重复运行。
 
 ## 2　还原训练数据
 
-用 Python 3.12 和 PyArrow。将数据卡中的六个数据文件和 SHA256SUMS 放到 `generated/general-work/`，也可以设置绝对路径 `WORK_DATA`。首次解包使用干净目录。只加载自己信任的任务包，并在独立的 Linux 环境中运行代码。
+用 Python 3.12、PyArrow 和 Hugging Face CLI。下载时保留 rl 子目录。首次解包使用干净目录。只加载自己信任的任务包，并在独立的 Linux 环境中运行代码。
 
 ```bash
-python3 -m pip install pyarrow
+python3 -m pip install pyarrow huggingface_hub
 export WORK_DATA="$PWD/generated/general-work"
+hf download neuqrui/general-work-qwen38-27b --repo-type dataset --local-dir "$WORK_DATA"
 bash general-work/run.sh prepare
 python3 general-work/rebuild_sft.py "$WORK_DATA"
 ```
 
-[prepare.py](prepare.py) 校验 SHA-256、检查 472 条示范的顺序和评测重叠，写入 rl/train.parquet、office30.txt 与 mcp23.txt。[rebuild_sft.py](rebuild_sft.py) 从 449 条 Office 和 829 条 MCP 记录中恢复示范，逐列核对 sft.parquet。新生成的轨迹可用 [prepare_sft_data.py](examples/office_sft/prepare_sft_data.py) 转换，额外安装 pandas。
+[prepare.py](prepare.py) 校验 SHA-256、按逐题结果检查 53 个评测 ID 与两阶段训练数据的交集。脚本从 398 个环境重建 RL 输入，与 rl/train.parquet 逐列比对，输出 office30.txt 与 mcp23.txt。[rebuild_sft.py](rebuild_sft.py) 从 442 条 Office 和 806 条 MCP 记录中恢复示范，逐列核对 sft.parquet。新生成的轨迹可用 [prepare_sft_data.py](examples/office_sft/prepare_sft_data.py) 转换，额外安装 pandas。
 
 ## 3　Multi-turn SFT
 
@@ -54,14 +57,14 @@ bash general-work/setup.sh
 CUDA_VISIBLE_DEVICES=0,1 MODEL_PATH=/models/Qwen3.5-4B bash general-work/run.sh sft
 ```
 
-脚本默认使用 uv 锁定环境，已有匹配的 torchrun 环境可设 `USE_UV=0`。训练输入是 sft.parquet，FSDP2 全参数 BF16，每个 batch 8 条，最大 98,304 tokens，右截断。保留思考和工具调用，[仅监督 assistant 输出](examples/office_sft/qwen35_multiturn_dataset.py)。每轮 59 步，3 轮后产生 sft/global_step_177/huggingface。
+脚本默认使用 uv 锁定环境，已有匹配的 torchrun 环境可设 `USE_UV=0`。训练输入是 sft.parquet，FSDP2 全参数 BF16，每个 batch 8 条，最大 98,304 tokens，右截断。保留思考和工具调用，[仅监督 assistant 输出](examples/office_sft/qwen35_multiturn_dataset.py)。固定版本的 sampler 和 DataLoader 使用 drop_last，449 条样本每轮更新 56 步，3 轮后产生 sft-449/global_step_168/huggingface。脚本使用独立输出目录，防止误用历史模型。
 
 ## 4　LenPen96K
 
 ```bash
 bash general-work/run.sh setup-rl
 export RUBRIC_JUDGE_URL=http://127.0.0.1:8035/v1
-export RUN_DIR="$WORK_DATA/lenpen96k"
+export RUN_DIR="$WORK_DATA/lenpen96k-449"
 bash general-work/run.sh config
 CUDA_VISIBLE_DEVICES=0,1,2,3 KEEP_CHECKPOINTS=100 TOTAL_STEPS=98 bash general-work/run.sh rl
 ```
@@ -79,8 +82,8 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 KEEP_CHECKPOINTS=100 TOTAL_STEPS=98 bash general-wo
 ```bash
 bash benchmarks/OfficeQA-Pro/run.sh --setup
 bash benchmarks/OfficeQA-Pro/run.sh --check-data
-export MODEL=qwen35-4b-sftv3
-export MODEL_PATH="$WORK_DATA/sft/global_step_177/huggingface"
+export MODEL=qwen35-4b-sft449
+export MODEL_PATH="$WORK_DATA/sft-449/global_step_168/huggingface"
 CUDA_VISIBLE_DEVICES=0 bash general-work/eval/serve.sh standard
 CUDA_VISIBLE_DEVICES=1 bash general-work/eval/serve.sh opencode
 ```
@@ -90,7 +93,7 @@ CUDA_VISIBLE_DEVICES=1 bash general-work/eval/serve.sh opencode
 ```bash
 export STANDARD_BASE_URL=http://127.0.0.1:8011/v1
 export BASE_URL="http://$(ip -4 route get 1.1.1.1 | awk '{for(i=1;i<=NF;i++) if($i=="src") print $(i+1)}'):8012/v1"
-MODEL=qwen35-4b-sftv3 bash general-work/eval/run.sh sft-v3
+MODEL=qwen35-4b-sft449 bash general-work/eval/run.sh sft-449
 ```
 
 每个模型使用独立标签和新输出目录。四组原始结果放在 `$WORK_DATA/results/<标签>/`。重新汇总时可多次传入 `--run 标签 目录`，并用 `--csv 新路径` 生成新的逐题 CSV。

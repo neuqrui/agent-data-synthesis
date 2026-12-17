@@ -1,4 +1,4 @@
-"""Reconstruct the ordered 472 demonstrations from the two exported OpenCode logs."""
+"""Reconstruct the ordered 449 demonstrations from the two exported OpenCode logs."""
 import argparse
 import gzip
 import json
@@ -6,19 +6,25 @@ from pathlib import Path
 
 import pyarrow as pa
 import pyarrow.parquet as pq
+from splits import ROUTES, evaluation_ids, training_ids
 from examples.office_sft.prepare_sft_data import build_parser, convert_inline_row
 
 
 def rebuild(root):
-    order = json.loads((root / "sft_order.json").read_text())
+    order, expected_rl = training_ids(root)
+    seen = set.union(*evaluation_ids().values())
     opts = build_parser().parse_args(["--input", ".", "--output", "."])
     rows = {}
     rl = set()
-    for route, total, n in [("office", 449, 207), ("mcp", 829, 265)]:
-        selected = 0
+    for route, counts in ROUTES.items():
+        i = selected = selected_rl = 0
         with gzip.open(root / (route + ".jsonl.gz"), "rt") as log:
             for i, item in enumerate(map(json.loads, log), 1):
+                if item["task_id"] in seen or item["domain"] != route:
+                    raise ValueError("Evaluation task, duplicate or wrong route in teacher records")
+                seen.add(item["task_id"])
                 if item["selected_rl"]:
+                    selected_rl += 1
                     rl.add(item["task_id"])
                 if item["selected_sft"]:
                     item["source"] = "opencode_db"
@@ -26,11 +32,11 @@ def rebuild(root):
                     del row["run_dir"]
                     rows[item["task_id"]] = row
                     selected += 1
-        if (i, selected) != (total, n):
+        if (i, selected, selected_rl) != counts:
             raise ValueError(f"Unexpected {route} split")
-    if rl != {json.loads(line)["task_id"] for line in (root / "manifest.jsonl").read_text().splitlines()}:
+    if rl != expected_rl:
         raise ValueError("RL membership mismatch")
-    if set(rows) != set(order) or len(order) != 472:
+    if set(rows) != set(order):
         raise ValueError("SFT membership mismatch")
     reference = pq.read_table(root / "sft.parquet")
     table = pa.Table.from_pylist([rows[key] for key in order], schema=reference.schema)
