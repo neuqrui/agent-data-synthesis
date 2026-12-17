@@ -2,7 +2,7 @@
 import argparse
 import csv
 import json
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from decimal import Decimal, ROUND_HALF_UP
 
@@ -54,7 +54,8 @@ def summarize(rows):
             if n == 133:
                 if any(x not in (0, 1) for _, x in scores.values()):
                     raise ValueError("OfficeQA-Pro expects binary scores")
-                run[suite] = dict(correct=int(total), accuracy=average(100*total, n, 2))
+                run[suite] = dict(correct=int(total), accuracy=average(100*total, n, 2),
+                                  status_counts=dict(Counter(state for state, _ in scores.values())))
             else:
                 run[suite] = dict(mean=average(total, n), perfect=sum(x == 1 for _, x in scores.values()),
                                   completed=len(completed), completed_mean=average(sum(completed), len(completed)) if completed else None)

@@ -11,6 +11,7 @@
 ```bash
 python3 general-work/eval/summarize.py
 python3 general-work/eval/compare.py --before step31 --after step98
+python3 general-work/metrics/windows.py --out generated/chapter-5-curves
 ```
 
 | 模型 | OfficeQA-Pro 标准 | OpenCode v3-fix | MCP 均分 · 满分 | Office 均分 · 完成 · 完成均分 |
@@ -21,6 +22,8 @@ python3 general-work/eval/compare.py --before step31 --after step98
 | LenPen96K Step 98 | **47/133** | 20/133 | 0.7425 · 9/23 | **0.3981 · 21/30** · 0.5687 |
 
 [scores.csv](results/scores.csv) 只保留模型、评测、题目 ID、执行状态和分数。每个模型有 133 + 133 + 23 + 30 条。未提交和缺失分数按零计，Office 完成均分仅汇总 completed。SFT v3 的 Office 总分 6.8141 除以 30 后四舍五入为 0.2271，历史汇总为 0.2272。MCP 23 全部见于 SFT，均未进入 RL。Office 30 与两阶段训练集均无 ID 重叠。
+
+两种 OfficeQA-Pro 设置的状态有不同含义。标准流程的 scored 表示存在有效评分。OpenCode 的 completed、timeout、failed 分别表示进程正常结束、超时、运行失败。汇总时以逐题 reward 计分，分母固定为 133。旧版 v3-fix 挂载的评测目录包含答案表。532 份运行日志中有 1 份出现题表文件名，该题得 0 分。这里保留原始实验的得分，公开代码已缩小挂载范围，未重跑评测。
 
 ## 1　原始资料与任务合成
 
